@@ -52,4 +52,13 @@ Purchases are the opposite of a sale that consists of the item you're buying and
 ### Barters
 Barters are the most straightforward trade type that consists of the item you wish to receive, and the item you with to give in return. In order for the trade to go through you must have enough of the return item in storage and enough room in storage to store the item you are receiving. Once bartered, the item you are receiving is put into storage, and the return item is removed from storage and given to the customer.
 
-##The Trading UI
+## The Trading UI
+![](https://i.imgur.com/Ffc6igs.png)
+The trading GUI appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
+Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
+Above the coin slots is where the currently available money from both the players wallet & the coin slots are displayed.
+To the left of the coin slots are 3 item slots where items will be dispensed once bought, and where items that are being sold to the trader via a PURCHASE trade will be taken from.
+At the very top is where the list of trades are displayed. Both the item and the price text are displayed, however should the customer have insufficient funds (or for purchases/barters insufficient items) the price will display in red. Hovering over an item with your mouse will show the items details, as well as various information about the trade such as how many trades are in stock, and the items original name should a custom one be defined.
+
+For owners & allies, a chest button appears in the top-left corner allowing them to open the storage screen for the trader.
+For the owner, a coin collection button appears below the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
