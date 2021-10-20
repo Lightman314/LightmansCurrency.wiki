@@ -89,3 +89,5 @@ The item price screen appears when the trader owner/ally clicks the **$$** butto
 * The button on the bottom labeled **FREE!** will flag the price as free, and save any other changes you have made and then return to the Trader Storage Screen.
 * The button on the bottom labeled **Back** will return to the Trader Storage Screen without saving any changes.
 
+## Universal Traders
+There are also universal traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders).
