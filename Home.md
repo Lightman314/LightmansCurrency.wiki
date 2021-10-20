@@ -17,7 +17,7 @@ Currently this page is a placeholder until I actually get around to updating the
 * Adds craftable local and universal traders that can be used to trade items with other players in a safe manner. All traders are owner-protected, meaning that only the owner of the trader can break their trader and access the storage area.
 * Netherite wallets, coins, coin piles, and coin blocks are all fireproof like normal netherite.
 
-###Wallet Features
+### Wallet Features
 * Wallets can be equipped in the wallet slot in the players inventory (curios not installed)
 * **Curios Installed** - Wallets can be equipped in the curios belt slot.
 * Equipped wallets can be opened via keybind while equipped (default: V) or by using them from your hotbar.
