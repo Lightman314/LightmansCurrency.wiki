@@ -12,8 +12,3 @@ This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 * Adds 6 levels of wallets with various features being unlocked such as auto-collecting coins that are picked up, and converting coins to higher coin values manually and/or automatically.
 * Adds craftable local and universal traders that can be used to trade items with other players in a safe manner. All traders are owner-protected, meaning that only the owner of the trader can break their trader and access the storage area.
 * Netherite wallets, coins, coin piles, and coin blocks are all fireproof like normal netherite.
-
-### [Trader Features](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines)
-* Traders log activity so that the owners can see who their biggest customers are, and what items are in the highest demand.
-* Trader owners can flag other players as allies so that they can access the trader storage for assistance with restocking & keeping track of the logs.
-* Traders can have defined **trade rules** that can change how players can interact with the trades. Trade rules can be applied to the trader as a whole, or only applied to a specific trade.
