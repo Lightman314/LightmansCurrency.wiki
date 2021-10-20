@@ -27,7 +27,7 @@ There are 6 types of wallets that can be crafted.
 * Coin Pickup: YES
 ### Netherite Wallet:
 ![](https://i.imgur.com/pxEGMMZ.png)
-* Capacity: 30 stacks.
+* Capacity: 36 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
 * Fireproof: YES
@@ -36,6 +36,11 @@ There are 6 types of wallets that can be crafted.
 * Wallets can be equipped in the wallet slot in the players inventory (curios not installed)
 * **Curios Installed** - Wallets can be equipped in the curios belt slot.
 * Equipped wallets can be opened via keybind while equipped (default: V) or by using them from your hotbar.
-* Equipped wallets will automatically make payments and accept change while interacting with any type of trader, removing the need to move coins around when making purchases.
+* Equipped wallets will automatically interface with all traders, allowing you to make payments and collect change without the need to manually move your coins around.
 
 ## Wallet UI
+![](https://i.imgur.com/iY7CKjb.png)
+
+The wallet UI allows you to add/remove coins from your wallet.
+Wallets with Coin Conversion capabilities will have a button in the top-left allowing you to convert the coins within the wallet to the largest possible coin (netherite) when pressed. Doing so will allow you to consolidate your coins to consume less space within the wallet.
+Wallets with Coin Pickup capabilities will have another button below the conversion button that toggles the Auto-Convert feature. When enabled the contents of the wallet with automatically be converted to the highest coin value whenever a coin is automatically collected.
