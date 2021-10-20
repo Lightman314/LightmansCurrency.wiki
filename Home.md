@@ -4,10 +4,6 @@ Here you will find the most up-to-date tutorials on how to use Lightman's Curren
 
 This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 
-Note that this wiki is a WIP, so some content may be missing or out of date.
-
-Currently this page is a placeholder until I actually get around to updating the wiki.
-
 ### Overview & Features
 * Adds 6 different types of coins to the game (copper, iron, gold, emerald, diamond, netherite), that can be obtained in various ways.
 * Each coin has a server-defined comparative value. Defaults to each coin being worth 10 of the coin valued below it. Will be show in a tooltip when hovering over each coin.
@@ -26,7 +22,7 @@ Currently this page is a placeholder until I actually get around to updating the
 * Gold Wallets and above can convert coins upwards to save wallet space by pressing a button while the wallet inventory is open.
 * Emerald Wallets and above will automatically pickup coins and place them in the wallet when the player picks them up. They also have an option to auto-convert coins once picked up to prevent the wallet from overflowing with low level coins. (Should the wallet be full, the player will pick the items up as normal)
 
-### Trader Features
+### [Trader Features](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines)
 * Traders log activity so that the owners can see who their biggest customers are, and what items are in the highest demand.
 * Trader owners can flag other players as allies so that they can access the trader storage for assistance with restocking & keeping track of the logs.
 * Traders can have defined **trade rules** that can change how players can interact with the trades. Trade rules can be applied to the trader as a whole, or only applied to a specific trade.
