@@ -55,6 +55,7 @@ Barters are the most straightforward trade type that consists of the item you wi
 
 ## The Trading Screen
 The trading screen appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
+
 ![](https://i.imgur.com/Ffc6igs.png)
 * Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
 * Above the coin slots is where the currently available money from both the players wallet & the coin slots are displayed.
@@ -65,6 +66,7 @@ The trading screen appears when a user interacts with a trading machine as is wh
 
 ## The Trader Storage Screen
 The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters.
+
 ![](https://i.imgur.com/a0eMJQQ.png)
 * Above the players inventory is the traders storage, which is where items will be taken from and deposited to when a trade is made.
 * Along the left & right edges of the screen are the trade definition slots, which double as previews of the traders trades. From this screen you can define a trades item by left-clicking with a held item to define the stack, or right-click with a held item to increase the stack size by 1.
@@ -80,6 +82,7 @@ The trading storage GUI is where owners & allies can edit & define a traders tra
 
 ## The Item Price Screen
 The item price screen appears when the trader owner/ally clicks the **$$** button for a trade, and is where they can set the trades price, custom names for items, as well as change the traders types and [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
+
 ![](https://i.imgur.com/mUTgay2.png)
 * At the very top of the screen is the price input area. You can click the up/down arrow above/below each coin to increase/decrease the price by 1 of that coin. Holding shift while clicking on the button will increase/decrease the price by 5 instead.
 * Below the price input are 3 buttons labeled **Sale Purchase** and **Barter**. Clicking one of these will change the trade type to the type on that button, and you can tell which type the trade is currently by which button cannot be clicked on.
