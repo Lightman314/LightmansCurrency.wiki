@@ -25,6 +25,7 @@ Currently this page is a placeholder until I actually get around to updating the
 * Wallets can store 6 stacks of coin-type items (including coinpiles & coinblocks) per level of wallet, for a total of 36 stacks of coins in the largest wallet size (netherite).
 * Gold Wallets and above can convert coins upwards to save wallet space by pressing a button while the wallet inventory is open.
 * Emerald Wallets and above will automatically pickup coins and place them in the wallet when the player picks them up. They also have an option to auto-convert coins once picked up to prevent the wallet from overflowing with low level coins. (Should the wallet be full, the player will pick the items up as normal)
+Full wallet details can be read [here](https://github.com/Lightman314/LightmansCurrency/wiki/Wallets).
 
 ### Trader Features
 * Traders log activity so that the owners can see who their biggest customers are, and what items are in the highest demand.
