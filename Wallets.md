@@ -1,31 +1,31 @@
 ## How To Craft A Wallet
 There are 6 types of wallets that can be crafted.
-### Copper Wallet:
+### Copper Wallet
 ![](https://i.imgur.com/bCQw4VM.png)
 * Capacity: 6 stacks.
 * Coin Conversion: NO
 * Coin Pickup: NO
-### Iron Wallet:
+### Iron Wallet
 ![](https://i.imgur.com/Mg707yo.png)
 * Capacity: 12 stacks.
 * Coin Conversion: NO
 * Coin Pickup: NO
-### Gold Wallet:
+### Gold Wallet
 ![](https://i.imgur.com/Izjv2al.png)
 * Capacity: 18 stacks.
 * Coin Conversion: YES
 * Coin Pickup: NO
-### Emerald Wallet:
+### Emerald Wallet
 ![](https://i.imgur.com/Cm9Qkho.png)
 * Capacity: 24 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
-### Diamond Wallet:
+### Diamond Wallet
 ![](https://i.imgur.com/MkGiQ9Z.png)
 * Capacity: 30 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
-### Netherite Wallet:
+### Netherite Wallet
 ![](https://i.imgur.com/pxEGMMZ.png)
 * Capacity: 36 stacks.
 * Coin Conversion: YES
