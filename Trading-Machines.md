@@ -54,6 +54,7 @@ Barters are the most straightforward trade type that consists of the item you wi
 
 ## The Trading UI
 ![](https://i.imgur.com/Ffc6igs.png)
+
 The trading GUI appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
 Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
 Above the coin slots is where the currently available money from both the players wallet & the coin slots are displayed.
