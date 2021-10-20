@@ -13,6 +13,5 @@ This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 * Adds craftable local and universal traders that can be used to trade items with other players in a safe manner. All traders are owner-protected, meaning that only the owner of the trader can break their trader and access the storage area.
 * Netherite wallets, coins, coin piles, and coin blocks are all fireproof like normal netherite.
 
-###Client Configuration
-
+### Client Configuration
 If you're having FPS issues in trader-heavy areas, you can limit the amount of items being rendered in a trader by editing the lightmanscurrency-client.toml file's 'traderRenderType' option from FULL to either PARTIAL (only 1 item will render per trade) or NONE (no items will be rendered).
