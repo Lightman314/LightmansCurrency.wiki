@@ -14,4 +14,4 @@ This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 * Netherite wallets, coins, coin piles, and coin blocks are all fireproof like normal netherite.
 
 ### Client Configuration
-If you're having FPS issues in trader-heavy areas, you can limit the amount of items being rendered in a trader by editing the lightmanscurrency-client.toml file's 'traderRenderType' option from FULL to either PARTIAL (only 1 item will render per trade) or NONE (no items will be rendered).
+If you're having FPS issues in trader-heavy areas, you can limit the amount of items being rendered in a trader by editing the lightmanscurrency-client.toml config file's 'traderRenderType' option from FULL to either PARTIAL (only 1 item will render per trade) or NONE (no items will be rendered).
