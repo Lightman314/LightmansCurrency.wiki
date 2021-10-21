@@ -5,7 +5,7 @@ Here you will find the most up-to-date tutorials on how to use Lightman's Curren
 This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 
 ### Overview & Features
-* Adds 6 different types of coins to the game (copper, iron, gold, emerald, diamond, netherite), that can be obtained in various ways.
+* 6 different types of coins to the game (copper, iron, gold, emerald, diamond, netherite), that can be obtained in various ways.
 * Each coin has a server-defined comparative value. Defaults to each coin being worth 10 of the coin valued below it. Will be show in a tooltip when hovering over each coin.
 * Coins can be minted and melted back into their base components at a Coin Mint machine. _Can be disabled/restricted in config_
 * Coins can be converted between different types easily by crafting and using an ATM machine.
@@ -15,3 +15,11 @@ This wiki was last updated on 10/20/2021 for lightmanscurrency v1.16.4-0.8.5.1
 
 ### Client Configuration
 If you're having FPS issues in trader-heavy areas, you can limit the amount of items being rendered in a trader by editing the lightmanscurrency-client.toml config file's 'traderRenderType' option from FULL to either PARTIAL (only 1 item will render per trade) or NONE (no items will be rendered).
+
+### Ways to get Money
+* Mint coins in the Coin Mint
+* Coins can spawn in loot chests throughout the world
+* Kill monsters
+* Sell items to other players
+
+**Note**: The above options can be disabled by the server owner.
