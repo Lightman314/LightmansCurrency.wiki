@@ -72,6 +72,7 @@ The trading storage GUI is where owners & allies can edit & define a traders tra
 * Along the left & right edges of the screen are the trade definition slots, which double as previews of the traders trades. From this screen you can define a trades item by left-clicking with a held item to define the stack, or right-click with a held item to increase the stack size by 1.
 * Clicking the **$$** button next to a trade, will open the Trade Price Screen for that trade, allowing you to set the trades price, change it's type, give a sale/barter item a custom name, and define it's [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
 * Clicking on a trade item with an empty cursor will clear the item, and clicking on an empty slot with an empty cursor will open the Item GUI which will allow you to set the item from a list of all known items, allowing you to define purchases for items you do not have on-hand.
+* To the right of the players inventory are 5 coin slots. Placing coins in those slots and clicking the button allows you to store coins in the traders storage to be used to fund Purchase trades.
 * The 1st button along the top will return you to the Trading Screen.
 * The 2nd button along the top will show and collect coins from the traders coin storage same as the coin collection button on the trading screen.
 * The 3rd button along the top (**Aa**) allows you to change the traders name. Useful for players that don't want to lose a level to name the trader in an anvil.
