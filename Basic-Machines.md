@@ -16,3 +16,8 @@ The ATM machine is used to exchange coins for other coins of the same value.
 ![](https://i.imgur.com/dNGyiza.png)
 
 To exchange coins, simply place the coins you wish to exchange in one of the ATM's 9 coin slots, and then click one of the conversion buttons above. The two large buttons at the top will convert all coins to the largest or lowest value coin respectively. Should the ATM run out of space in the coin slots the exchange will be stopped until space is cleared.
+
+## Cash Register
+![](https://i.imgur.com/EaS7BpP.png)
+
+Cash registers are a useful block for players with a large variety of traders in their shop. Once crafted, the cash register can register any local trader by Shift+Right-Clicking on a trader. Once a selection of traders have been registered, you can place the cash register in a convenient location, and players can then use the cash register to access any of the registered traders without having to walk around and interact with each individual trader. Note that the cash register can only access traders that are loaded, so it cannot be used to access traders in remote locations.
