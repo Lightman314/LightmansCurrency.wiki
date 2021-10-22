@@ -29,4 +29,4 @@ Lightman's Currency adds an `lcadmin` admin command that allows admins to keep a
 
 `/lcadmin universaldata list` allows an admin to view the owner, name, id, and world position/dimension of every universal trader. Useful for locating the world position of suspicious universal traders or removing banned players traders.
 
-`/lcadmin universaldata delete <dataID>' allows an admin to manually delete a universal trader should their world location be somehow inaccessible, or if their world location was removed by something other than a player (note that it does check occasionally to validate each universal trader's world position to confirm that the block is still there).
+`/lcadmin universaldata delete <dataID>` allows an admin to manually delete a universal trader should their world location be somehow inaccessible, or if their world location was removed by something other than a player (note that it does check occasionally to validate each universal trader's world position to confirm that the block is still there).
