@@ -1,1 +1,32 @@
-WIP
+This page is a list of helpful tools and information that Lightman's Currency adds to allow server owners & staff to easily configure and moderate the features of my mod to their servers needs/wants.
+
+## Helpful Config Options
+The lightmanscurrency-common.toml config file contains many settings that allow you set up and balance your server's economy. Note that most if not all settings will require a server reboot to be applied.
+
+### Configuring Coin Minting & Melting
+The `canMintCoins` & `canMeltCoins `allow you disable the minting or melting of coins in their entirety. Should you wish to be more specific about which coins can be minted or melted you can edit the `common.coin_melting` & `common.coin_minting` sub-options to disable the minting or melting of specific coins.
+
+### Configuring Relative Coin Values
+The `common.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
+
+### Configuring Entity Loot
+The `common.entity_loot` sub-options allow you to edit the list of entities that will drop coins upon death. Should you wish to disable entities from dropping coins in their entirety simply set `enableEntityDrops` to false.
+
+You can add entries to an entity with one of two methods:
+* If the loot table entry location is known, you can add the entry via their loot table location (e.g. "minecraft:entities/zombie"; Note that it ignores the "loot_tables" folder)
+* If the entity doesn't have a loot table, or it's location is unknown you can add the entry via their entity id (e.g. "somemod:modded_zombie"). You will most likely need to use this method for entities from other mods.
+
+### Configuring Chest Loot
+The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot `to false.
+
+### Misc Options
+You can also disable the additional Wandering Villager's trades that are added by setting `addCustomWanderingTrades` to false.
+
+## Moderation
+Lightman's Currency adds an `lcadmin` admin command that allows admins to keep an eye out for suspicious behavior.
+
+`/lcadmin toggleadmin` allows an admin to toggle admin mode. While in admin mode, the player can access each trader as though they were its owner allowing them to access their storage, rename the trader (useful for traders with inappropriate names), etc. They can also break traders that aren't their own while in admin mode, allowing them to remove banned players traders, etc.
+
+`/lcadmin universaldata list` allows an admin to view the owner, name, id, and world position/dimension of every universal trader. Useful for locating the world position of suspicious universal traders or removing banned players traders.
+
+`/lcadmin universaldata delete <dataID>' allows an admin to manually delete a universal trader should their world location be somehow inaccessible, or if their world location was removed by something other than a player (note that it does check occasionally to validate each universal trader's world position to confirm that the block is still there).
