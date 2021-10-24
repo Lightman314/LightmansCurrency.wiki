@@ -1,7 +1,7 @@
 ## The Paygate
 ![](https://i.imgur.com/eMU77nw.png)
 
-The Paygate is a unique trading machine in that it doesn't give an item in return for the payment, but it instead activates a short redstone signal as defined by the paygates owner. It's also is unique in that it allows the owner to link a ticket id to it, and let customers use a ticket to activate it instead of money.
+The Paygate is a unique trading machine in that it doesn't give an item in return for the payment, but it instead activates a short redstone signal as defined by the paygates owner. It's also is unique in that it allows the owner to link a ticket id to it, and let customers use a ticket to activate it instead of money. When the paygate is outputting a redstone signal, it behaves like a redstone block.
 
 ![](https://i.imgur.com/gCEMQsX.png)
 * At the very top is the price input (owner only) where the owner can define the price. Set to 0 to only accept tickets.
