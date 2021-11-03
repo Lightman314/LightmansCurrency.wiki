@@ -22,4 +22,4 @@ If you're having FPS issues in trader-heavy areas, you can limit the amount of i
 * Kill monsters
 * Sell items to other players
 
-**Note**: The above options can be disabled by the server owner.
+**Note**: Some of the above options can be disabled by the server owner.
