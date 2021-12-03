@@ -35,7 +35,7 @@ There are 6 types of wallets that can be crafted.
 In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level coin, and any materials that are required for any new features (redstone when upgrading from iron to gold, and an ender pearl when upgrading from gold to emerald). Doing so will maintain the wallets contents when upgraded, however the crafting preview will not display as such.
 
 ## Wallet Features
-* Wallets can be equipped in the wallet slot in the players inventory (curios not installed)
+* Wallets can be equipped in the wallet slot, accessible by clicking the wallet button in the player's inventory (curios not installed)
 * **Curios Installed** - Wallets can be equipped in the curios belt slot.
 * Equipped wallets can be opened via keybind while equipped (default: V) or by using them from your hotbar.
 * Equipped wallets will automatically interface with all traders, allowing you to make payments and collect change without the need to manually move your coins around.
