@@ -20,7 +20,7 @@ You can add entries to an entity with one of two methods:
 The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot `to false.
 
 ### Misc Options
-You can also disable the additional Wandering Villager's trades that are added by setting `addCustomWanderingTrades` to false.
+You can also disable the additional Wandering Villager's trades that are added by setting `addCustomWanderingTrades` to false, or disable the banker and/or cashier villager's trades with the 'addCashier' & 'addBanker' config options. Note that disabling these will not the existing trades, merely prevent them from getting them in the future.
 
 ## Moderation
 Lightman's Currency adds an `lcadmin` admin command that allows admins to keep an eye out for suspicious behavior.
