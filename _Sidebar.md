@@ -12,6 +12,8 @@
 
 [Paygate & Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate-&-Tickets)
 
+[Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
+
 [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
 
 [API](https://github.com/Lightman314/LightmansCurrency/wiki/API)
