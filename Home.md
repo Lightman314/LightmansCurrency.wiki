@@ -25,12 +25,9 @@ If you're having FPS issues in trader-heavy areas, you can limit the amount of i
 **Note**: Some of the above options can be disabled by the server owner.
 
 ### Translations
-This mod is currently only available in the following languages:
-* English (provided by me, myself, and I)
-* Spanish (provided by Nebula240)
-* German (provided by GeradesoLukas)
+You can find more details about what translations are available, and how to provide them here(link pending).
 
-If you are interested in providing or updating a translation, you can find more details here(link pending).
+**Disclaimer**: _These translations are provided on a volunteer basis, and as an English speaking person, I cannot in any way validate their contents. Please report any inaccurate or inappropriate translations in the Issues tab of this github._
 
 ### Mod Ports
 This mod is designed for Forge, however if you are a mod developer interested in porting the mod to another mod loader such as Fabric, you can find more details [here](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Ports).
