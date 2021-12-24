@@ -18,4 +18,4 @@
 
 [API](https://github.com/Lightman314/LightmansCurrency/wiki/API)
 
-[Mod Ports](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Porting-Statements-&-Rules)
+[Mod Ports](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Ports)
