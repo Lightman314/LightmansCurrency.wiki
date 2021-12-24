@@ -23,3 +23,14 @@ If you're having FPS issues in trader-heavy areas, you can limit the amount of i
 * Sell items to other players
 
 **Note**: Some of the above options can be disabled by the server owner.
+
+### Translations
+This mod is currently only available in the following languages:
+* English (provided by me, myself, and I)
+* Spanish (provided by Nebula240)
+* German (provided by GeradesoLukas)
+
+If you are interested in providing or updating a translation, you can find more details here.
+
+### Mod Ports
+This mod is designed for Forge, however if you are a mod developer interested in porting the mod to another mod loader such as Fabric, you can find more details [here](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Ports).
