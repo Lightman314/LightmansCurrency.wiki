@@ -18,4 +18,6 @@
 
 [API](https://github.com/Lightman314/LightmansCurrency/wiki/API)
 
+[Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
+
 [Mod Ports](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Ports)
