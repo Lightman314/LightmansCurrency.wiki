@@ -25,7 +25,7 @@ If you're having FPS issues in trader-heavy areas, you can limit the amount of i
 **Note**: Some of the above options can be disabled by the server owner.
 
 ### Translations
-You can find more details about what translations are available, and how to provide them here(link pending).
+You can find more details about what translations are available, and how to provide them [here](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info).
 
 **Disclaimer**: _These translations are provided on a volunteer basis, and as an English speaking person, I cannot in any way validate their contents. Please report any inaccurate or inappropriate translations in the Issues tab of this github._
 
