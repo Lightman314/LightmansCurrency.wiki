@@ -17,7 +17,7 @@ You can add entries to an entity with one of two methods:
 * If the entity doesn't have a loot table, or it's location is unknown you can add the entry via their entity id (e.g. "somemod:modded_zombie"). You will most likely need to use this method for entities from other mods.
 
 ### Configuring Chest Loot
-The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot `to false.
+The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot` to false.
 
 ### Misc Options
 You can also disable the additional Wandering Villager's trades that are added by setting `addCustomWanderingTrades` to false, or disable the banker and/or cashier villager's trades with the 'addCashier' & 'addBanker' config options. Note that disabling these will not the existing trades, merely prevent them from getting them in the future.
