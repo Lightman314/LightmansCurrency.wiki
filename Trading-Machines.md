@@ -89,13 +89,13 @@ The trading storage GUI is where owners & allies can edit & define a traders tra
 ## The Item Price Screen
 The item price screen appears when the trader owner/ally clicks the **$$** button for a trade, and is where they can set the trades price, custom names for items, as well as change the traders types and [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
 
-![](https://i.imgur.com/mUTgay2.png)
-* At the very top of the screen is the price input area. You can click the up/down arrow above/below each coin to increase/decrease the price by 1 of that coin. Holding shift while clicking on the button will increase/decrease the price by 5 instead.
+![](https://i.imgur.com/vkb83g9.png)
+* At the very top of the screen is the price input area. You can click the up/down arrow above/below each coin to increase/decrease the price by 1 of that coin. Holding shift while clicking on the button will increase/decrease the price by a larger amount instead (default 5, but can go up to 16).
+* Clicking the [F] button in the price input area will set the trade as free, and clicking it again will make it no longer free such that you can set a price again.
 * Below the price input are 3 buttons labeled **Sale Purchase** and **Barter**. Clicking one of these will change the trade type to the type on that button, and you can tell which type the trade is currently by which button cannot be clicked on.
-* The input field labeled **Display Name** is where you may define a custom name for the item being sold, although it will not make any changes to purchase items.
-* The book button on the right side allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) that affect this trade only. **Note**: Clicking this button will lose any changes to the price/trade type/custom name that you may have made.
+* The input field labeled **Display Name** is where you may define a custom name for the item being sold, although it will not make any changes to purchased items.
+* The book button on the right side allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) that affect this trade only.
 * The button on the bottom labeled **Save** will set the price and other changes that you have made and return to the Trader Storage Screen.
-* The button on the bottom labeled **FREE!** will flag the price as free, and save any other changes you have made and then return to the Trader Storage Screen.
 * The button on the bottom labeled **Back** will return to the Trader Storage Screen without saving any changes.
 
 ## Universal Traders
