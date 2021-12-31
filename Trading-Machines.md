@@ -35,6 +35,11 @@ The trading core is the core part of every trader that handles the automatic dis
 * Trade Count: 12
 * Storage Slots: 108
 * Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water.
+### Armor Display
+![](https://i.imgur.com/kWUkJoY.png)
+* Trade Count: 4
+* Storage Slots: 36
+* Special Notes: Can only sell/purchase/barter for 1 of each type of armor piece.
 
 ## Trader Features
 * Traders are owner-protected, meaning that only the traders owner can access the traders storage or break the trader.
