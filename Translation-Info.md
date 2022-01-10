@@ -2,6 +2,7 @@
 * English (default language)
 * Spanish (provided by Nebula240)
 * German (provided by GeradesoLukas)
+* Czech (provided by HonzaVinCZ)
 
 ### Help by providing more translations
 If you're interested in playing with this mod, but would like this to support another language you may join [this](https://discord.gg/uVFWAshgbZ) discord server and give yourself the Development role via the #roles channel, and then post your intent (i.e. "I've created a {language} translation for Lightman's Currency, what should I do?") in the #lightmans-currency channel of the discord and I'll guide you through the rest of the process. If you are helping by providing translations, I'll include your name (most likely your discord name, if no other name is given, although you may of course request to credited by any name you wish) in any relevant patch notes/changelogs, as well as giving you credit on this page.
