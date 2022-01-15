@@ -61,7 +61,7 @@ Barters are the most straightforward trade type that consists of the item you wi
 ## The Trading Screen
 The trading screen appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
 
-![](https://i.imgur.com/Ffc6igs.png)
+![](https://i.imgur.com/uBMG3ir.png)
 * Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
 * Above the coin slots is where the currently available money from both the players wallet & the coin slots are displayed.
 * To the left of the coin slots are 3 item slots where items will be dispensed once bought, and where items that are being sold to the trader via a PURCHASE trade will be taken from.
@@ -72,7 +72,7 @@ The trading screen appears when a user interacts with a trading machine as is wh
 ## The Trader Storage Screen
 The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters.
 
-![](https://i.imgur.com/a0eMJQQ.png)
+![](https://i.imgur.com/AHPHAKy.png)
 * Above the players inventory is the traders storage, which is where items will be taken from and deposited to when a trade is made.
 * Along the left & right edges of the screen are the trade definition slots, which double as previews of the traders trades. From this screen you can define a trades item by left-clicking with a held item to define the stack, or right-click with a held item to increase the stack size by 1.
 * Clicking the **$$** button next to a trade, will open the Trade Price Screen for that trade, allowing you to set the trades price, change it's type, give a sale/barter item a custom name, and define it's [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
@@ -80,11 +80,9 @@ The trading storage GUI is where owners & allies can edit & define a traders tra
 * To the right of the players inventory are 5 coin slots. Placing coins in those slots and clicking the button allows you to store coins in the traders storage to be used to fund Purchase trades.
 * The 1st button along the top will return you to the Trading Screen.
 * The 2nd button along the top will show and collect coins from the traders coin storage same as the coin collection button on the trading screen.
-* The 3rd button along the top (**Aa**) allows you to change the traders name. Useful for players that don't want to lose a level to name the trader in an anvil.
-* The 4th button along the top (**Log**) allows you to view the traders log, listing every trade carried out by this trader since it's creation. Clicking the **CL** button will clear the log data.
-* The 5th button along the top opens an ally menu that allows you to add/remove allies for this trader, allowing them to access the storage screen and all the items within.
+* The 3rd button along the top (**Log**) allows you to view the traders log, listing every trade carried out by this trader since it's creation. Clicking the **CL** button will clear the log data.
+* The Gear button in the top-right opens the trader settings screen, allowing you to add/remove allies, change the traders name, and many other advanced settings.
 * The book button in the top-right allows you to edit the trader-wide [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
-* For players in admin mode, the yellow **C** button in the top-right allows you to enable creative mode for this trader. More details on creative mode can be found in the [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features) page.
 
 ## The Item Price Screen
 The item price screen appears when the trader owner/ally clicks the **$$** button for a trade, and is where they can set the trades price, custom names for items, as well as change the traders types and [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
@@ -97,6 +95,38 @@ The item price screen appears when the trader owner/ally clicks the **$$** butto
 * The book button on the right side allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) that affect this trade only.
 * The button on the bottom labeled **Save** will set the price and other changes that you have made and return to the Trader Storage Screen.
 * The button on the bottom labeled **Back** will return to the Trader Storage Screen without saving any changes.
+
+## The Trader Settings Screen
+The trader settings screen, consists of several tabs, each of which includes a different setting or customization option for you to edit. You can always return back to the storage screen by clicking the back button in the top-left corner of the screen.
+
+### Trader Name Tab
+![](https://i.imgur.com/PXNRgTW.png)
+* On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
+* If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the top-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders). While the trader is in creative, you can add/remove trades (between 1 & 16) by clicking the +/- buttons that appear next to it.
+
+### Trader Allies Tab
+![](https://i.imgur.com/JUeg4d0.png)
+* On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list of allies, or click the Remove button to the list of allies.
+
+### Ally Permissions Tab
+![](https://i.imgur.com/bBxMGXg.png)
+* On this tab you can define what permissions players on the ally list have. Note that some permissions require other permissions to work (i.e. they must have permissions to Access Settings in order to be capable of changing the trader's name, etc.)
+* The permissions available for edit may/will depend on the traders type (e.g. only item traders will have the "Change Item Settings" permission)
+
+### Ownership Tab
+![](https://i.imgur.com/19wpnO3.png)
+* On this tab you can transfer the traders ownership to another player, or to a Team. For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
+
+### Settings Log Tab
+![](https://i.imgur.com/yXEJuDt.png)
+* On this tab, you can view the history of all changes done on the settings tab. Mostly used for administrative purposes, so that you can tell who did certain behaviors such as giving the trader an inappropriate custom name, etc.
+
+### External Input/Output Tab
+![](https://i.imgur.com/iPicTPd.png)
+* This tab is unique to Item Traders, and does not exist on universal item traders. It allows you to define sides from which items can be added or extracted from the traders storage. If the green square is shown on that side, input/output is permitted from that side.
+* By default input is limited to only allow items to be added if the trader has a valid trade that is selling that item. This can be disabled by unchecking the box next to the Limit Inputs text.
+* By default output is limited to only allow items that are being purchased or bartered for to be extracted. This can be disabled by unchecking the box next to the Limit Outputs text, however this is not recommended as it will allow items being sold to be extracted, thus running the trader out of stock.
+* **Note**: Due to how the Display Case does not rotate based on your placement angle, it's back will always be north, and left will always be west.
 
 ## Universal Traders
 There are also universal traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders).
