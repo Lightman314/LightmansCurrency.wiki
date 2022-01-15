@@ -8,6 +8,8 @@
 
 [Universal Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders)
 
+[Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
+
 [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)
 
 [Paygate & Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate-&-Tickets)
