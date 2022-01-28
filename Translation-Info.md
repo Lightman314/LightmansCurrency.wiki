@@ -9,3 +9,5 @@ If you're interested in playing with this mod, but would like this to support an
 
 ### Updating translations
 As of v1.0.1.3, I've started including a [language-changelog.txt](https://github.com/Lightman314/LightmansCurrency/blob/main/language-changelog.txt) every time I add or remove entries from the language files, so you can use these to keep track of any changes to your languages translations should I not be able to notify you of the changes beforehand.
+
+**Disclaimer**: _These translations are provided on a volunteer basis, and as an English speaking person, I cannot in any way validate their contents. Please report any inaccurate or inappropriate translations in the Issues tab of this github._
