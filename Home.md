@@ -24,6 +24,9 @@ If you're having FPS issues in trader-heavy areas, you can limit the amount of i
 
 **Note**: Some of the above options can be disabled by the server owner.
 
+#### 1.16 Copper Coins
+By default copper coins cannot be minted on the 1.16 version of the mod. If you are using a mod that adds copper to the game, please check [here](https://github.com/Lightman314/LightmansCurrency/tree/LC-1.16/Recipe%20Datapacks) for a datapack that adds the copper coin mint & melt recipes for that mod.
+
 ### Translations
 You can find more details about what translations are available, and how to provide them [here](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info).
 
