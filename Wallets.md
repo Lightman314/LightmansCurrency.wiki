@@ -8,13 +8,13 @@ There are 6 types of wallets that can be crafted.
 ### Iron Wallet
 ![](https://i.imgur.com/Mg707yo.png)
 * Capacity: 12 stacks.
-* Coin Conversion: NO
+* Coin Conversion: YES
 * Coin Pickup: NO
 ### Gold Wallet
 ![](https://i.imgur.com/Izjv2al.png)
 * Capacity: 18 stacks.
 * Coin Conversion: YES
-* Coin Pickup: NO
+* Coin Pickup:YES
 ### Emerald Wallet
 ![](https://i.imgur.com/Cm9Qkho.png)
 * Capacity: 24 stacks.
