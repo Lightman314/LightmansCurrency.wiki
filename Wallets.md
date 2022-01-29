@@ -11,28 +11,28 @@ There are 6 types of wallets that can be crafted.
 * Coin Conversion: YES
 * Coin Pickup: NO
 ### Gold Wallet
-![](https://i.imgur.com/Izjv2al.png)
+![](https://i.imgur.com/9ufc4zC.png)
 * Capacity: 18 stacks.
 * Coin Conversion: YES
 * Coin Pickup:YES
 ### Emerald Wallet
-![](https://i.imgur.com/Cm9Qkho.png)
+![](https://i.imgur.com/FGtWJ4f.png)
 * Capacity: 24 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
 ### Diamond Wallet
-![](https://i.imgur.com/MkGiQ9Z.png)
+![](https://i.imgur.com/3YaQ3Db.png)
 * Capacity: 30 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
 ### Netherite Wallet
-![](https://i.imgur.com/pxEGMMZ.png)
+![](https://i.imgur.com/g7qwiPW.png)
 * Capacity: 36 stacks.
 * Coin Conversion: YES
 * Coin Pickup: YES
 * Fireproof: YES
 
-In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level coin, and any materials that are required for any new features (redstone when upgrading from iron to gold, and an ender pearl when upgrading from gold to emerald). Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded. (Enchantments can only be added in creative mode, or via commands, and effectively do nothing but make them look shiny)
+In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level coin. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded. (Enchantments can only be added in creative mode, or via commands, and effectively do nothing but make them look shiny).
 
 ## Wallet Features
 * Wallets can be equipped in the wallet slot shown in the top-left of the Wallet Screen. Accessible via a button in the top-right of the players inventory, or by pressing the "Open Wallet" key bind (default: V).
