@@ -13,7 +13,7 @@ Interacting with a trading terminal will pull up a list of all trading terminals
 ![](https://i.imgur.com/U8wpTRG.png)
 
 Clicking on an entry will open that universal trader's Trading Screen, allowing you to interact with it like you would any other trader. You may also filter your search by typing into the search bar at the top to filter traders by trader name, owner name, as well as any items being sold. While on that traders Trading Screen, you may click the back button on the bottom-left to return to the trading terminal.
-* The icon on the left of the entry indicates the trader type, however at this moment there is only one type of trader.
+* The icon on the left of the entry indicates the trader type. Other mods such as LC Tech can add other trader types such as fluid or energy traders.
 
 ## Universal Trader List
 ### Small Item Trading Server
