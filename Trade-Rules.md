@@ -17,20 +17,27 @@ The trade rule screen, allows you to add and delete trade rules for this trade/t
 ### Whitelist
 ![](https://i.imgur.com/zKNhZw1.png)
 
-The Whitelist rule limits who is allowed to use this/these trade(s) to only players listed on the list. Note that only the first 22 whitelisted players will appear on the display.
+The Whitelist rule limits who is allowed to use this/these trade(s) to only players listed on the list.
 
 ### Blacklist
 ![](https://i.imgur.com/9RW6nL6.png)
 
-The Blacklist rule also limits who is allowed to use this/these trade(s) to any player not on the list. Note that only the first 22 blacklisted players will appear on the display.
+The Blacklist rule also limits who is allowed to use this/these trade(s) to any player not on the list.
 
-### Trade Limit
+### Player Trade Limit
 ![](https://i.imgur.com/fnQhpXo.png)
 
-The Trade Limit rule limits how many trades each user can interact with before they're locked out of that trade/trader.
+The Player Trade Limit rule limits how many trades each user can interact with before they're locked out of that trade/trader.
 * The top most input lets you define how many trades each player is allowed to do. Don't forget to hit the **Set** button to set the value.
 * The **Clear Memory** button will make the trade rule forget the trade history, allowing players to once again interact with the trade/trader anew.
 * The time input at the bottom allows you to define a duration after which the trader will ignore previous trade memory. Useful for if you want to limit a trade to 1 time per player per day.
+
+### Trade Limit
+![](https://i.imgur.com/JV9M3Ka.png)
+
+The Trade Limit rule behaves similarly to the Player Trade Limit rule, however it does not discriminate on player, and once the defined amount of interactions have been done it will lock all players out of that trade/trader.
+* The top most input lets you define how many trades each player is allowed to do. Don't forget to hit the **Set** button to set the value.
+* The **Clear Memory** button will make the trade rule forget the trade history, allowing players to once again interact with the trade/trader anew.
 
 ### Discount
 ![](https://i.imgur.com/XuiWl0U.png)
