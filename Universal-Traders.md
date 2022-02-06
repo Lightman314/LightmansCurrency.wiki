@@ -6,7 +6,7 @@ There are two types of trading terminal, a portable one that can be used from wi
 
 ![](https://i.imgur.com/DL0WiLw.png)
 
-![](https://i.imgur.com/aIzrUUV.png)
+![](https://i.imgur.com/DXKislY.png)
 
 Interacting with a trading terminal will pull up a list of all trading terminals.
 
