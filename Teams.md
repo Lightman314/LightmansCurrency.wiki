@@ -31,6 +31,14 @@ Like the Trader Settings Screen, the Team Manager screen consists of several tab
 * Admins can add normal members, but cannot promote another player to admin, nor remove other admins (except for themselves).
 * Only the teams owner can promote players to admin.
 
+### Team Bank Account Tab
+![](https://i.imgur.com/JXKUIpO.png)
+* The team bank account tab allows you to create a bank account for this team, and define which members are allowed to access the bank account.
+* Can only be accessed by the Team's Owner.
+* Bottom button allows you to toggle which members have access to the teams bank account. Defaults to Owner Only, but can be set to Admins Only, or to all Members.
+* Note that regardless of the permissions here, any member with permission to link a bank account to a trader owned by the team will be able to do so.
+* Team Bank Accounts balance is shown at the below the screen.
+
 ### Team Ownership Tab
 ![](https://i.imgur.com/Fl1ENDe.png)
 * The team ownership tab allows the owner to transfer the teams ownership to another player.
