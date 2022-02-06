@@ -9,13 +9,16 @@ The `canMintCoins` & `canMeltCoins `allow you disable the minting or melting of 
 ### Configuring Relative Coin Values
 The `common.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
 
+### Configuring Wallet Abilities
+The `common.wallet` sub-options can be used to define at which level wallets gain each ability. Note that if a wallet has the coin pickup ability it will be automatically given the conversion ability regardless of the defined config value.
+
 ### Configuring Entity Loot
 The `common.entity_loot` sub-options allow you to edit the list of entities that will drop coins upon death. Should you wish to disable entities from dropping coins in their entirety simply set `enableEntityDrops` to false. Only valid Living Entity id's will work as an entry (e.g. "minecraft:zombie".
 
 ### Configuring Chest Loot
 The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot` to false.
 
-### Misc Options
+### Configuring Villagers
 You can also disable the additional Wandering Villager's trades that are added by setting `addCustomWanderingTrades` to false, or disable the banker and/or cashier villager's trades with the `addCashier` & `addBanker` config options. Note that disabling these will not remove any existing trades, merely prevent them from getting them in the future.
 
 ## Moderation
