@@ -24,3 +24,6 @@ _Friendly Reminder_: You can hold down the Shift key to increase the coin differ
 
 ## Wallets
 Some wallets (netherite by default, but customizable in the config) are capable of automatically interfacing with your personal bank account, and will get their own Account Management widget at the top of the screen (albeit a touch more space-efficient).
+
+## Traders
+Traders can be linked to their owners bank account in their [Settings](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#trader-name-tab). While linked, all profits will be deposited directly into their bank account, and all payments for purchases will be withdrawn directly from their bank account. For safety, a traders bank account link will be reset whenever the owner is changed.
