@@ -48,6 +48,7 @@ The trading core is the core part of every trader that handles the automatic dis
 * Trader have varying types of trades, and can be set to sell an item, buy an item, or barter one item for another. Each trade slot on a trader can be a different trade type, such that one trader can sell a bucket of lava and buy the empty bucket back.
 * Trader owners can flag other players as allies so that they can access the trader storage for assistance with restocking & keeping track of the logs.
 * Traders can have defined **[Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)** that can change how players can interact with the trades. Trade rules can be applied to the trader as a whole, or only applied to a specific trade.
+* Traders can be linked to their owners bank account in the Trader Settings. Full details can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
 * When broken, traders will drop all items & coins in storage.
 
 ## Trade Types
@@ -100,8 +101,9 @@ The item price screen appears when the trader owner/ally clicks the **$$** butto
 The trader settings screen, consists of several tabs, each of which includes a different setting or customization option for you to edit. You can always return back to the storage screen by clicking the back button in the top-left corner of the screen.
 
 ### Trader Name Tab
-![](https://i.imgur.com/PXNRgTW.png)
+![](https://i.imgur.com/mvZAyWo.png)
 * On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
+* If you have the Link bank account permission, a checkmark toggle button will appear, allowing you do enable or disable a bank account link. Full details on what this does can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
 * If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the top-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders). While the trader is in creative, you can add/remove trades (between 1 & 16) by clicking the +/- buttons that appear next to it.
 
 ### Trader Allies Tab
