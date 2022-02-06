@@ -10,11 +10,7 @@ The `canMintCoins` & `canMeltCoins `allow you disable the minting or melting of 
 The `common.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
 
 ### Configuring Entity Loot
-The `common.entity_loot` sub-options allow you to edit the list of entities that will drop coins upon death. Should you wish to disable entities from dropping coins in their entirety simply set `enableEntityDrops` to false.
-
-You can add entries to an entity with one of two methods:
-* If the loot table entry location is known, you can add the entry via their loot table location (e.g. "minecraft:entities/zombie"; Note that it ignores the "loot_tables" folder)
-* If the entity doesn't have a loot table, or it's location is unknown you can add the entry via their entity id (e.g. "somemod:modded_zombie"). You will most likely need to use this method for entities from other mods.
+The `common.entity_loot` sub-options allow you to edit the list of entities that will drop coins upon death. Should you wish to disable entities from dropping coins in their entirety simply set `enableEntityDrops` to false. Only valid Living Entity id's will work as an entry (e.g. "minecraft:zombie".
 
 ### Configuring Chest Loot
 The 'common.chest_loot' sub-options allow you to edit the list of loot tables that will spawn coins. Should you wish to disable chests from spawning coins in their entirety simply set `enableChestLoot` to false.
