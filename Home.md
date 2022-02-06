@@ -2,7 +2,7 @@ Welcome to the Lightman's Currency wiki!
 
 Here you will find the most up-to-date tutorials on how to use Lightman's Currency!
 
-This wiki was last updated on 1/29/2022 for v1.0.2.6
+This wiki was last updated on 2/06/2022 for v1.0.3.1
 
 ### Overview & Features
 * 6 different types of coins to the game (copper, iron, gold, emerald, diamond, netherite), that can be obtained in various ways.
@@ -10,7 +10,9 @@ This wiki was last updated on 1/29/2022 for v1.0.2.6
 * Coins can be minted and melted back into their base components at a Coin Mint machine. _Can be disabled/restricted in config_
 * Coins can be converted between different types easily by crafting and using an ATM machine.
 * Adds 6 levels of wallets with various features being unlocked such as auto-collecting coins that are picked up, and converting coins to higher coin values manually and/or automatically.
-* Adds craftable local and universal traders that can be used to trade items with other players in a safe manner. All traders are owner-protected, meaning that only the owner of the trader can break their trader and access the storage area.
+* Adds craft-able local and universal traders that can be used to trade items with other players in a safe manner. All traders are owner-protected, meaning that only the owner of the trader can break their trader and access the storage area.
+* Trader Team creation, allowing a group of players to manage their traders cooperatively. Comes with 3 permission levels: Member, Admin, and Owner.
+* Personal & Team bank accounts, for easy & protected money storage. Traders can be linked to its owners bank account for automatic coin collection/payment.
 * Netherite wallets, coins, coin piles, and coin blocks are all fireproof like normal netherite.
 
 ### Client Configuration
