@@ -12,13 +12,7 @@ As of version 0.8.5.6 you can also automate the coin mint with the use of hopper
 **Note**: Coin minting & melting can be disabled by the server owner.
 
 ## ATM
-![](https://i.imgur.com/8pdWRl8.png)
-
-The ATM machine is used to exchange coins for other coins of the same value.
-
-![](https://i.imgur.com/dNGyiza.png)
-
-To exchange coins, simply place the coins you wish to exchange in one of the ATM's 9 coin slots, and then click one of the conversion buttons above. The two large buttons at the top will convert all coins to the largest or lowest value coin respectively. Should the ATM run out of space in the coin slots the exchange will be stopped until space is cleared.
+Details on the ATM can now be found in the new [Bank Account](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM) page.
 
 ## Cash Register
 ![](https://i.imgur.com/EaS7BpP.png)
