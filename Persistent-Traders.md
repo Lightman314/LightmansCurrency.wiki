@@ -1,7 +1,7 @@
 # Persistent Traders
 As of v1.0.4.0, there is a new "persistentTraders.json" file that can be found in the "config/lightmanscurrency" folder within your Minecraft installation. This is a configuration option I developed for modpack creators, that will allow you to have predefined creative traders that will automatically be created in any single-player or multi-player world with this config file included with it. By default it will contain no traders, and every trader type will need to be formatted in it's own special way, in a mix of Json and NBT format where applicable.
 
-Note: As persistent traders are always creative, and are always loaded from the persistentTraders.json file, data deemed insignificant such as an Item Traders item storage will be lost when the world is reloaded, or when the /lcreload command is run.
+Note: As persistent traders are always creative, and are always loaded from the persistentTraders.json file, data deemed insignificant such as an Item Traders item storage will be lost when the world is reloaded, or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repercussions.
 
 ## Example Trader
 ![Example Trader](https://i.imgur.com/NU804ca.png)
@@ -56,7 +56,6 @@ Coin Value inputs are unique in that they accept multiple input types. Below is 
 * Display Value String: (example: `"Price":"10.6"`). Defines the price using the same methods as the Coin Value Input set to "VALUE" mode in the config. Do not include any currency symbols in the string.
 
 ### Trade Rule Inputs
-Trade Rule inputs require a list of valid Trade Rule NBT data. Most trade rules will maintain any important saved data as listed below.
-
+Trade Rule inputs require a list of valid Trade Rule NBT data. A few trade rules will save persistent data to the Trading Office such as player usage memory, as detailed below.
 #### Whitelist
 TODO
