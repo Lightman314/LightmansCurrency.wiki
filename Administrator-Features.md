@@ -24,7 +24,7 @@ You can also disable the additional Wandering Villager's trades that are added b
 ## Moderation
 Lightman's Currency adds an `lcadmin` admin command that allows admins to keep an eye out for suspicious behavior.
 
-`/lcadmin toggleadmin` allows an admin to toggle admin mode. While in admin mode, the player can access each trader as though they were its owner allowing them to access their storage, rename the trader (useful for traders with inappropriate names), etc. They can also break traders that aren't their own while in admin mode, allowing them to remove banned players traders, etc.
+`/lcadmin toggleadmin` allows an admin to toggle admin mode. While in admin mode, the player can access each trader as though they were its owner allowing them to access their storage, rename the trader (useful for traders with inappropriate names), transfer trader ownership to another player, etc. They can also break traders that aren't their own while in admin mode, allowing them to remove banned players traders, etc.
 
 `/lcadmin universaldata list` allows an admin to view the owner, name, id, and world position/dimension of every universal trader. Useful for locating the world position of suspicious universal traders or removing banned players traders.
 
