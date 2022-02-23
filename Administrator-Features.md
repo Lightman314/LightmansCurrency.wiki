@@ -32,3 +32,6 @@ Lightman's Currency adds an `lcadmin` admin command that allows admins to keep a
 
 ## Creative Traders
 While in admin mode, the storage screen will show a creative button in the top-right corner of the Trader Name Tab (as shown [here](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#trader-name-tab)). Clicking this button will toggle creative mode for this trader. While a trader is in creative mode, it will not require nor take any coins or items from storage to carry out any trades, and will thus have infinite stock for all trades. You can also click the +/- buttons next to the creative button to increase or decrease the number of trades that trader has (limited to 1 -> 16 trades), however keep in mind that for any in-world traders it will still only render the first **X** trades it is normally capable of rendering in the world.
+
+## Persistent Traders
+In "config/lightmanscurrency/" there is a persistentTraders.json file that can be customized to create persistent creative traders over multiple worlds. This is intended for use in modpacks, and more details on how to set it up can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders).
