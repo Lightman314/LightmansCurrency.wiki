@@ -1,16 +1,16 @@
 This page is a list of helpful tools and information that Lightman's Currency adds to allow server owners & staff to easily configure and moderate the features of my mod to their servers needs/wants.
 
 ## Helpful Config Options
-The lightmanscurrency-common.toml config file contains many settings that allow you set up and balance your server's economy. Note that most if not all settings will require a server reboot to be applied.
+The lightmanscurrency-server.toml & lightmanscurrency-common.toml config files contains many settings that allow you set up and balance your server's economy.
 
 ### Configuring Coin Minting & Melting
-The `canMintCoins` & `canMeltCoins `allow you disable the minting or melting of coins in their entirety. Should you wish to be more specific about which coins can be minted or melted you can edit the `common.coin_melting` & `common.coin_minting` sub-options to disable the minting or melting of specific coins.
+The `canMintCoins` & `canMeltCoins ` options in the server config allow you disable the minting or melting of coins in their entirety. Should you wish to be more specific about which coins can be minted or melted you can edit the `common.coin_melting` & `common.coin_minting` sub-options to disable the minting or melting of specific coins.
 
 ### Configuring Relative Coin Values
-The `common.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
+The `server.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
 
 ### Configuring Wallet Abilities
-The `common.wallet` sub-options can be used to define at which level wallets gain each ability. Note that if a wallet has the coin pickup ability it will be automatically given the conversion ability regardless of the defined config value.
+The `server.wallet` sub-options can be used to define at which level wallets gain each ability. Note that if a wallet has the coin pickup ability it will be automatically given the conversion ability regardless of the defined config value.
 
 ### Configuring Entity Loot
 The `common.entity_loot` sub-options allow you to edit the list of entities that will drop coins upon death. Should you wish to disable entities from dropping coins in their entirety simply set `enableEntityDrops` to false. Only valid Living Entity id's will work as an entry (e.g. "minecraft:zombie".
