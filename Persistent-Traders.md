@@ -30,6 +30,7 @@ Item Traders are the only trader type supported in the base Lightman's Currency 
 Item Traders **MUST** have the following inputs:
 
 `Trades`: A list of item trade inputs.
+
 `TradeRules`: A list of Trade Rules, as defined here. These rules will apply to all trades.
 
 ### Item Trade Inputs
