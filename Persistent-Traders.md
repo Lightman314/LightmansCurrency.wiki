@@ -4,7 +4,7 @@ As of v1.0.4.0, there is a new "persistentTraders.json" file that can be found i
 Note: As persistent traders are always creative, and are always loaded from the persistentTraders.json file, data deemed insignificant such as an Item Traders item storage will be lost when the world is reloaded, or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repercussions.
 
 ## Example Trader
-![Example Trader](https://i.imgur.com/NU804ca.png)
+![Example Trader](https://i.imgur.com/exgbU7i.png)
 
 Example file can be found [here](https://github.com/Lightman314/LightmansCurrency/blob/main/exampleconfig/persistentTraders.json).
 
