@@ -101,7 +101,7 @@ The item price screen appears when the trader owner/ally clicks the **$$** butto
 The trader settings screen, consists of several tabs, each of which includes a different setting or customization option for you to edit. You can always return back to the storage screen by clicking the back button in the top-left corner of the screen.
 
 ### Trader Name Tab
-![](https://i.imgur.com/mvZAyWo.png)
+![](https://i.imgur.com/PXNRgTW.png)
 * On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
 * If you have the Link bank account permission, a checkmark toggle button will appear, allowing you do enable or disable a bank account link. Full details on what this does can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
 * If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the top-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders). While the trader is in creative, you can add/remove trades (between 1 & 16) by clicking the +/- buttons that appear next to it.
