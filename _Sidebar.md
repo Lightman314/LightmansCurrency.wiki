@@ -20,6 +20,8 @@
 
 [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
 
+[Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
+
 [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
 
 [1.16 Copper Coin Recipe Datapacks](https://github.com/Lightman314/LightmansCurrency/tree/LC-1.16/Recipe%20Datapacks)
