@@ -6,7 +6,7 @@ Note: As persistent traders are always creative, and are always loaded from the 
 ## Example Trader
 ![Example Trader](https://i.imgur.com/NU804ca.png)
 
-File can be found [here](https://github.com/Lightman314/LightmansCurrency/blob/main/exampleconfig/persistentTraders.json).
+Example file can be found [here](https://github.com/Lightman314/LightmansCurrency/blob/main/exampleconfig/persistentTraders.json).
 
 ## Breakdown
 The first thing you'll notice is the base `Traders` json tag. This is a requirement for the file to be loaded properly, and must be an array of valid trader inputs. If this is missing, no traders will be loaded. By default the file will be created with an empty `Traders` input.
