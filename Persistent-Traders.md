@@ -58,9 +58,56 @@ Coin Value inputs are unique in that they accept multiple input types. Below is 
 * Display Value String: (example: `"Price":"10.6"`). Defines the price using the same methods as the Coin Value Input set to "VALUE" mode in the config. Do not include any currency symbols in the string.
 
 ### Trade Rule Inputs
-Trade Rule inputs require a list of valid Trade Rule NBT data. A few trade rules will save persistent data to the Trading Office such as player usage memory, as detailed below.
+Trade Rule inputs require a list of valid Trade Rule data. A few trade rules will save persistent data to the Trading Office such as player usage memory, as detailed below. All trade rules have the following input:
+
+`type`: Trade Rule type. Will listed for each trade rule below.
 #### Whitelist
-TODO
+type:`lightmanscurrency:whitelist`
+
+The whitelist trade allows you to limit the players who are allowed to interact with this trade/trader. Not particularly useful for persistent traders, but I'll let you guys decide if it's useful or not. The whitelist rule has the following inputs:
+
+`WhitelistedPlayers`: List of players to be whitelisted. Works with just player names (e.g.`"WhitelistedPlayers":["Lightman314","lookomni"]`), or a list of UUID/Name pairs (e.g. `"WhitelistedPlayers":"[{"id":"UUID-text-here","name":"Lightman314"},{"id":"UUID-text-here","name":"lookomni"}]`).
+
+#### Blacklist
+type:`lightmanscurrency:blacklist`
+
+The blacklist trade allows you to ban players from interacting with this trade/trader. The blacklist rule has the following inputs:
+
+`BannedPlayers`: List of players to be blacklisted. Works with just player names (e.g.`"BannedPlayers":["Lightman314","lookomni"]`), or a list of UUID/Name pairs (e.g. `"BannedPlayers":"[{"id":"UUID-text-here","name":"Lightman314"},{"id":"UUID-text-here","name":"lookomni"}]`).
+
+#### Player Trade Limit
+type:`lightmanscurrency:player_trade_limit`
+
+The Player Trade Limit rule allows you to limit the number of interactions each player is allowed to have with this trade/trader. The Player Trade Limit rule has the following inputs:
+
+`Limit`: The number of times the player is allowed to interact with this trade/trader.
+
+`ForgetTime`: Length of time in milliseconds before it forgets about a players interaction and allows them to interact with the trader again.
+
+#### Trade Limit
+type:`lightmanscurrency:trade_limit`
+
+The Trade Limit rule is similar to the Player Trade Limit, except it does not distinguish between players, and does not have a forget timer. It thus limits the number of interactions ALL players can have with this trade/trader. Useful for making an item a "first to buy it gets it" concept for all players on the server. The Trade Limit rule has the following inputs:
+
+`Limit`: The number of times this trade/trader can be interacted with.
+
+#### Player Discount
+type:`lightmanscurrency:discount_list`
+
+The Player Discount Rule allows players on the list to get a percentage-based discount on this trade. For purchases it increases the money given out, for sales it decreases the money collected, and does nothing to barter trades. The Player Discount trade has the following inputs:
+
+`Players`: List of players to give discounts to. Works with just player names (e.g.`"Players":["Lightman314","lookomni"]`), or a list of UUID/Name pairs (e.g. `"Players":"[{"id":"UUID-text-here","name":"Lightman314"},{"id":"UUID-text-here","name":"lookomni"}]`).
+
+`discount`: The percentage discount to apply to the trade(s). Only accepts integer numbers (0 - 100).
+
+#### Timed Sale
+type:`lightmanscurrency:timed_sale`
+
+The Timed Sale Rule allows you to pre-load a timed discount on the affected trade(s). When done with a persistent trader, the sale will not activate unless an admin opens the trade rule screen in admin mode to properly start the sale. Probably useful for giving players an "easy-mode" option if you set the sale duration ridiculously long, but aside from that has no particular use for persistent traders. The Timed Sale rule has the following inputs:
+
+`duration`: The duration of the timed sale in milliseconds.
+
+`discount`: The percentage discount to apply to the trade(s). Only accepts integer numbers (0 - 100).
 
 ### Universal Trader Copying
 ![](https://i.imgur.com/xLdFoMF.png)
