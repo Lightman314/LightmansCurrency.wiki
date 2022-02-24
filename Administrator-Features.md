@@ -6,8 +6,8 @@ The lightmanscurrency-server.toml & lightmanscurrency-common.toml config files c
 ### Configuring Coin Minting & Melting
 The `canMintCoins` & `canMeltCoins ` options in the server config allow you disable the minting or melting of coins in their entirety. Should you wish to be more specific about which coins can be minted or melted you can edit the `common.coin_melting` & `common.coin_minting` sub-options to disable the minting or melting of specific coins.
 
-### Configuring Relative Coin Values
-The `server.coin_value` sub-options can be used to define how many of each coin can be converted into another one. By default each coin is worth 10 of a lesser coin, but this can be changed to any value between 2 & 64.
+### Configuring Relative Coin Values & Adding Custom Coins
+Relative coin values can be defined by editing the MasterCoinList.json config file. More details on how to do so can be found [https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config](here).
 
 ### Configuring Wallet Abilities
 The `server.wallet` sub-options can be used to define at which level wallets gain each ability. Note that if a wallet has the coin pickup ability it will be automatically given the conversion ability regardless of the defined config value.
