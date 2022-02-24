@@ -61,3 +61,8 @@ Coin Value inputs are unique in that they accept multiple input types. Below is 
 Trade Rule inputs require a list of valid Trade Rule NBT data. A few trade rules will save persistent data to the Trading Office such as player usage memory, as detailed below.
 #### Whitelist
 TODO
+
+### Universal Trader Copying
+![](https://i.imgur.com/xLdFoMF.png)
+
+While in Admin Mode, a Json Copy button will appear in the bottom-left corner of the Trader Name Setting Tab, that will copy the universal trader to a Json format that can then be copy/pasted into the persistentTraders.json trader list. Note that it will generate an example ID & example owner, and you will need to change these values yourself in order to use this feature multiple times.
