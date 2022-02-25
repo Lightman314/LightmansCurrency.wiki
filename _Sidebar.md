@@ -20,7 +20,7 @@
 
 [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
 
-[Master Coin List](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
+[Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
 
 [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
 
