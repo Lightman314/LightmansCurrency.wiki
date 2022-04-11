@@ -1,6 +1,6 @@
 ## Currently Included Translations
 * English (default language)
-* Spanish (provided by Nebula240)
+* Spanish (provided by Nebula240 & Pechz)
 * German (provided by GeradesoLukas)
 * Czech (provided by HonzaVinCZ)
 * Russian (provided by LeoCrypt)
