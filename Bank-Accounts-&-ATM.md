@@ -6,21 +6,38 @@
 The ATM machine is used to exchange coins for other coins of the same value, as well as accessing your bank account(s) to deposit or withdraw coins. There are two variants, one that can be used in your inventory, and the other that must be placed to be interacted with.
 
 ### Conversion Tab
-![](https://i.imgur.com/LgT8pSb.png)
+![](https://i.imgur.com/MqzXJnz.png)
 
 To exchange coins, simply place the coins you wish to exchange in one of the ATM's 9 coin slots, and then click one of the conversion buttons above. The two large buttons at the top will convert all coins to the largest or lowest value coin respectively. Should the ATM run out of space in the coin slots the exchange will be stopped until space is cleared.
 
 ### Account Selection Tab
-![](https://i.imgur.com/4lPbIbz.png)
+![](https://i.imgur.com/TebPN33.png)
 
 This tab allows you to select which bank account you wish to interact with on the Account Management Tab. By default your personal account will be selected, thus the button will be greyed out. If you are a member of any teams with a Team bank account, and you have permission to access their bank account the team will show up on the team selection list to be selected.
 
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), a Command Block button will appear in the top-right allowing you to access the Account Admin Selection where you can gain admin access to other players personal bank accounts. All teams with a bank account will also be selectable in the team selection list as well.
+
+#### Account Admin Selection
+![](https://i.imgur.com/xWMRzRW.png)
+
+This version of the Account Selection Tab allows you to type in a players name, and thusly access their bank account on the other tabs as though you were them. After typing in the players name and clicking the button, an appropriate response will be printed below (error if there's no player with that name, or a success message if you select their account) once you receive the response from the server (and thus lag may cause delays in the response).
+
 ### Account Management Tab
-![](https://i.imgur.com/r45iIy9.png)
+![](https://i.imgur.com/6DjlZRq.png)
 
 This tab allows you to deposit or withdraw coins from the selected bank account. The accounts current balance is displayed below the Deposit & Withdraw buttons. You can deposit coins by placing them in the 9 coin slots above your inventory and clicking the Deposit button, and you can also use the Coin Value widget at the top to define a specific amount of coins to deposit should should you wish to do so, although if no amount is defined it will simply deposit every coin in the coin slots. You can withdraw coins from the account by selecting the amount to Withdraw in the Coin Value widget at the top, and clicking the Withdraw button. If you ever attempt to deposit or withdraw more coins than available, it will automatically deposit or withdraw the maximum amount allowed.
 
 _Friendly Reminder_: You can hold down the Shift key to increase the coin difference when pressing an arrow button on the Coin Value widget, and hold the control key to multiply that amount by 10x.
+
+### Account Log Tab
+![](https://i.imgur.com/W6dcLAn.png)
+
+This tab allows you to view a list of your bank accounts interactions (Deposits, Withdraws, and Transfers). This should be very useful for keeping track of how much money your Traders have been earning, or to ensure that your Team Members are using the bank account properly, etc.
+
+### Account Transfer Tab
+![](https://i.imgur.com/BsedjzO.png)
+
+This tab allows you to transfer money from your currently selected bank account to another player or teams bank account. To transfer to a player, simply type their name in and click the "Transfer to Player" button after defining a Transfer Amount from the value widget above. To transfer to a Team, click the button in the top-right to change to "Team Selection" mode, and click the team you wish to transfer to from the list (if a team doesn't appear on the list, it does not have a bank account) and then click the "Transfer to Team" button after selecting a transfer amount from the value widget above.
 
 ## Wallets
 Some wallets (netherite by default, but customizable in the config) are capable of automatically interfacing with your personal bank account, and will get their own Account Management widget at the top of the screen (albeit a touch more space-efficient).
