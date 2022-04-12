@@ -85,7 +85,7 @@ There will also be 5 coin slots above the players inventory to the right, and wh
 ### Basic Trade Edit Tab
 ![](https://i.imgur.com/Dvkfs3Q.png)
 
-This tab allows you to quickly edit the basics of your trades, such as what items they're selling, etc. If you click on any empty item slot (usually given a placeholder [], but may change depending on a traders restrictions) you can define the item being sold/purchased. Right-clicking with an empty cursor will decrease the quantity by 1, while right-clicking with a matching item will increase it by 1. Clicking on an empty slot with an empty cursor, clicking in the price area, or simply clicking in an empty portion of the button will open the Advanced Trade Edit Tab while automatically selecting the relevant portion of the trade.
+This tab allows you to quickly edit the basics of your trades, such as what items they're selling, etc. If you click on any empty item slot (usually given a placeholder [], but may change depending on a traders restrictions) you can define the item being sold/purchased. Right-clicking with an empty cursor will decrease the quantity by 1, while right-clicking with a matching item will increase it by 1. Clicking on an empty slot with an empty cursor, clicking in the price area, or simply clicking in an empty portion of the button will open the [Advanced Trade Edit Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#advanced-trade-edit-tab) while automatically selecting the relevant portion of the trade.
 
 ### Trader Storage Tab
 ![](https://i.imgur.com/XqPqqsj.png)
