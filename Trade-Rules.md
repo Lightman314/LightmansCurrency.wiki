@@ -50,3 +50,6 @@ The Discount rule allows you to give a percentage based discount to friends that
 The Sale rule works similarly to the Discount rule, except that it gives a percentage based discount to all users for a limited period of time.
 * At the bottom time input, you define the period of time you want the sale to last.
 * Hit the start button to start the sale. While active, it will display the time remaining above the button, and you can end the sale early by hitting the stop button.
+
+### Free Sample
+The Free Sample rule makes the first interaction from each person free for any sale trade. There are no other options aside from a button in the UI that allows you to clear the interaction memory.
