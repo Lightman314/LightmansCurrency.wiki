@@ -53,49 +53,50 @@ The trading core is the core part of every trader that handles the automatic dis
 
 ## Trade Types
 ### Sales
-Sales are the default trade type that consist of the item you're selling, and the amount of money you are selling it for. You can sell up to a stack of an item in one trade, and the price can be set as high as you wish. In order for the trade to go through, you must have enough of the item being sold in storage to actually give to the customer, and once bought the money from the sale will go into the traders coin storage, and the item(s) sold will be removed from storage and given to the customer.
+Sales are the default trade type that consist of the item(s) you're selling, and the amount of money you are selling it for. You can sell up two item stacks in one trade (either two stacks of the same item, or two different items), and the price can be set as high as you wish. In order for the trade to go through, you must have enough of the item being sold in storage to actually give to the customer, and once bought the money from the sale will go into the traders coin storage, and the item(s) sold will be removed from storage and given to the customer.
 ### Purchases
-Purchases are the opposite of a sale that consists of the item you're buying and the amount of money you wish to pay for it, and can be distinguished from a sale as their button will be blue instead of gray. In order for the trade to go through, you must have enough money in the traders coin storage to actually pay for the item, as well as enough room in storage to store the purchased item. Once bought, the purchased item will go into the traders storage and the money paid will be removed from the traders coin storage and given to the customer.
+Purchases are the opposite of a sale that consists of the item(s) you're buying and the amount of money you wish to pay for it. In order for the trade to go through, you must have enough money in the traders coin storage to actually pay for the item, as well as enough room in storage to store the purchased item(s). Once bought, the purchased item(s) will go into the traders storage and the money paid will be removed from the traders coin storage and given to the customer.
 ### Barters
-Barters are the most straightforward trade type that consists of the item you wish to receive, and the item you with to give in return. In order for the trade to go through you must have enough of the return item in storage and enough room in storage to store the item you are receiving. Once bartered, the item you are receiving is put into storage, and the return item is removed from storage and given to the customer.
+Barters are the most straightforward trade type that consists of the item(s) you wish to receive, and the item(s) you with to give in return. In order for the trade to go through you must have enough of the sell item(s) in storage and enough room in storage to store the item(s) you are receiving. Once bartered, the item(s) you are receiving are put into storage, and the sold item(s) are removed from storage and given to the customer.
 
 ## The Trading Screen
 The trading screen appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
 
-![](https://i.imgur.com/uBMG3ir.png)
+![](https://i.imgur.com/efDGheh.png)
 * Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
-* Above the coin slots is where the currently available money from both the players wallet & the coin slots are displayed.
-* To the left of the coin slots are 3 item slots where items will be dispensed once bought, and where items that are being sold to the trader via a PURCHASE trade will be taken from.
-* At the very top is where the list of trades are displayed. Both the item and the price text are displayed, however should the customer have insufficient funds (or for purchases/barters insufficient items) the price will display in red. Hovering over an item with your mouse will show the items details, as well as various information about the trade such as how many trades are in stock, and the items original name should a custom one be defined.
+* Below the coin slots is where the currently available money from both the players wallet & any money in the coin slots are displayed.
+* At the very top is where the list of trades are displayed. Trades are generally displayed as **Input** -> **Output**, where the input is any money/items that the customer are expected to pay, and the output is what the customer will receive after paying. Hovering over an item with your mouse will show the items details, as well as various information about the trade such as how many trades are in stock, and the items original name should a custom one be defined.
 * For owners & allies, a chest button appears in the top-left corner allowing them to open the storage screen for the trader.
-* For the owner, a coin collection button appears below the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
+* For the owner & allies with coin collection permissions, a coin collection button appears below the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
 
 ## The Trader Storage Screen
-The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters.
+The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters. It consists of several tabs detailed below.
 
-![](https://i.imgur.com/AHPHAKy.png)
-* Above the players inventory is the traders storage, which is where items will be taken from and deposited to when a trade is made.
-* Along the left & right edges of the screen are the trade definition slots, which double as previews of the traders trades. From this screen you can define a trades item by left-clicking with a held item to define the stack, or right-click with a held item to increase the stack size by 1.
-* Clicking the **$$** button next to a trade, will open the Trade Price Screen for that trade, allowing you to set the trades price, change it's type, give a sale/barter item a custom name, and define it's [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
-* Clicking on a trade item with an empty cursor will clear the item, and clicking on an empty slot with an empty cursor will open the Item GUI which will allow you to set the item from a list of all known items, allowing you to define purchases for items you do not have on-hand.
-* To the right of the players inventory are 5 coin slots. Placing coins in those slots and clicking the button allows you to store coins in the traders storage to be used to fund Purchase trades.
+On every tab the following buttons are above the screen.
 * The 1st button along the top will return you to the Trading Screen.
 * The 2nd button along the top will show and collect coins from the traders coin storage same as the coin collection button on the trading screen.
-* The 3rd button along the top (**Log**) allows you to view the traders log, listing every trade carried out by this trader since it's creation. Clicking the **CL** button will clear the log data.
+* The 3rd button along the top allows you to view the traders log, listing every trade carried out by this trader since it's creation. 
+* The 4th button (next to the log button) will appear if there are any trades in the log, and allows you to clear the log.
 * The Gear button in the top-right opens the trader settings screen, allowing you to add/remove allies, change the traders name, and many other advanced settings.
-* The book button in the top-right allows you to edit the trader-wide [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
+* The book button in the top-right allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules). If you're on the storage or basic trade edit tab it will edit the Trader-Wide trade-rules, but while a specific trade is opened in the Advanced Trade Edit Tab it will instead edit the trade rule for that trade alone.
 
-## The Item Price Screen
-The item price screen appears when the trader owner/ally clicks the **$$** button for a trade, and is where they can set the trades price, custom names for items, as well as change the traders types and [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules).
+There will also be 5 coin slots above the players inventory to the right, and when coins are placed in there a button will appear to the right of them that allows you to deposit those coins in the traders storage (to be used as payment for any purchase trades).
 
-![](https://i.imgur.com/vkb83g9.png)
-* At the very top of the screen is the price input area. You can click the up/down arrow above/below each coin to increase/decrease the price by 1 of that coin. Holding shift while clicking on the button will increase/decrease the price by a larger amount instead (default 5, but can go up to 16).
-* Clicking the [F] button in the price input area will set the trade as free, and clicking it again will make it no longer free such that you can set a price again.
-* Below the price input are 3 buttons labeled **Sale Purchase** and **Barter**. Clicking one of these will change the trade type to the type on that button, and you can tell which type the trade is currently by which button cannot be clicked on.
-* The input field labeled **Display Name** is where you may define a custom name for the item being sold, although it will not make any changes to purchased items.
-* The book button on the right side allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) that affect this trade only.
-* The button on the bottom labeled **Save** will set the price and other changes that you have made and return to the Trader Storage Screen.
-* The button on the bottom labeled **Back** will return to the Trader Storage Screen without saving any changes.
+### Basic Trade Edit Tab
+![](https://i.imgur.com/Dvkfs3Q.png)
+
+This tab allows you to quickly edit the basics of your trades, such as what items they're selling, etc. If you click on any empty item slot (usually given a placeholder [], but may change depending on a traders restrictions) you can define the item being sold/purchased. Right-clicking with an empty cursor will decrease the quantity by 1, while right-clicking with a matching item will increase it by 1. Clicking on an empty slot with an empty cursor, clicking in the price area, or simply clicking in an empty portion of the button will open the Advanced Trade Edit Tab while automatically selecting the relevant portion of the trade.
+
+### Trader Storage Tab
+![](https://i.imgur.com/XqPqqsj.png)
+
+This tab allows you to put items into or out of storage. You can shift-click items in/out of storage, or simply move them with your mouse. By default you can hold 9x64 items of each type in storage (ignoring stack limits of items that normally cannot be stacked such as tools/weapons), but your storage space can be upgraded by crafting an Item Capacity Upgrade and placing it in one of the 5 upgrade slots to the right. Note that the traders storage can only accept items that are being purchased or sold in one of the defined trades.
+
+### Advanced Trade Edit Tab
+![](https://i.imgur.com/CwI1wOQ.png)
+![](https://i.imgur.com/7X2a5gW.png)
+
+This tab allows you to change the trades type, set the price (if applicable), or set a trades item to an item that you don't have in your inventory. The current trade type is displayed in the button on the top-left, and clicking it will cycle the trade through the valid trade types (sale -> purchase -> barter). The currently selected portion of the trade will have a small arrow above it. If the price is selected, a price selection widget will appear that you can use to define the trades price. If an item is selected, a Custom Name input will appear (if the selected item is an output), and an item selection widget will appear where you can search for items and define the trade with an item from that list.
 
 ## The Trader Settings Screen
 The trader settings screen, consists of several tabs, each of which includes a different setting or customization option for you to edit. You can always return back to the storage screen by clicking the back button in the top-left corner of the screen.
