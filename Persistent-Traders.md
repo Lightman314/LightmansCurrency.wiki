@@ -109,6 +109,11 @@ The Timed Sale Rule allows you to pre-load a timed discount on the affected trad
 
 `discount`: The percentage discount to apply to the trade(s). Only accepts integer numbers (0 - 100).
 
+#### Free Sample
+type:`lightmanscurrency:free_sample`
+
+The Free Sample Rule makes the first purchase on the affected trade(s) 100% free (applies a 100% discount) for each individual player. Requires no additional inputs.
+
 ### Universal Trader Copying
 ![](https://i.imgur.com/xLdFoMF.png)
 
