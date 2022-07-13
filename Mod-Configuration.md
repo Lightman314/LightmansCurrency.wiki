@@ -109,3 +109,7 @@ Found in `WORLD/serverconfig/lightmanscurrency-server.toml`
 `server.discord.channel` The channel ID of the Trade Bot channel where trade-related commands & announcements will be made.
 
 `server.discord.prefix` The prefix required for a message in the Trade Bot channel to be handled as a Trade Bot command.
+
+## Other
+
+The [Master Coin List](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config) and [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders) config files have their own page.
