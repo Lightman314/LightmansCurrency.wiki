@@ -64,4 +64,4 @@ Wallets with Bank Account capabilities (netherite by default) will have an ATM b
 
 The Wallet Bank Account UI, allows you to deposit/withdraw coins to/from your currently selected bank account, and/or change which bank account is selected.
 
-Behavior is the same as the ATM's [Account Management Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-management-tab) & [Account Selection Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-selection-tab). View those tabs for more details on how Bank Account interactions work.
+Behavior is the same as the ATM's [Account Management Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-management-tab) & [Account Selection Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-selection-tab), with the exception that and Admin only features will not work. View those tabs for more details on how Bank Account interactions work.
