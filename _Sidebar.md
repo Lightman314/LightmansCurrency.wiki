@@ -18,6 +18,8 @@
 
 [Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
 
+[Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
+
 [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
 
 [Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
