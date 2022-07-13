@@ -10,6 +10,8 @@
 
 [Universal Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders)
 
+[Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
+
 [Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
 
 [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)
