@@ -20,6 +20,8 @@
 
 [Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
 
+[Mod Configuration](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration)
+
 [Administrator Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
 
 [Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
