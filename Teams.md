@@ -1,4 +1,4 @@
-As of v1.0.2.3, there is a new Team Manager screen that allows you to create & manage teams for use as an easy method of grouping allies for your group. You can open the Team Manager screen by pressing the "Open Team Manager" key bind (defaults as ']'), or by running the '/lcteammanager' command.
+As of v1.0.2.3, there is a new Team Manager screen that allows you to create & manage teams for use as an easy method of grouping allies for your group. You can open the Team Manager screen by pressing the Team Manager button in the top-right of your inventory (can be moved in the client config).
 
 ## How Teams Work
 Once a team has been created in the Team Manager screen, they can be defined as a traders owner by any member of the team in the traders [ownership settings](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#ownership-tab).
