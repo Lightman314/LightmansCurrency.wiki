@@ -33,7 +33,7 @@ Item Traders **MUST** have the following inputs:
 
 `Trades`: A list of item trade inputs.
 
-`TradeRules`: A list of Trade Rules, as defined here. These rules will apply to all trades.
+`TradeRules`: A list of Trade Rules, as defined [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#trade-rule-inputs). These rules will apply to all trades.
 
 ### Item Trade Inputs
 
@@ -42,13 +42,13 @@ Item Traders **MUST** have the following inputs:
 `SellItem`: And Item Stack NBT input, as used in chests and other item storing block entities. Must have an `id` and `Count` input, and can also 
 have a `tag` input for item NBT data.
 
-`Price`: A Coin Value input, as described here. Required for SALE and PURCHASE trades.
+`Price`: A Coin Value input, as described [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#coin-value-inputs). Required for SALE and PURCHASE trades.
 
 `BarterItem`: An Item Stack NBT input, same as SellItem. Required for BARTER trades.
 
 `DisplayName`: A custom display name for the Sell Item. Will not persist to the actual item received by the customer.
 
-`TradeRules`: A list of Trade Rules as defined here. These rules will only apply to this trade.
+`TradeRules`: A list of Trade Rules as defined [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#trade-rule-inputs). These rules will only apply to this trade.
 
 ### Coin Value Inputs
 Coin Value inputs are unique in that they accept multiple input types. Below is a list of all valid input types.
