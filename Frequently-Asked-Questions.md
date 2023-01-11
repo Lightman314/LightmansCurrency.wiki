@@ -21,4 +21,4 @@ All loot options can be found in the common config, although I can understand th
 This is sadly the side-effect of a bug, so if the Armor Display was built before v1.1.1.0, this will likely happen. Fortunately you can use the /kill @e[type=minecraft:armor_stand,distance=0..10] to kill all nearby armor stands to get them out of your hair. If this is a repeating issue, please update to v1.1.1.0 or newer and clear any old armor stands using the kill command before reporting this as an issue/bug.
 
 ### Please Make a Fabric Port!!!!!
-Due to the limited amount of free time I have to work on this, I have no intentions of ever porting this to fabric. This mod is open-source however, so if you know of (or are) a mod developer who'd be interesting in porting this to fabric I'm 100% fine with you doing so as long as I'm given credit where appropriate.
+The link to the fabric port can be found at the top of the Lightman's Currency mod description!
