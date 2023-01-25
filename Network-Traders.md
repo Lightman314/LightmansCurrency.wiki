@@ -25,7 +25,6 @@ Clicking on an entry will open that network trader's Trading Screen, allowing yo
 ### Item Network Trader T3
 ![](https://i.imgur.com/nz7bvHx.png)
 * Trade Count: 12
-* Storage Slots: 108
 ### Item Network Trader T4
 ![](https://i.imgur.com/hCIBuO9.png)
 * Trade Count: 16
