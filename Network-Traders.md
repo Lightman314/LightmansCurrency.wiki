@@ -15,7 +15,7 @@ Interacting with a trading terminal will pull up a list of all trading terminals
 Clicking on an entry will open that network trader's Trading Screen, allowing you to interact with it like you would any other trader. You may also filter your search by typing into the search bar at the top to filter traders by trader name, owner name, as well as any items being sold. While on that traders Trading Screen, you may click the back button on the bottom-left to return to the trading terminal.
 * The icon on the left of the entry indicates the trader type. Other mods such as LC Tech can add other trader types such as fluid or energy traders.
 
-## Universal Trader List
+## Network Trader List
 ### Item Network Trader T1
 ![](https://i.imgur.com/McOr4ZO.png)
 * Trade Count: 4
@@ -23,9 +23,9 @@ Clicking on an entry will open that network trader's Trading Screen, allowing yo
 ![](https://i.imgur.com/Ignd17C.png)
 * Trade Count: 8
 ### Item Network Trader T3
-![](https://i.imgur.com/G6BdeKo.png)
+![](https://i.imgur.com/nz7bvHx.png)
 * Trade Count: 12
 * Storage Slots: 108
 ### Item Network Trader T4
-![](https://i.imgur.com/qrazljS.png)
+![](https://i.imgur.com/hCIBuO9.png)
 * Trade Count: 16
