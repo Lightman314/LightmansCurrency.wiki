@@ -37,11 +37,12 @@ The trading core is the core part of every trader that handles the automatic dis
 ## Trader Features
 * Traders are owner-protected, meaning that only the traders owner can access the traders storage or break the trader.
 * Traders log activity so that the owners can see who their biggest customers are, and what items are in the highest demand.
-* Traders have a given number of trade slots (varies per trader) and a storage area of a matching size (9 times the number of trade slots)
+* Traders can store any item(s) that are being either sold or purchased. Default limit is 576 (9x 64), but this can be upgraded by giving the trader some item storage capacity upgrades.
 * Trader have varying types of trades, and can be set to sell an item, buy an item, or barter one item for another. Each trade slot on a trader can be a different trade type, such that one trader can sell a bucket of lava and buy the empty bucket back.
 * Trader owners can flag other players as allies so that they can access the trader storage for assistance with restocking & keeping track of the logs.
 * Traders can have defined **[Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)** that can change how players can interact with the trades. Trade rules can be applied to the trader as a whole, or only applied to a specific trade.
 * Traders can be linked to their owners bank account in the Trader Settings. Full details can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
+* Traders can be turned into a [Network Trader](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) by giving it a Network Upgrade.
 * When broken, traders will drop all items & coins in storage.
 
 ## Trade Types
@@ -124,5 +125,5 @@ The trader settings screen, consists of several tabs, each of which includes a d
 * By default output is limited to only allow items that are being purchased or bartered for to be extracted. This can be disabled by unchecking the box next to the Limit Outputs text, however this is not recommended as it will allow items being sold to be extracted, thus running the trader out of stock.
 * **Note**: Due to how the Display Case does not rotate based on your placement angle, it's back will always be north, and left will always be west.
 
-## Universal Traders
-There are also universal traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders).
+## Network Traders
+There are also network traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
