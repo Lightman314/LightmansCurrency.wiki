@@ -2,7 +2,7 @@ Welcome to the Lightman's Currency wiki!
 
 Here you will find the most up-to-date tutorials on how to use Lightman's Currency!
 
-This wiki was last updated on 7/13/2022 for v1.1.6.3
+This wiki was last updated on 1/25/23 for v2.0.1.2
 
 ### Overview & Features
 * 6 different types of coins to the game (copper, iron, gold, emerald, diamond, netherite), that can be obtained in various ways.
