@@ -8,7 +8,7 @@
 
 [Trading Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines)
 
-[Universal Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Universal-Traders)
+[Network Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders)
 
 [Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
 
