@@ -12,7 +12,7 @@ The ATM machine is used to exchange coins for other coins of the same value, as 
 
 To exchange coins, simply place the coins you wish to exchange in one of the ATM's 9 coin slots, and then click one of the exchange buttons above. The two large buttons at the top will convert all coins to the largest or lowest value coin respectively. Should the ATM run out of space in the coin slots the exchange will be stopped until space is cleared.
 
-This page is fully configurable so that modpack makers can change the coin exchange options to match the coins that their mod has registered. Detail on how to do so can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration).
+This page is fully configurable so that modpack makers can change the coin exchange options to match the coins that their mod has registered. Details on how to do so can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration).
 
 ### Account Selection Tab
 ![](https://i.imgur.com/iSYILzH.png)
