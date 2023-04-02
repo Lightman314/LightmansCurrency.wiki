@@ -1,0 +1,3 @@
+# ATMData.json Configuration
+
+WIP
