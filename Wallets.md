@@ -53,11 +53,11 @@ In addition to the above crafting recipes, wallets can also be upgraded to highe
 
 The wallet UI allows you to add/remove coins from your wallet.
 
-Wallets with Coin Conversion capabilities will have a button in the top-left allowing you to convert the coins within the wallet to the largest possible coin (netherite) when pressed. Doing so will allow you to consolidate your coins to consume less space within the wallet.
+Wallets with Coin Exchanging capabilities will have a button in the top-left allowing you to exchange the coins within the wallet for the highest value coin when pressed. Doing so will allow you to consolidate your coins to consume less space within the wallet.
 
-Wallets with Coin Pickup capabilities will have another button below the conversion button that toggles the Auto-Convert feature. When enabled the contents of the wallet with automatically be converted to the highest coin value whenever a coin is automatically collected.
+Wallets with Coin Pickup capabilities will have another button below the conversion button that toggles the Auto-Exchange feature. When enabled the contents of the wallet with automatically be exchanged for the highest coin value whenever a coin is automatically collected by the wallet.
 
-Wallets with Bank Account capabilities (netherite by default) will have an ATM button in the top-left, allowing you to access the Wallet Bank Account UI.
+Wallets with Bank Account capabilities (Netherite Wallets by default) will have an ATM button in the top-left, allowing you to access the Wallet Bank Account UI.
 
 ## Wallet Bank Account UI
 ![](https://i.imgur.com/8oFEfXQ.png)
@@ -65,3 +65,16 @@ Wallets with Bank Account capabilities (netherite by default) will have an ATM b
 The Wallet Bank Account UI, allows you to deposit/withdraw coins to/from your currently selected bank account, and/or change which bank account is selected.
 
 Behavior is the same as the ATM's [Account Management Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-management-tab) & [Account Selection Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#account-selection-tab), with the exception that and Admin only features will not work. View those tabs for more details on how Bank Account interactions work.
+
+## Wallet Enchantments
+
+### Coin Magnet
+Coin magnet is an enchantment that increases the coin collection range of the wallet, the range of which increases with every level of the enchantment.
+This enchantment can only be applied to wallets that are capable of collecting coins.
+This enchantment can be put on a wallet by enchanting it in an enchanting table.
+
+### Money Mending
+Money mending isn't an enchantment that goes on the wallet itself, but instead got on any damageable tool (same as the vanilla Mending enchantment).
+When an item with Money Mending is equipped (main-hand, off-hand, or armor slots) it will be automatically repaired to full durability every second, at a defined money cost that will be taken from your equipped wallet.
+The default repair cost is 1 copper coin per unit of durability, but this can be changed in the [server config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#server-config).
+If you have no wallet equipped in your wallet slot (or curios wallet slot), or your equipped wallet does not have enough money to repair the tool, no repairs will happen until your wallet is given some money.
