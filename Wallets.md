@@ -1,39 +1,39 @@
 ## How To Craft A Wallet
 There are 6 types of wallets that can be crafted.
 ### Copper Wallet
-![](https://i.imgur.com/z3QQfEu.png)
+![](https://i.imgur.com/XwH3dOY.png)
 * Capacity: 6 stacks.
-* Coin Conversion: NO
+* Coin Exchanging: NO
 * Coin Pickup: NO
 * Bank Account: NO
 ### Iron Wallet
-![](https://i.imgur.com/tCvzRZq.png)
+![](https://i.imgur.com/wIYzHhN.png)
 * Capacity: 12 stacks.
-* Coin Conversion: YES
+* Coin Exchanging: YES
 * Coin Pickup: NO
 * Bank Account: NO
 ### Gold Wallet
-![](https://i.imgur.com/2MnLRBP.png)
+![](https://i.imgur.com/CTLZeHv.png)
 * Capacity: 18 stacks.
-* Coin Conversion: YES
+* Coin Exchanging: YES
 * Coin Pickup:YES
 * Bank Account: NO
 ### Emerald Wallet
-![](https://i.imgur.com/nmYWdbO.png)
+![](https://i.imgur.com/RExwr11.png)
 * Capacity: 24 stacks.
-* Coin Conversion: YES
+* Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: NO
 ### Diamond Wallet
-![](https://i.imgur.com/IVT6nnV.png)
+![](https://i.imgur.com/Q4YzwA6.png)
 * Capacity: 30 stacks.
-* Coin Conversion: YES
+* Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: NO
 ### Netherite Wallet
-![](https://i.imgur.com/aHz0lfb.png)
+![](https://i.imgur.com/Uy4oC8O.png)
 * Capacity: 36 stacks.
-* Coin Conversion: YES
+* Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: YES
 * Fireproof: YES
