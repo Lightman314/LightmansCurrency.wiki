@@ -7,43 +7,53 @@ The trading core is the core part of every trader that handles the automatic dis
 
 ## Trading Machine List
 ### Shelves
-![](https://i.imgur.com/9l438do.png)
+![](https://i.imgur.com/0ASMdhZ.png)
 * Trade Count: 1
 * Special Notes: Can be crafted using any vanilla wood type.
 ### Display Case
 ![](https://i.imgur.com/Qv97s5g.png)
 * Trade Count: 1
 ### Card Display
-![](https://i.imgur.com/gzSB3g6.png)
+![](https://i.imgur.com/UGGQMDn.png)
 * Trade Count: 4
 * Special Notes: Can be crafted using any vanilla wood type.
 ### Vending Machine
-![](https://i.imgur.com/Fha9ohH.png)
+![](https://i.imgur.com/tufh6Va.png)
 * Trade Count: 6
 * Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water.
 ### Freezer
-![](https://i.imgur.com/tcMra3u.png)
+![](https://i.imgur.com/O475iqD.png)
 * Trade Count: 8
-* Special Notes: The freezer door opens and closes like a chest when being used by a player. Currently only comes in the one color.
+* Special Notes: The freezer door opens and closes like a chest when being used by a player. Color of the freezer depends on the color of concrete powder used to craft it.
 ### Large Vending Machine
-![](https://i.imgur.com/B0UodZN.png)
+![](https://i.imgur.com/pjYCLyr.png)
 * Trade Count: 12
 * Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water.
+
+## Specialty Trader list
+Specialty traders behave similarly to your standard item trader, but have certain sale item restrictions and behavior.
 ### Armor Display
-![](https://i.imgur.com/kWUkJoY.png)
+![](https://i.imgur.com/Qvwpj0q.png)
 * Trade Count: 4
-* Special Notes: Can only sell/purchase/barter for 1 of each type of armor piece (Head/Body/Legs/Feet).
+* Special Notes: Can only sell/purchase for 1 of each type of armor piece (Head/Body/Legs/Feet).
+### Ticket Kiosk
+![](https://i.imgur.com/SpEZAkW.png)
+* Trade Count: 4
+* Special Notes: Can only sell/purchase ticket materials or tickets. Tickets being sold must be defined by clicking on the slot with a Master Ticket. When selling tickets, it will automatically re-name the sold ticket to the defined custom name, and can/will print the ticket from any ticket materials within the traders storage.
+
 
 ## Trader Features
 * Traders are owner-protected, meaning that only the traders owner can access the traders storage or break the trader.
 * Traders log activity so that the owners can see who their biggest customers are, and what items are in the highest demand.
-* Traders can store any item(s) that are being either sold or purchased. Default limit is 576 (9x 64), but this can be upgraded by giving the trader some item storage capacity upgrades.
-* Trader have varying types of trades, and can be set to sell an item, buy an item, or barter one item for another. Each trade slot on a trader can be a different trade type, such that one trader can sell a bucket of lava and buy the empty bucket back.
+* Traders can store any item(s) that are being either sold or purchased. Default item limit is 576 (9x 64), but this can be upgraded by giving the trader some item storage capacity upgrades.
+* Traders have varying types of trades, and can be set to sell an item, buy an item, or barter one item for another. Each trade slot on a trader can be a different trade type, such that one trader can sell a bucket of lava and buy the empty bucket back.
 * Trader owners can flag other players as allies so that they can access the trader storage for assistance with restocking & keeping track of the logs.
+* Traders can be owned by a [team](https://github.com/Lightman314/LightmansCurrency/wiki/Teams), allowing all members of the team to manage the trader as though they were on the ally list, and all team admins to manage the trader as though they were the traders owner.
 * Traders can have defined **[Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)** that can change how players can interact with the trades. Trade rules can be applied to the trader as a whole, or only applied to a specific trade.
 * Traders can be linked to their owners bank account in the Trader Settings. Full details can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
 * Traders can be turned into a [Network Trader](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) by giving it a Network Upgrade.
 * When broken, traders will drop all items & coins in storage.
+* When broken illegally (through another mods mining machine, setblock commands, etc.) the trader and its contents will be placed into an emergency ejection inventory that you can access through your inventory.
 
 ## Trade Types
 ### Sales
@@ -56,12 +66,13 @@ Barters are the most straightforward trade type that consists of the item(s) you
 ## The Trading Screen
 The trading screen appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
 
-![](https://i.imgur.com/efDGheh.png)
+![](https://i.imgur.com/676YkAQ.png)
 * Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
 * Below the coin slots is where the currently available money from both the players wallet & any money in the coin slots are displayed.
 * At the very top is where the list of trades are displayed. Trades are generally displayed as **Input** -> **Output**, where the input is any money/items that the customer are expected to pay, and the output is what the customer will receive after paying. Hovering over an item with your mouse will show the items details, as well as various information about the trade such as how many trades are in stock, and the items original name should a custom one be defined.
-* For owners & allies, a chest button appears in the top-left corner allowing them to open the storage screen for the trader.
-* For the owner & allies with coin collection permissions, a coin collection button appears below the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
+* For owners & allies, a chest button appears in the bottom-left corner allowing them to open the storage screen for the trader.
+* For the owner & allies with coin collection permissions, a coin collection button appears above the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
+* If the trader is a Network Trader (either via upgrade or natural process), a "Back to Terminal" button will appear below the Storage Button (if applicable), pushing the buttons above it upwards slightly.
 
 ## The Trader Storage Screen
 The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters. It consists of several tabs detailed below.
