@@ -1,3 +1,5 @@
+Authors Note: Needs updating!
+
 # Persistent Trader Data
 As of v1.0.4.0, there is a new "persistentTraders.json" file that can be found in the "config/lightmanscurrency" folder within your Minecraft installation. This data can include two different things:
 
