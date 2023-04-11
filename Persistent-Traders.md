@@ -20,13 +20,13 @@ Persistent Auctions allow server owners to set certain items to be up for auctio
 Running the /lcreload command will reload the persistent traders & auctions from file, removing the need to reboot the server to make changes.
 
 ## Creating a Persistent Trader In-Game
-![](https://i.imgur.com/RXxH4zC.png)
+![](https://i.imgur.com/V3Dkf9m.png)
 
 As of v1.1.6.4, you can now create Persistent Traders in-game without the need to edit the file directly. The process for doing so is as follows:
 
-1. Place down any Network Trader of the type that you wish to create a Persistent Trader of.
+1. Place down any Trader of the type that you wish to create a Persistent Trader of.
 2. Set up the Trader to be in the same state you'd like the Persistent Trader to be in. (Define the trades/trade rules, change it's name, etc.)
-3. While in ADMIN MODE, open the Traders Settings.
+3. While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), open the Traders Settings.
 4. Input the desired "Owner Name" & ID into the text fields.
 4a. If no Owner Name is defined, will default to "Minecraft".
 4b. If no ID is defined, it will generate a non-conflicting id for you.
@@ -34,19 +34,19 @@ As of v1.1.6.4, you can now create Persistent Traders in-game without the need t
 
 Doing this will add the persistent trader to the data list, load the new data (same as runnning /lcreload, but only persistent data will be reloaded), and save the new data to file.
 
-**WARNING:** If the persistentTrader.json file has been edited but not reloaded (via the /lcreload command and/or a reboot), creating a persistent trader will cause those changes to be lost.
+**WARNING:** If the PersistentTrader.json file has been edited externally but not reloaded (via the `/lcreload` command or a reboot), creating a persistent trader will cause those changes to be lost.
 
 ## Creating a Persistent Auction
 
 As of v1.1.6.3, you can now create Persistent Auctions in-game in a similar manner to how you create Persistent Traders. The process is as follows.
 
-1. Open up the Auction House's "Create Auction" tab while in ADMIN MODE.
+1. Open up the Auction House's "Create Auction" tab while in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation).
 2. Set up the Auction as you'd like it to be defined.
 3. Input the desired ID into the text field above the screen (may require a lower GUI scale to appear on-screen).
 3a. If no ID is defined, it will generate a non-conflicting id for you.
 4. Click the "Create Persistent Auction" button in the top-right corner of the screen.
 
-**WARNING:** If the persistentTrader.json file has been edited but not reloaded (via the /lcreload command and/or a reboot), creating a persistent trader will cause those changes to be lost.
+**WARNING:** If the PersistentTrader.json file has been edited but not reloaded (via the `/lcreload` command or a reboot), creating a persistent auction will cause those changes to be lost.
 
 ## Editing the data Manually
 ![Example Trader](https://i.imgur.com/exgbU7i.png)
@@ -159,8 +159,3 @@ The Timed Sale Rule allows you to pre-load a timed discount on the affected trad
 type:`lightmanscurrency:free_sample`
 
 The Free Sample Rule makes the first purchase on the affected trade(s) 100% free (applies a 100% discount) for each individual player. Requires no additional inputs.
-
-### Universal Trader Copying
-![](https://i.imgur.com/xLdFoMF.png)
-
-While in Admin Mode, a Json Copy button will appear in the bottom-left corner of the Trader Name Setting Tab, that will copy the universal trader to a Json format that can then be copy/pasted into the persistentTraders.json trader list. Note that it will generate an example ID & example owner, and you will need to change these values yourself in order to use this feature multiple times.
