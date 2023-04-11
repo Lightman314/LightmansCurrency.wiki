@@ -36,6 +36,13 @@ Specialty traders behave similarly to your standard item trader, but have certai
 ![](https://i.imgur.com/Qvwpj0q.png)
 * Trade Count: 4
 * Special Notes: Can only sell/purchase for 1 of each type of armor piece (Head/Body/Legs/Feet).
+
+### Bookshelf
+![](https://i.imgur.com/bwDER56.png)
+* Trade Count: 10
+* Special Notes: Can be crafted using any vanilla wood type. Can only sell/purchase books, written/writable books, and enchanted books by default.
+* Customization: Modded books can be added to the tradable books list by giving them the "lightmanscurrency:tradeable/book" item tag via a data pack.
+
 ### Ticket Kiosk
 ![](https://i.imgur.com/SpEZAkW.png)
 * Trade Count: 4
@@ -78,43 +85,53 @@ The trading screen appears when a user interacts with a trading machine as is wh
 The trading storage GUI is where owners & allies can edit & define a traders trades, add coins to storage for purchases, and restock items for sales/barters. It consists of several tabs detailed below.
 
 On every tab the following buttons are above the screen.
-* The 1st button along the top will return you to the Trading Screen.
-* The 2nd button along the top will show and collect coins from the traders coin storage same as the coin collection button on the trading screen.
-* The 3rd button along the top allows you to view the traders log, listing every trade carried out by this trader since it's creation. 
-* The 4th button (next to the log button) will appear if there are any trades in the log, and allows you to clear the log.
-* The Gear button in the top-right opens the trader settings screen, allowing you to add/remove allies, change the traders name, and many other advanced settings.
-* The book button in the top-right allows you to edit the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules). If you're on the storage or basic trade edit tab it will edit the Trader-Wide trade-rules, but while a specific trade is opened in the Advanced Trade Edit Tab it will instead edit the trade rule for that trade alone.
+* The button at the bottom left will return you to the Trading Screen.
+* The 2nd button at the bottom left will show and collect coins from the traders coin storage same as the coin collection button on the trading screen.
 
-There will also be 5 coin slots above the players inventory to the right, and when coins are placed in there a button will appear to the right of them that allows you to deposit those coins in the traders storage (to be used as payment for any purchase trades).
+There will also be 5 coin slots above the players inventory to the right, and when coins are placed in there a button will appear to the left of them that allows you to deposit those coins in the traders storage (to be used as payment for any purchase trades).
 
 ### Basic Trade Edit Tab
-![](https://i.imgur.com/Dvkfs3Q.png)
+![](https://i.imgur.com/jke9BoI.png)
 
 This tab allows you to quickly edit the basics of your trades, such as what items they're selling, etc. If you click on any empty item slot (usually given a placeholder [], but may change depending on a traders restrictions) while holding an item, you can define the item being sold/purchased. Right-clicking with an empty cursor will decrease the quantity by 1, while right-clicking with a matching item will increase it by 1. Clicking on an empty slot with an empty cursor, clicking in the price area, or simply clicking in an empty portion of the button will open the [Advanced Trade Edit Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#advanced-trade-edit-tab) while automatically selecting the relevant portion of the trade.
 
 ### Trader Storage Tab
-![](https://i.imgur.com/XqPqqsj.png)
+![](https://i.imgur.com/qYPUUE0.png)
 
 This tab allows you to put items into or out of storage. You can shift-click items in/out of storage, or simply move them with your mouse. By default you can hold 9x64 items of each type in storage (ignoring stack limits of items that normally cannot be stacked such as tools/weapons), but your storage space can be upgraded by crafting an Item Capacity Upgrade and placing it in one of the 5 upgrade slots to the right. Note that the traders storage can only accept items that are being purchased or sold in one of the defined trades.
 
+The two arrow buttons are quick interaction buttons that allow you to quickly collect all items in storage, or quickly restock the trader with items in your inventory. Use caution when using the quick-collect, as it does not account for your inventory space and as such any excess items will be dropped onto the floor (or deleted if you are in creative mode).
+
 ### Advanced Trade Edit Tab
-![](https://i.imgur.com/CwI1wOQ.png)
-![](https://i.imgur.com/7X2a5gW.png)
+![](https://i.imgur.com/YEgSoFn.png)
+![](https://i.imgur.com/fFf0za3.png)
 
-This tab allows you to change the trades type, set the price (if applicable), or set a trades item to an item that you don't have in your inventory. The current trade type is displayed in the button on the top-left, and clicking it will cycle the trade through the valid trade types (sale -> purchase -> barter). The currently selected portion of the trade will have a small arrow above it. If the price is selected, a price selection widget will appear that you can use to define the trades price. If an item is selected, a Custom Name input will appear (if the selected item is an output), and an item selection widget will appear where you can search for items and define the trade with an item from that list.
+This tab allows you to change the trades type, set the price (if applicable), or set a trades item to an item that you don't have in your inventory (if said item is an input). The current trade type is displayed in the button on the top-right, and clicking it will cycle the trade through the valid trade types (sale -> purchase -> barter). The currently selected portion of the trade will have a small arrow above it. If the price is selected, a price selection widget will appear that you can use to define the trades price. If an item is selected, a Custom Name input will appear (if the selected item is an output), or an item selection widget will appear where you can search for items and define the trade with an item from that list (if the selected item is an input).
 
-## The Trader Settings Screen
-The trader settings screen, consists of several tabs, each of which includes a different setting or customization option for you to edit. You can always return back to the storage screen by clicking the back button in the top-left corner of the screen.
+When this tab is selected, a Trade Rule button will appear in the top-right of the screen, allowing you to edit trade rules that only apply to this trade (note that this is separate from the Trade Rule tab mentioned below).
 
-### Trader Name Tab
-![](https://i.imgur.com/PXNRgTW.png)
-* On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
-* If you have the Link bank account permission, a checkmark toggle button will appear, allowing you do enable or disable a bank account link. Full details on what this does can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders).
-* If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the top-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders). While the trader is in creative, you can add/remove trades (between 1 & 16) by clicking the +/- buttons that appear next to it.
+### Trader Logs Tab
+![](https://i.imgur.com/8UN9xJ2.png)
+
+The Trader Logs Tab allows you to view the interaction logs stored by the trader. All customer interactions will be logged here, as well as any settings changes made within the Trader Settings Tab. Note that the logs stored here behave the same as [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications)!
+
+### The Trader Settings Tab
+The trader settings tab (formerly the trader settings screen), consists of several sub-tabs displayed on the right edge of the screen, each of which includes a different setting or customization option for you to edit.
+
+#### Trader Name Tab
+![](https://i.imgur.com/R2arFiY.png)
+On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
+If you have the Link bank account permission, a checkmark toggle button will appear, allowing you do enable or disable a bank account link. Full details on what this does can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders) (note that this does not work if the trader is owned by a team with no bank account).
+
+If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the bottom-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders).
+
+While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you can also forcibly add/remove trades (between 1 & 100) by clicking the +/- buttons that appear next to the creative toggle button.
+
+While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders), persistent trader options appear at the bottom. More details on how this works can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#creating-a-persistent-trader-in-game)!
 
 ### Trader Allies Tab
-![](https://i.imgur.com/JUeg4d0.png)
-* On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list of allies, or click the Remove button to the list of allies.
+![](https://i.imgur.com/rRWADyg.png)
+* On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list, or click the Remove button to remove them from the list.
 
 ### Ally Permissions Tab
 ![](https://i.imgur.com/bBxMGXg.png)
