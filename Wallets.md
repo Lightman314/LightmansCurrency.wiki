@@ -64,7 +64,7 @@ The wallet UI allows you to add/remove coins from your wallet.
 
 Wallets with Coin Exchanging capabilities will have a button in the top-left allowing you to exchange the coins within the wallet for the highest value coin when pressed. Doing so will allow you to consolidate your coins to consume less space within the wallet.
 
-Wallets with Coin Pickup capabilities will have another button below the conversion button that toggles the Auto-Exchange feature. When enabled the contents of the wallet with automatically be exchanged for the highest coin value whenever a coin is automatically collected by the wallet.
+Wallets with Coin Pickup capabilities will have another button below the exchange button that toggles the Auto-Exchange feature. When enabled (default) the contents of the wallet with automatically be exchanged for the highest coin value whenever a coin is automatically collected by the wallet (allowing you to collect large amounts of small coins without the wallet overflowing).
 
 Wallets with Bank Account capabilities (Netherite Wallets by default) will have an ATM button in the top-left, allowing you to access the Wallet Bank Account UI.
 
