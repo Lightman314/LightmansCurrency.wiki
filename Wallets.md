@@ -48,6 +48,13 @@ In addition to the above crafting recipes, wallets can also be upgraded to highe
 * Equipped wallets will automatically interface with all traders, allowing you to make payments and collect change without the need to manually move your coins around.
 * Coin Magnet enchantment can be added to all wallets capable of coin pickup, and will increase the range from which coins will be collected.
 
+## Equipping your wallet
+Automatic collection of coins, and automatic trader interfacing will not work if your wallet is not equipped in an appropriate wallet slot.
+
+If Curios is NOT installed, the wallet can be equipped in a wallet slot visible in your inventory. If this wallet slot overlaps with buttons or slots from another mod, it's position can be changed in the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#client-config). Wallets can also be equipped without opening your inventory by shift-right clicking on them while holding it, if no other wallet is already equipped (disabled if curios is installed).
+
+If Curios is installed, the wallet can be equipped in a wallet slot added to the Curios API.
+
 ## Wallet UI
 ![](https://i.imgur.com/qezpuNE.png)
 
