@@ -51,7 +51,9 @@ In addition to the above crafting recipes, wallets can also be upgraded to highe
 ## Equipping your wallet
 Automatic collection of coins, and automatic trader interfacing will not work if your wallet is not equipped in an appropriate wallet slot.
 
-If Curios is NOT installed, the wallet can be equipped in a wallet slot visible in your inventory. If this wallet slot overlaps with buttons or slots from another mod, it's position can be changed in the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#client-config). Wallets can also be equipped without opening your inventory by shift-right clicking on them while holding it, if no other wallet is already equipped (disabled if curios is installed).
+By default the wallet can be equipped in a wallet slot visible in your inventory. If this wallet slot overlaps with buttons or slots from another mod, its position can be changed in the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#client-config).
+
+Wallets can also be equipped without opening your inventory by shift-right clicking on them while holding it, if no other wallet is already equipped (disabled if curios is installed).
 
 If Curios is installed, the wallet can be equipped in a wallet slot added to the Curios API.
 
