@@ -131,29 +131,45 @@ While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Admi
 
 While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders), persistent trader options appear at the bottom. More details on how this works can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#creating-a-persistent-trader-in-game)!
 
-### Trader Allies Tab
+#### Trader Allies Tab
 ![](https://i.imgur.com/rRWADyg.png)
-* On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list, or click the Remove button to remove them from the list.
 
-### Ally Permissions Tab
-![](https://i.imgur.com/bBxMGXg.png)
-* On this tab you can define what permissions players on the ally list have. Note that some permissions require other permissions to work (i.e. they must have permissions to Access Settings in order to be capable of changing the trader's name, etc.)
-* The permissions available for edit may/will depend on the traders type (e.g. only item traders will have the "Change Item Settings" permission)
+On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list, or click the Remove button to remove them from the list.
 
-### Ownership Tab
+#### Ally Permissions Tab
+![](https://i.imgur.com/IWFtPv5.png)
+
+On this tab you can define what permissions players on the ally list have. Note that some permissions require other permissions to work (i.e. they must have permissions to Access Settings in order to be capable of changing the trader's name, etc.)
+The permissions available for edit may/will depend on the traders type (e.g. only item traders will have the "Change Item Settings" permission)
+
+#### Notifications Tab
+![](https://i.imgur.com/NKSJRIX.png)
+
+This tab has options related to the Traders notifications. Enabling Notifications on this tab, allows players to be notified in their personal [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications) whenever a player interacts with a trade. The notifications received are the same as those displayed in the Trader Logs tab.
+
+If Notify in Chat is enabled, you will also receive a push notification in your in-game chat whenever you receive a notification from this trader.
+
+If the trader is owned by a Team, you can also customize which members of the team receive the notifications (only the owner, only the admins, or all members).
+
+#### External Input/Output Tab
+![](https://i.imgur.com/vaLZh2M.png)
+
+This tab is unique to Item Traders. It allows you to define sides from which items can be added or extracted from the traders storage. If the green square is shown on that side, input/output is permitted from that side.
+
+Items input are limited by what items are allowed in the Traders Storage. Items output are limited by items that are NOT being sold by any trades (even if the trade is not fully defined).
+
+* **Note**: Due to how the Display Case does not rotate based on your placement angle, it's "back" will always be north, and "left" will always be west.
+
+#### Ownership Tab
 ![](https://i.imgur.com/19wpnO3.png)
-* On this tab you can transfer the traders ownership to another player, or to a Team. For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
 
-### Settings Log Tab
+On this tab you can transfer the traders ownership to another player, or to a Team. For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
+
+#### Settings Log Tab
 ![](https://i.imgur.com/yXEJuDt.png)
 * On this tab, you can view the history of all changes done on the settings tab. Mostly used for administrative purposes, so that you can tell who did certain behaviors such as giving the trader an inappropriate custom name, etc.
 
-### External Input/Output Tab
-![](https://i.imgur.com/iPicTPd.png)
-* This tab is unique to Item Traders, and does not exist on universal item traders. It allows you to define sides from which items can be added or extracted from the traders storage. If the green square is shown on that side, input/output is permitted from that side.
-* By default input is limited to only allow items to be added if the trader has a valid trade that is selling that item. This can be disabled by unchecking the box next to the Limit Inputs text.
-* By default output is limited to only allow items that are being purchased or bartered for to be extracted. This can be disabled by unchecking the box next to the Limit Outputs text, however this is not recommended as it will allow items being sold to be extracted, thus running the trader out of stock.
-* **Note**: Due to how the Display Case does not rotate based on your placement angle, it's back will always be north, and left will always be west.
+
 
 ## Network Traders
 There are also network traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
