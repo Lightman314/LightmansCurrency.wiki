@@ -74,9 +74,11 @@ Barters are the most straightforward trade type that consists of the item(s) you
 The trading screen appears when a user interacts with a trading machine as is what the customers will see when attempting to make a trade.
 
 ![](https://i.imgur.com/676YkAQ.png)
+
 * Above the players inventory to the right are 5 coin slots where the player can insert coins should they not have a wallet on their person.
 * Below the coin slots is where the currently available money from both the players wallet & any money in the coin slots are displayed.
 * At the very top is where the list of trades are displayed. Trades are generally displayed as **Input** -> **Output**, where the input is any money/items that the customer are expected to pay, and the output is what the customer will receive after paying. Hovering over an item with your mouse will show the items details, as well as various information about the trade such as how many trades are in stock, and the items original name should a custom one be defined.
+* Note that any items surrounded by a purple square are not NBT enforced, which allows customers to sell an item with any NBT data (such as a shulker box with random junk in it, an enchanted book with any enchantment, etc), or has them buy a random item from the traders inventory (such as a shulker box with random contents).
 * For owners & allies, a chest button appears in the bottom-left corner allowing them to open the storage screen for the trader.
 * For the owner & allies with coin collection permissions, a coin collection button appears above the storage screen button. Hovering over the button will show how much money is in the traders coin storage, and clicking on it will automatically collect the coins and either place them in the players wallet, or in the traders coin slots.
 * If the trader is a Network Trader (either via upgrade or natural process), a "Back to Terminal" button will appear below the Storage Button (if applicable), pushing the buttons above it upwards slightly.
