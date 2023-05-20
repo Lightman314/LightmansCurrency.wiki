@@ -8,12 +8,12 @@ The base json file has a "CoinEntries" list tag with several coin data entries. 
 
 `chain`: The chain id of this coin. The "main" chain is the chain that will be used for displaying coin values, and giving change. MANDATORY
 
-`worth`: Sub-tag with the coin ID and count of how many of another coin this coin is worth. (e.g. `"worth":{"coin":"lightmanscurrency_coin_copper","count":4`}). If this is missing, this coins value will be defined as 1 (copper coins by default).
+`worth`: Sub-tag with the coin ID and count of how many of another coin this coin is worth. (e.g. `"worth":{"coin":"lightmanscurrency:coin_copper","count":4`}). If this is missing, this coins value will be defined as 1 (copper coins by default).
 
 `initial`: Translation key for this coins initial. Only required for coins in the "main" chain, that are also not hidden.
 
-`hidden`: true/false flag to make the coin hidden. If a coin is flagged as hidden, other coins in the chain cannot convert upwards to this coin, and this coin will not be automatically collected by wallets on pickup.
+`hidden`: true/false flag to make the coin hidden. If a coin is flagged as hidden, other coins in the chain cannot exchange upwards to this coin, and this coin will not be automatically collected by wallets on pickup.
 
 ## Important Warnings
-* While side-chains are allowed, and will be convertible within their chain, each coin can only have 1 downward conversion, and 1 upward conversion withing their chain. Any duplicates worth dependencies.
-* The "main" chain MUST have a coin with no `worth` value.
+* While side-chains are allowed, and will be exchangeable within their chain, each coin can only have 1 downward exchange, and 1 upward exchange within their chain (hidden coins not counted as a valid upward exchange).
+* The "main" chain MUST have a coin with no `worth` value
