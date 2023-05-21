@@ -28,6 +28,8 @@
 
 [Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
 
+[ATM Data Config](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration)
+
 [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
 
 [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
