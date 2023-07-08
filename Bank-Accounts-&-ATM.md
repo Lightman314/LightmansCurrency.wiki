@@ -54,7 +54,7 @@ This tab allows you to view a list of your bank accounts interactions (Deposits,
 This tab allows you to transfer money from your currently selected bank account to another player or teams bank account. To transfer to a player, simply type their name in and click the "Transfer to Player" button after defining a Transfer Amount from the value widget above. To transfer to a Team, click the button in the top-right to change to "Team Selection" mode, and click the team you wish to transfer to from the list (if a team doesn't appear on the list, it does not have a bank account) and then click the "Transfer to Team" button after selecting a transfer amount from the value widget above.
 
 ## Wallets
-Some wallets (netherite by default, but customizable in the config) are capable of automatically interfacing with your personal bank account, and will get their own Account Management widget at the top of the screen (albeit a touch more space-efficient).
+Some wallets (netherite by default, but customizable in the config) are capable of automatically interfacing with your personal bank account, and will get their own variants of the Account Selection and Management tabs accessible via a button on the corner of the Wallet screen.
 
 ## Traders
 Traders can be linked to their owners bank account in their [Settings](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#trader-name-tab). While linked, all profits will be deposited directly into their bank account, and all payments for purchases will be withdrawn directly from their bank account. For safety, a traders bank account link will be reset whenever the owner is changed.
