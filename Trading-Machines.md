@@ -158,18 +158,16 @@ This tab is unique to Item Traders. It allows you to define sides from which ite
 
 Items input are limited by what items are allowed in the Traders Storage. Items output are limited by items that are NOT being sold by any trades (even if the trade is not fully defined).
 
-* **Note**: Due to how the Display Case does not rotate based on your placement angle, it's "back" will always be north, and "left" will always be west.
+**Note**: Since the Display Case does not rotate based on your placement angle, it's "back" will always be north, and "left" will always be west.
 
 #### Ownership Tab
-![](https://i.imgur.com/19wpnO3.png)
+![](https://i.imgur.com/BftZY2U.png)
 
-On this tab you can transfer the traders ownership to another player, or to a Team. For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
+On this tab you can transfer the traders ownership to another player, or to a Team. Please do so with caution, as transferring ownership cannot be undone without the new owner transfers the traders ownership back to you.
 
-#### Settings Log Tab
-![](https://i.imgur.com/yXEJuDt.png)
-* On this tab, you can view the history of all changes done on the settings tab. Mostly used for administrative purposes, so that you can tell who did certain behaviors such as giving the trader an inappropriate custom name, etc.
+Note that transferring ownership to another player/team will automatically disable the bank account link for security reasons.
 
-
+For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
 
 ## Network Traders
-There are also network traders. Details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
+There are also network traders, which behave the same but can be accessed from any location via a Trading Terminal, details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
