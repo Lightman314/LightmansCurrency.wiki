@@ -1,19 +1,21 @@
 # The Auction House
 
-The Auction House is a special Network Trader that is automatically created by the server. It's unique in that it has a trader storage menu for all players, and each player will only be able to edit their auctions & items.
+The Auction House is a special Trader that is automatically created by the server. It's unique in that it has a trader storage menu for all players, and each player will only be able to edit their auctions & items.
+
+Note that the Auction House will appear the the list of Network Traders by default, but can be configured to be disabled entirely, or to only be accessible from an Auction Stand.
 
 ## The Trader Screen
-![](https://i.imgur.com/2Sbic86.png)
+![](https://i.imgur.com/3dxQcgb.png)
 
 The Trader Screen is similar to that of an item trader, however each available auction will be displayed on the trade list. Each auction has a defined time period, and once the time runs out, the auctioned item(s) will be given to the highest bidder.
 
 ## Making a Bid
-![](https://i.imgur.com/iFVJGqF.png)
+![](https://i.imgur.com/xVZHrk1.png)
 
 Clicking on an auction on the Trader Screen will open the bidding screen. From here define the amount you want to bid and submit your bid. Note that you must have the available funds on hand in order to submit the bid. If someone out-bids you after you've made your bid, the money you submitted will be returned to you into your Auction House Storage.
 
 ## Setting Up an Auction
-![](https://i.imgur.com/TJLznGc.png)
+![](https://i.imgur.com/f2xlL1Z.png)
 
 You can create an auction of your own from the third tab in the Trader Storage Menu. From here you must place the item(s) you want to sell in the two provided item slots, define the Auctions Duration (must be at least 1 hour), and set the starting bid. Clicking the button labeled "Start Bid" will switch the Coin Value Widget to define the minimum bid difference, and clicking it again will switch back to defining the starting bid.
 
