@@ -18,6 +18,8 @@
 
 [Paygate & Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate-&-Tickets)
 
+[Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
+
 [Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
 
 [Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
