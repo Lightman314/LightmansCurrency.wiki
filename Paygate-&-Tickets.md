@@ -23,11 +23,12 @@ You can take advantage of the +/- buttons in the top-right corner of the screen 
 
 ### Advanced Trade Edit Tab
 ![](https://i.imgur.com/tr1NLdE.png)
-![](https://i.imgur.com/DBOrkqL.png)
 
 This tab allows you to change the price of the trade (if not in ticket mode), and/or change the duration of the Redstone output (in ticks). Note that if the trade is in ticket mode, you cannot set the price as it will only accept tickets, but clicking on the input slot with an empty hand while on this tab will clear the ticket and revert the trade to once again require money. Like the Basic Trade Edit Tab, you can also pair a ticket by clicking on the input slot with a valid Master Ticket.
 
-If the trade is in ticket mode, an additional option will appear where the price widget would normally be, allowing you to toggle its ticket stub handling. Your two options are to either store the Ticket Stubs in the Paygate (to be collected in the same manner that you would collect the stored money), or to return the ticket stub to the customers inventory.
+![](https://i.imgur.com/DBOrkqL.png)
+
+If the trade is in ticket mode, an additional option will appear below the Duration text, allowing you to toggle its ticket stub handling. Your two options are to either store the Ticket Stubs in the Paygate (to be collected in the same manner that you would collect the stored money), or to return the ticket stub to the customers inventory.
 
 Note: The Paygate limits the redstone duration to be no longer than 1 minute (1200 ticks).
 
