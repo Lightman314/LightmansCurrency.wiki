@@ -20,7 +20,6 @@ This tab allows you to view your trades, and make the most basic of edits. If yo
 
 You can take advantage of the +/- buttons in the top-right corner of the screen to add up to 4 trades to the Paygate, allowing you mix & match trade payments and output durations to let players spend a different amount of money for a different duration of redstone, pay with multiple ticket ID's, or give them the option to pay with either a ticket or money.
 
-Note: Paying with a ticket will return a Ticket Stub to the player who interacted with the trade, and otherwise destroy the ticket. You may later buy the ticket stub back in another trader and use said ticket stub to print more tickets.
 
 ### Advanced Trade Edit Tab
 ![](https://i.imgur.com/tr1NLdE.png)
