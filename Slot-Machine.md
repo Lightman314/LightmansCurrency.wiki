@@ -1,0 +1,2 @@
+# The Slot Machine
+Slot Machines are a somewhat major offshoot of the normal Item Traders, however instead of customers buying a pre-determined item, they allow the owner to set up weighted loot entries from which the customer will receive a single randomly selected entry from the list.
