@@ -48,6 +48,12 @@ Specialty traders behave similarly to your standard item trader, but have certai
 * Trade Count: 4
 * Special Notes: Can only sell/purchase ticket materials or tickets. Tickets being sold must be defined by clicking on the slot with a Master Ticket. When selling tickets, it will automatically re-name the sold ticket to the defined custom name, and can/will print the ticket from any ticket materials within the traders storage.
 
+## Other Traders
+These traders are completely different from your Standard or Special Traders, but still use variations of the same menus, and are compatible with the Cash Register.
+
+* [Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
+* [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate-&-Tickets)
+* [Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
 
 ## Trader Features
 * Traders are owner-protected, meaning that only the traders owner can access the traders storage or break the trader.
