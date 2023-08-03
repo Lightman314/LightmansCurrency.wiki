@@ -1,7 +1,7 @@
 # FAQ
 
 ### My game is lagging when I'm around a lot of traders? How can I fix this?
-Often time the game lags when you're in an area with a large amount of traders due to the large amount of display items being rendered. You can lower the amount that get rendered by editing the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#quality) and changing the `itemTraderRenderLimit ` option to a lower number, such as 1 or 0.
+Often time the game lags when you're in an area with a large amount of traders due to the large amount of display items being rendered. You can lower the amount that get rendered by editing the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#quality) and changing the `itemTraderRenderLimit` option to a lower number, such as 1 or 0.
 
 ### How do I make a trader with infinite stock?
 Traders with infinite stock (Creative Traders) can be made from any existing trader by activating [LC Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) and accessing the traders settings. You'll find a yellow "C" button in the bottom corner of the [Trader Name Settings Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#trader-name-tab), and clicking that will thus make the trader creative. Note that while creative traders have infinite stock, they also don't store any money or items gained during the transactions, and they're purely intended to be used for admin shops (beginner equipment, buying resources from players to push money into the economy, etc.)
