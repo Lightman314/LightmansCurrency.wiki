@@ -4,13 +4,19 @@
 Slot Machines are a somewhat major offshoot of the normal Item Traders, however instead of customers buying a pre-determined item, they allow the owner to set up weighted loot entries from which the customer will receive a single randomly selected entry from the list.
 
 ## The Trading Screen
-![](https://i.imgur.com/fNXOird.png)
+### Interact Mode
+![](https://i.imgur.com/Z1BqpXA.png)
 
 The Trading Screen for Slot Machines is a lot different from the normal screen (although it does have a fallback trade button should a Slot Machine be linked to a Cash Register). The last reward obtained will show in the center slot machine slots, while random possible items will be slightly visible above and below.
 
-You may view details about your possible rewards and the chances of receiving them by hovering over the white [i] icon in the top-right of the Slot Machine's overlay.
-
 To interact with the Slot Machine you may hit any of the 3 "Try your luck" buttons to the left of the coin slots. The right-most one will roll once, while the other two will roll 5 and 10 times respectively. The price of each roll will be displayed in the tooltip while hovering any of these buttons. (If you cannot afford to roll 5/10 times, it will roll as many times as you can afford to, and if the Slot Machine runs out of stock midway through it will also cancel the multi-roll prematurely).
+
+You can access Info Mode by clicking on the white [i] icon in the top-right of the menu. Clicking on it again will return to the Interaction Mode.
+
+### Info Mode
+![](https://i.imgur.com/FInMqRo.png)
+
+Info Mode shows the available results/winnings you can get from the Slot Machine as well as your approximate chances of obtaining them (only shows decimal points if the chance is less than 1%, only shows the first 2 decimal points, etc.)
 
 ## The Storage Screen
 The general layout of the Slot Machine's storage screen works the same as any other trader. See the original [Trader Storage Screen](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#the-trader-storage-screen) section for details on any tab not detailed here.
