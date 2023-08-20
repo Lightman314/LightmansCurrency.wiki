@@ -42,5 +42,5 @@ This tab allows you to define the price that the customer will need to pay for e
 ### Trader Storage Tab
 The Trader Storage of a Slot Machine behaves the same as that of an Item Trader. See original [Trader Storage Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#trader-storage-tab) page for details.
 
-Note: Just like item traders, Slot Machines will only allow items to be placed in storage if one of its entries has that item defined as a reward.
+Note: Just like Item Traders, Slot Machines will only allow items to be placed in storage if one of its entries has that item defined as a reward.
 Slot Machines can accept both Network Upgrades and Item Capacity Upgrades to increase its storage capacity.
