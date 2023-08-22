@@ -5,6 +5,8 @@
 
  The Tax Collector is the only method of applying any form of Taxes on the economy. It does so by applying a percentage-based sales tax on all [Trading Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines) within a defined area. Admins may create/access a Server-wide Tax Collector via the `/lcadmin taxes openServerTax` command.
 
+Like most ownable machines, the Tax Collector is mine-protected, and can only be broken by the owner (or team admin).
+
 **NOTE**: Crafting recipe can be disabled in the [Common Config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#crafting) if you don't want these to be accessible to every player (although there are safety measures to prevent players from taxing areas they aren't allowed to).
 
 
@@ -73,3 +75,11 @@ This tab only appears to players who are in [Admin Mode](https://github.com/Ligh
 
 * `Force Acceptance`: When enabled, all machines within the area will be taxed regardless of whether they were placed before the Tax Collector was. Does not prevent the Traders "Acceptable Tax Rate" setting from locking the trader.
 * `Infinite Range`: When enabled this Tax Collector will attempt to tax all traders within that dimension.
+
+## Taxes on Traders
+
+
+## Additional Notes:
+* The Area of a Tax Collector always centers around the Tax Collector block (excepting the Vertical Offset), so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
+* The taxes collected will always be rounded down (e.g. A 1% sales tax applied to a 99 copper coin purchase will round down to 0 money collected as 99/100 < 1)
+* Only monetary exchanges will be taxed. If a player wishes to avoid sales tax from a Tax Collector, they **can** use barter trades to avoid being taxed, and this will remain a possibility until the end of time.
