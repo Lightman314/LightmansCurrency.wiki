@@ -63,6 +63,7 @@ You can clear the data by clicking the "Clear Stats" button in the top-right of 
 
 ### Ownership Tab
 *WIP*
+
 This tab allows the you to change the Tax Collectors owner.
 
 Simply type the players name into the text box and click the "Transfer Ownership" button to give ownership to another player.
@@ -71,6 +72,7 @@ To transfer ownership to a Team click the mode toggle button in the top-right, s
 
 ### Admin Options
 *WIP*
+
 This tab only appears to players who are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), and contains the following options.
 
 * `Force Acceptance`: When enabled, all machines within the area will be taxed regardless of whether they were placed before the Tax Collector was. Does not prevent the Traders "Acceptable Tax Rate" setting from locking the trader.
