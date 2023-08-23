@@ -82,6 +82,6 @@ This tab only appears to players who are in [Admin Mode](https://github.com/Ligh
 
 
 ## Additional Notes:
-* The Area of a Tax Collector always centers around the Tax Collector block (excepting the Vertical Offset), so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
+* The Area of a Tax Collector is always centered around the Tax Collector block, so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
 * The taxes collected will always be rounded down (e.g. A 1% sales tax applied to a 99 copper coin purchase will round down to 0 money collected as 99/100 < 1)
 * Only monetary exchanges will be taxed. If a player wishes to avoid sales tax from a Tax Collector, they **can** use barter trades to avoid being taxed, and this will remain a possibility until the end of time.
