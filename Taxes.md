@@ -79,7 +79,7 @@ This tab only appears to players who are in [Admin Mode](https://github.com/Ligh
 * `Infinite Range`: When enabled this Tax Collector will attempt to tax all traders within that dimension.
 
 ## Taxes on Traders
-
+*WIP*
 
 ## Additional Notes:
 * The Area of a Tax Collector is always centered around the Tax Collector block, so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
