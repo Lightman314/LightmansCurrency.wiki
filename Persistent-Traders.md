@@ -5,7 +5,7 @@ As of v1.0.4.0, there is a new "persistentTraders.json" file that can be found i
 
 **Persistent Traders**
 
-Persistent Traders are a tool intended for modpack developers, that allows you to have pre-defined creative network traders that will automatically be created in any single-player or multiplayer world. By default it will not have any traders, so you will need to either edit the file manually, or use a test world to define the persistent traders.
+Persistent Traders are a tool intended for modpack developers, that allows you to have pre-defined Creative [Network Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) that will automatically be created in any single-player or multiplayer world. By default it will not have any traders, so you will need to either edit the file manually, or use a test world to define the persistent traders.
 
 Warning: As Persistent Traders are always creative, any data deemed insignificant (such as the traders item storage) will be lost when the world is reloaded or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repurcussions.
 
