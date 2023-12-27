@@ -1,7 +1,7 @@
 # Master Coin List Config
 In v1.0.5.0, the Coin Value config options were removed, and instead coins are now registered in the generated MasterCoinList.json file that can be found in the `config/lightmanscurrency/` folder.
 
-As of version 2.2.0.0, the format of the Master Coin List has been changed. Go `[here](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)` to see the new page on the subject.
+As of version 2.2.0.0, the format of the Master Coin List has been changed. Go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config) to see the new page on the subject.
 
 ## Breakdown
 The base json file has a "CoinEntries" list tag with several coin data entries. Each Coin Data entry has the following inputs:
