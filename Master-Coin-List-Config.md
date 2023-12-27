@@ -13,7 +13,7 @@ Each chain entry contains the following inputs:
 
 `name`: The display name of the chain. REQUIRED. Can be a simple string, or use minecraft text formatting.
 
-`displayType`: The id of the coin chains display type. REQUIRED. More details can be found here(insert link here). Depending on the type input, more inputs may be required.
+`displayType`: The id of the coin chains display type. REQUIRED. More details can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#display-types). Depending on the type input, more inputs may be required.
 
 `InputType`: The input type of the coin chain. REQUIRED. Allowed values are "DEFAULT" and "TEXT".
 
