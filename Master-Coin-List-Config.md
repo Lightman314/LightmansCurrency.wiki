@@ -1,5 +1,7 @@
 # Master Coin List Config
-In v1.0.5.0, the Coin Value config options were removed, and instead coins are now registered in the generated MasterCoinList.json file that can be found in the `config/lightmanscurrency/` folder.
+The Coin List config file allows you to fully customize what items are considered coins, as well as their relative value. This is done by editing the `MasterCoinList.json` file that can be found in the `config/lightmanscurrency/` folder.
+
+**IMPORTANT NOTE**: In the Forge v2.2 update, the format of this config file has been changed. To view the format of the config in older forge versions (or the latest fabric versions), go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-List-Config-(Pre%E2%80%902.2)).
 
 ## Breakdown
 The base json file has a "CoinEntries" list tag with several coin data entries. Each Coin Data entry has the following inputs:
