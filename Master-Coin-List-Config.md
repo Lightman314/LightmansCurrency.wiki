@@ -4,18 +4,59 @@ The Coin List config file allows you to fully customize what items are considere
 **IMPORTANT NOTE**: In the Forge v2.2 update, the format of this config file has been changed. To view the format of the config in older forge versions (or the latest fabric versions), go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-List-Config-(Pre%E2%80%902.2)).
 
 ## Breakdown
-The base json file has a "CoinEntries" list tag with several coin data entries. Each Coin Data entry has the following inputs:
+The base Json file has a `Chains` array, containing an array of [Chain Entries](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#chain-entries).
 
-`coinitem`: The string Item ID (e.g. `lightmanscurrency:coin_copper`) of the coin. Only one coin can be registered for each item. MANDATORY
+### Chain Entries
+Each chain entry contains the following inputs:
 
-`chain`: The chain id of this coin. The "main" chain is the chain that will be used for displaying coin values, and giving change. MANDATORY
+`chain`: A string Chain ID of this coin chain. Required, and must be unique between entries. At least 1 entry must use the "main" chain id.
 
-`worth`: Sub-tag with the coin ID and count of how many of another coin this coin is worth. (e.g. `"worth":{"coin":"lightmanscurrency:coin_copper","count":4`}). If this is missing, this coins value will be defined as 1 (copper coins by default).
+`name`: The display name of the chain. REQUIRED. Can be a simple string, or use minecraft text formatting.
 
-`initial`: Translation key for this coins initial. Only required for coins in the "main" chain, that are also not hidden.
+`displayType`: The id of the coin chains display type. REQUIRED. More details can be found here(insert link here). Depending on the type input, more inputs may be required.
 
-`hidden`: true/false flag to make the coin hidden. If a coin is flagged as hidden, other coins in the chain cannot exchange upwards to this coin, and this coin will not be automatically collected by wallets on pickup.
+`InputType`: The input type of the coin chain. REQUIRED. Allowed values are "DEFAULT" and "TEXT".
+
+`EventChain`: Whether this chain is locked behind an event. OPTIONAL. If set to true, players will not be able to set prices from this coin chain unless unlocked by the `/lcadmin events` command.
+
+`CoreChain`: A Json array with the main list of [Coin Entries](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#coin-entry). MANDATORY. Must contain at least one valid entry! First entry should not include an `exchangeRate` entry.
+
+`SideChains`: A Json array containing more json arrays of [Coin Entries](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#coin-entry). OPTIONAL. First entry of each side-chain must contain a `ParentCoin` entry with the same id as a Coin Entry from the `CoreChain` array.
+
+### Coin Entry
+Each Coin Entry contains the following inputs:
+
+`Coin`: The item ID of the coin. 
+
+
+### Display Types
+Below is a list of the included display types, and the required & optional inputs they add (and where they add them).
+
+#### Coin Display
+`"displayType": "lightmanscurrency:coin"`
+
+* Displays the coin value as a sum of the coin initials. e.g. 5 Netherite and 2 Diamond coins would display as `5n2d`.
+* Displays the coin tooltips as their exchange rates. e.g. An Emerald coin will state that it's worth 10 Gold coins, and that 10 of these are worth 1 Diamond coin.
+
+Adds the following inputs to each Coin Entry input:
+
+`initial`: The display name of this coins initial, used for displaying the value. Can be a simple string, or use minecraft text formatting. Should only result in a 1 or 2 character string. If not present, it will default to using the first character of the item name in lower-case.
+`plural`: The name of the coin in a plural format, used for displaying the coins tooltips. Can be a simple string, or use minecraft text formatting. If not present, it will default to appending an `s` to the end of the coins name (or whatever format is defined in the `item.lightmanscurrency.generic.plural` language entry for your selected language).
+
+#### Number Display
+`"displayType": "lightmanscurrency:number"`
+
+* Displays the coin value as a singular decimal value within a defined format. e.g. 5 of a coin worth 1.0 unit each would be displayed as `$5`
+* Displays the coin tooltips the same as the coin value, with one line showing the value of each individual coin, and one line showing the value of the entire stack. e.g. `Worth $5|Stack is worth $15`.
+
+Adds the following inputs to the Chain Entry input:
+`displayFormat`: A text input of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
+`displayFormatWordy`: A text input of the format used explicitly in the Value Input widget. OPTIONAL. If not present, will default to the `displayFormat` already given.
+
+Adds the following inputs to each Coin Entry input:
+`baseUnit`: Whether this coin considered worth exactly 1 display unit. Should only be true for 1 coin in the entire chain, and can be ignored for all other coin entries.
 
 ## Important Warnings
-* While side-chains are allowed, and will be exchangeable within their chain, each coin can only have 1 downward exchange, and 1 upward exchange within their chain (hidden coins not counted as a valid upward exchange).
-* The "main" chain MUST have a coin with no `worth` value
+* The same coin item cannot be used within multiple chains, nor can it be in the same chain twice. Doing so will result in an error to parse the config file, and the default values will be loaded instead.
+* Changes to this file will not be reflected in-game until the `/lcreload` command is run by an admin. Any errors while parsing this file will be reported in the server logs.
+* The values contained within this file will be automatically synced with players connecting to a server on login, and will be re-synced if reloaded.
