@@ -1,9 +1,11 @@
-# ATMData.json Configuration
+# ATM Data Configuration
+
+In v2.2.0.0 or newer, this data is located in the `ATMData` section of the 
 
 The `ATMData.json` file (located in the `config/lightmanscurrency` folder) is responsible for changing what coin exchange buttons are displayed in the [ATM Exchange Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#coin-exchange-tab). By default changing this should not be needed, but if you are adding or replacing the default currency by editing the [MasterCoinList](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config) you will likely want to edit this as well so that the ATM is capable of exchanging the new currency types.
 
 ## Breakdown
-The base json file has a "ExchangeButtons" ("ConversionButtons" if pre-2.1.1.4) list tag with several coin data entries. Each Coin Data entry has the following inputs:
+The base Json object has an `ExchangeButtons` (`ConversionButtons` if pre-2.1.1.4) array tag with several coin data entries. Each Coin Data entry has the following inputs:
 
 `x` & `y`: The x and y position of the button. Position is the number of Minecraft pixels from the top-left corner of the screen.
 
