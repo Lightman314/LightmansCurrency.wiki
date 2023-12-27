@@ -23,6 +23,8 @@ Each chain entry contains the following inputs:
 
 `SideChains`: A Json array containing more json arrays of [Coin Entries](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#coin-entry). OPTIONAL. First entry of each side-chain must contain a `ParentCoin` entry with the same id as a Coin Entry from the `CoreChain` array.
 
+`ATMData`: A Json object containing all of the [ATM Data](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration). OPTIONAL. If not present, no ATM dropdown will be available for this coin chain.
+
 ### Coin Entry
 Each Coin Entry contains the following inputs:
 
