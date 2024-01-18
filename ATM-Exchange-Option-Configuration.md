@@ -1,6 +1,6 @@
 # ATM Data Configuration
 
-In v2.2.0.0 or newer, this data is located in the `ATMData` section of the Master Coin List's [https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#chain-entries](Chain Entry), and the `ATMData.json` file will be ignored.
+In v2.2.0.0 or newer, this data is located in the `ATMData` section of the Master Coin List's [Chain Entry](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#chain-entries), and the `ATMData.json` file will be ignored.
 
 In older versions (Forge 2.1 and Fabric), this data will be loaded from the `ATMDAta.json` file located within the `config/lightmanscurrency/` folder.
 
