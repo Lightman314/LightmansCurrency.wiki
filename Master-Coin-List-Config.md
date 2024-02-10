@@ -47,6 +47,7 @@ Below is a list of the included display types, and the required & optional input
 Adds the following inputs to each Coin Entry input:
 
 `initial`: The display name of this coins initial, used for displaying the value. Can be a simple string, or use minecraft text formatting. Should only result in a 1 or 2 character string. If not present, it will default to using the first character of the item name in lower-case.
+
 `plural`: The name of the coin in a plural format, used for displaying the coins tooltips. Can be a simple string, or use minecraft text formatting. If not present, it will default to appending an `s` to the end of the coins name (or whatever format is defined in the `item.lightmanscurrency.generic.plural` language entry for your selected language).
 
 #### Number Display
