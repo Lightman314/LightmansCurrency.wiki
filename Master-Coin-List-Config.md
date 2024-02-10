@@ -62,6 +62,7 @@ Adds the following inputs to the Chain Entry input:
 `displayFormatWordy`: A text input of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
 
 Adds the following inputs to each Coin Entry input:
+
 `baseUnit`: Whether this coin considered worth exactly 1 display unit. Should only be true for 1 coin in the entire chain, and can be ignored for all other coin entries.
 
 ## Important Warnings
