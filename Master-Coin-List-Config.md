@@ -64,7 +64,7 @@ Adds the following inputs to the Chain Entry input:
 
 Adds the following inputs to each Coin Entry input:
 
-`baseUnit`: Whether this coin considered worth exactly 1 display unit. Should only be true for 1 coin in the entire chain, and can be ignored for all other coin entries.
+`baseUnit`: Whether this coin considered worth exactly 1 display unit. Should be `"baseUnit": true` for only 1 coin in the entire chain, and can be ignored for all other coin entries.
 
 ## Important Warnings
 * The same coin item cannot be used within multiple chains, nor can it be in the same chain twice. Doing so will result in an error to parse the config file, and the default values will be loaded instead.
