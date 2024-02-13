@@ -76,6 +76,12 @@ Various config options to disable the recipes of certain blocks/items. There are
 
 Note: Disabling the crafting recipe does **NOT** disable their use for players who already have them, and will not prevent them from being obtained via command, creative mode. or admin trader. If you wish to disable a recipe that isn't listed in the config, I highly recommend the use of [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker).
 
+### events
+
+`chocolate` Whether the Chocolate Coin event will trigger during the Christmas season!
+
+`chocolateRate` The chance of a default coin being replaced by a chocolate coin when dropped by an entity or spawned in a chest.
+
 ### villagers
 Various config options to customize how my mod interacts with Vanilla and/or Modded Villagers.
 Note: Due to how villagers work, any changes made here **CANNOT** apply to any existing villager trades.
@@ -231,10 +237,7 @@ Note: Input of -1 will always allow a player trade regardless of position or dim
 
 `maxVertOffset` The maximum vertical offset from the Tax Collector that the area can be set in.
 
-### events
-`chocolate` Whether the Chocolate Coin event will trigger during the Christmas season!
-
-`chocolateRate` The chance of a default coin being replaced by a chocolate coin when dropped by an entity or spawned in a chest.
+### chocolate_coins
 
 `chocolateEffects` Whether the chocolate coins will give players potion effects when eaten by a player.
 
