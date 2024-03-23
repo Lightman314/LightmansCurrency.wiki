@@ -30,7 +30,7 @@ Each Coin Entry contains the following inputs:
 
 `Coin`: The item ID of the coin. REQUIRED.
 
-`exchangeRate`: How many of the previous could must be exchanged into this coin. i.e. How much of the smaller coin this coin is worth. REQUIRED except for the first entry of the `CoreChain`.
+`exchangeRate`: How many of the previous coin must be exchanged into this coin. i.e. How much of the smaller coin this coin is worth. REQUIRED except for the first entry of the `CoreChain`.
 
 `ParentCoin` The item ID of the parent coin. ONLY used by the first entry of a `SideChain`.
 
