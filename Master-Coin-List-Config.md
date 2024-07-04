@@ -56,13 +56,13 @@ Adds the following inputs to each Coin Entry input:
 * Displays the coin value as a singular decimal value within a defined format. e.g. 5 of a coin worth 1.0 unit each would be displayed as `$5`
 * Displays the coin tooltips the same as the coin value, with one line showing the value of each individual coin, and one line showing the value of the entire stack. e.g. `Worth $5|Stack is worth $15`.
 
-Adds the following inputs to the Chain Entry input:
+**Adds the following inputs to the Chain Entry input**:
 
 `displayFormat`: A text input of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
 
 `displayFormatWordy`: A text input of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
 
-Adds the following inputs to each Coin Entry input:
+**Adds the following inputs to each Coin Entry input**:
 
 `baseUnit`: Whether this coin considered worth exactly 1 display unit. Should be `"baseUnit": true` for only 1 coin in the entire chain, and can be ignored for all other coin entries.
 
