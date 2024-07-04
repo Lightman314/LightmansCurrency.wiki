@@ -44,7 +44,7 @@ Below is a list of the included display types, and the required & optional input
 * Displays the coin value as a sum of the coin initials. e.g. 5 Netherite and 2 Diamond coins would display as `5n2d`.
 * Displays the coin tooltips as their exchange rates. e.g. An Emerald coin will state that it's worth 10 Gold coins, and that 10 of these are worth 1 Diamond coin.
 
-Adds the following inputs to each Coin Entry input:
+**Adds the following inputs to each Coin Entry input**:
 
 `initial`: The display name of this coins initial, used for displaying the value. Can be a simple string, or use minecraft text formatting. Should only result in a 1 or 2 character string. If not present, it will default to using the first character of the item name in lower-case.
 
