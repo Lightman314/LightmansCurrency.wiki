@@ -38,7 +38,7 @@ Each Coin Entry contains the following inputs:
 ### Display Types
 Below is a list of the included display types, and the required & optional inputs they add (and where they add them).
 
-#### Coin Display
+### Coin Display
 `"displayType": "lightmanscurrency:coin"`
 
 * Displays the coin value as a sum of the coin initials. e.g. 5 Netherite and 2 Diamond coins would display as `5n2d`.
@@ -50,7 +50,7 @@ Below is a list of the included display types, and the required & optional input
 
 `plural`: The name of the coin in a plural format, used for displaying the coins tooltips. Can be a simple string, or use minecraft text formatting. If not present, it will default to appending an `s` to the end of the coins name (or whatever format is defined in the `item.lightmanscurrency.generic.plural` language entry for your selected language).
 
-#### Number Display
+### Number Display
 `"displayType": "lightmanscurrency:number"`
 
 * Displays the coin value as a singular decimal value within a defined format. e.g. 5 of a coin worth 1.0 unit each would be displayed as `$5`
