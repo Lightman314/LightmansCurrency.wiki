@@ -1,11 +1,47 @@
 # Table Of Contents
 _Note: This page is a work in progress_
+
+## Basics
+* [Home](https://github.com/Lightman314/LightmansCurrency/wiki)
+* [Frequently Asked Questions](https://github.com/Lightman314/LightmansCurrency/wiki/Frequently-Asked-Questions)
+
 ## User Guides
-
-
+#### Basic Systems
+* [Basic Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Basic-Machines)
+* [Wallets](https://github.com/Lightman314/LightmansCurrency/wiki/Wallets)
+#### Traders
+* [Trading Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines)
+* [Network Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders)
+* [Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
+* [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate)
+* [Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
+* [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)
+#### Advanced Systems
+* [Bank Accounts & ATM](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM)
+* [Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
+* [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications)
+* [Taxes](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes)
+* [Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Tickets)
 
 ## Admin & Configuration
+* [Admin Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
+#### In-game Features
+* [Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
+* [Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
+#### Configuration
+* [Configuration](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration)
+* [Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
+* [ATM Data Config](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration)
+#### World & Modpack Tools
+* [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
 
 ### Mod Recipe Types
 
 ## Development & API
+* [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
+* [Mod Ports](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Ports)
+
+## Outdated Information
+* [1.16 Copper Coin Recipe Datapacks](https://github.com/Lightman314/LightmansCurrency/tree/LC-1.16/Recipe%20Datapacks)
+* [Master CoinList Config (Pre-2.2)](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-List-Config-(Pre%E2%80%902.2))
+* [Configuration (Pre 2.2)](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration-2.2.0.0%E2%80%90)
