@@ -34,8 +34,11 @@
 #### World & Modpack Tools
 * [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
 
-#### Resource Pack & Data Pack
-
+#### Data Pack Data
+* [Coin Mint Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-Mint-Recipe-Data)
+* [Ticket Station Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Ticket-Station-Recipe-Data)
+#### Resource Pack Data
+* [Item Position Data](https://github.com/Lightman314/LightmansCurrency/wiki/Item-Position-Data)
 
 
 ## Development & API
