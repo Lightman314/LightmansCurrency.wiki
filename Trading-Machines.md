@@ -1,52 +1,47 @@
 ## The Trading Core
 In order to craft any type of trader, you must first craft (or purchase) a trading core.
 
-![](https://i.imgur.com/DC50zeZ.png)
+![](https://i.imgur.com/K5QDtta.png)
 
 The trading core is the core part of every trader that handles the automatic distribution of money & items.
 
 ## Trading Machine List
 ### Shelves
-![](https://i.imgur.com/0ASMdhZ.png)
+![](https://i.imgur.com/CowWGfu.png)
 * Trade Count: 1
-* Special Notes: Can be crafted using any vanilla wood type.
+* Special Notes: Can be crafted using any supported wood type
 ### Display Case
-![](https://i.imgur.com/Qv97s5g.png)
+![](https://i.imgur.com/UKyaf9l.png)
 * Trade Count: 1
 ### Card Display
-![](https://i.imgur.com/UGGQMDn.png)
+![](https://i.imgur.com/hamWqWD.png)
 * Trade Count: 4
-* Special Notes: Can be crafted using any vanilla wood type.
+* Special Notes: Can be crafted using any supported wood type and any wool color
 ### Vending Machine
-![](https://i.imgur.com/tufh6Va.png)
+![](https://i.imgur.com/aMBYem3.png)
 * Trade Count: 6
-* Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water.
+* Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water
 ### Freezer
-![](https://i.imgur.com/O475iqD.png)
+![](https://i.imgur.com/WAqNH5N.png)
 * Trade Count: 8
-* Special Notes: The freezer door opens and closes like a chest when being used by a player. Color of the freezer depends on the color of concrete powder used to craft it.
+* Special Notes: The freezer door opens and closes like a chest when being used by a player. Color of the freezer depends on the color of concrete powder used to craft it
 ### Large Vending Machine
-![](https://i.imgur.com/pjYCLyr.png)
+![](https://i.imgur.com/RM11AXJ.png)
 * Trade Count: 12
-* Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water.
+* Special Notes: Can be dyed to all 16 vanilla colors in a crafting table, and washed white in a crafting table with a bucket of water
 
 ## Specialty Trader list
-Specialty traders behave similarly to your standard item trader, but have certain sale item restrictions and behavior.
+Specialty traders behave similarly to your standard item trader, but have certain sale item restrictions and behavior
 ### Armor Display
-![](https://i.imgur.com/Qvwpj0q.png)
+![](https://i.imgur.com/tgikaUp.png)
 * Trade Count: 4
 * Special Notes: Can only sell/purchase for 1 of each type of armor piece (Head/Body/Legs/Feet).
 
 ### Bookshelf
-![](https://i.imgur.com/bwDER56.png)
+![](https://i.imgur.com/UCMY9LX.png)
 * Trade Count: 10
-* Special Notes: Can be crafted using any vanilla wood type. Can only sell/purchase books, written/writable books, and enchanted books by default.
-* Customization: Modded books can be added to the tradable books list by giving them the "lightmanscurrency:tradeable/book" item tag via a data pack.
-
-### Ticket Kiosk
-![](https://i.imgur.com/SpEZAkW.png)
-* Trade Count: 4
-* Special Notes: Can only sell/purchase ticket materials or tickets. Tickets being sold must be defined by clicking on the slot with a Master Ticket. When selling tickets, it will automatically re-name the sold ticket to the defined custom name, and can/will print the ticket from any ticket materials within the traders storage.
+* Special Notes: Can be crafted using any supported wood type. Can only sell/purchase books, written/writable books, and enchanted books by default
+* Customization: Modded books can be added to the tradable books list by giving them the `lightmanscurrency:tradeable/book` item tag via a data pack
 
 ## Other Traders
 These traders are completely different from your Standard or Special Traders, but still use variations of the same menus, and are compatible with the Cash Register.
@@ -54,6 +49,7 @@ These traders are completely different from your Standard or Special Traders, bu
 * [Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
 * [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate-&-Tickets)
 * [Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
+* [Ticket Kiosk](https://github.com/Lightman314/LightmansCurrency/wiki/Tickets#ticket-kiosk)
 
 ## Trader Features
 * Traders are owner-protected, meaning that only the traders owner can access the traders storage or break the trader.
