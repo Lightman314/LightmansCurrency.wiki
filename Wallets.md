@@ -1,44 +1,51 @@
 ## How To Craft A Wallet
-There are 6 types of wallets that can be crafted.
+There are 7 types of wallets that can be crafted.
 ### Copper Wallet
-![](https://i.imgur.com/XwH3dOY.png)
-* Capacity: 6 stacks.
+![](https://i.imgur.com/tkMfpMY.png)
+* Default Capacity: 6 stacks.
 * Coin Exchanging: NO
 * Coin Pickup: NO
 * Bank Account: NO
 ### Iron Wallet
-![](https://i.imgur.com/wIYzHhN.png)
-* Capacity: 12 stacks.
+![](https://i.imgur.com/h5DYdFC.png)
+* Default Capacity: 12 stacks.
 * Coin Exchanging: YES
 * Coin Pickup: NO
 * Bank Account: NO
 ### Gold Wallet
-![](https://i.imgur.com/CTLZeHv.png)
-* Capacity: 18 stacks.
+![](https://i.imgur.com/c9hhc5N.png)
+* Default Capacity: 18 stacks.
 * Coin Exchanging: YES
 * Coin Pickup:YES
 * Bank Account: NO
 ### Emerald Wallet
-![](https://i.imgur.com/RExwr11.png)
-* Capacity: 24 stacks.
+![](https://i.imgur.com/fZzjlrG.png)
+* Default Capacity: 24 stacks.
 * Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: NO
 ### Diamond Wallet
-![](https://i.imgur.com/Q4YzwA6.png)
-* Capacity: 30 stacks.
+![](https://i.imgur.com/tKg6EGk.png)
+* Default Capacity: 30 stacks.
 * Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: NO
 ### Netherite Wallet
-![](https://i.imgur.com/Uy4oC8O.png)
-* Capacity: 36 stacks.
+![](https://i.imgur.com/bfIQkEs.png)
+* Default Capacity: 36 stacks.
 * Coin Exchanging: YES
 * Coin Pickup: YES
 * Bank Account: YES
 * Fireproof: YES
+### Nether Star Wallet
+![](https://i.imgur.com/IwtFucE.png)
+* Default Capacity: 54 Stacks.
+* Coin Exchanging: YES
+* Coin Pickup: YES
+* Bank Account: YES
+* Indestructible: YES
 
-In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level coin. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded.
+In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level material. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded.
 
 ## Wallet Features
 * Wallets can be equipped in the wallet slot in your Inventory Screen.
