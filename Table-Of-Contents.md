@@ -34,7 +34,9 @@
 #### World & Modpack Tools
 * [Persistent Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders)
 
-### Mod Recipe Types
+#### Resource Pack & Data Pack
+
+
 
 ## Development & API
 * [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
