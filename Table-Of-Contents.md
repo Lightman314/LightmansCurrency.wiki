@@ -1,5 +1,4 @@
 # Table Of Contents
-_Note: This page is a work in progress_
 
 ## Basics
 * [Home](https://github.com/Lightman314/LightmansCurrency/wiki)
