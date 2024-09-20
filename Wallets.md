@@ -44,25 +44,25 @@ There are 7 types of wallets that can be crafted.
 * Coin Pickup: YES
 * Bank Account: YES
 * Indestructible: YES
+* +1 to the Coin Magnet Enchantment level
+  * May not be noted in MC 1.21+ due to their system changes, but it will be visible via the wallet tooltip noting the wallets collection radius
 
 In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level material. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded.
 
 ## Wallet Features
-* Wallets can be equipped in the wallet slot in your Inventory Screen.
-* If the Curios API is installed, Wallets may be equipped in the Curios Wallet Slot.
-* Non-equipped wallets can still be opened by using them from your hotbar.
-* If you crouch while using a wallet, it will automatically equip it in addition to opening the wallet screen for you (disabled while Curios is installed, due to sync issues out of my control).
-* Equipped wallets will automatically interface with all traders, allowing you to make payments and collect change without the need to manually move your coins around.
-* Coin Magnet enchantment can be added to all wallets capable of coin pickup, and will increase the range from which coins will be collected.
+* Wallets can be opened and their contents accessed by using them from your hotbar
 
 ## Equipping your wallet
-Automatic collection of coins, and automatic trader interfacing will not work if your wallet is not equipped in an appropriate wallet slot.
+Most Wallet Features will not function if the wallet is not equipped to the appropriate slot. By default a wallet can be equipped to a new Wallet Slot that will appear in your inventory screen, however if Curios is installed that slot will not appear and you must instead equip the wallet into the Curios wallet slot.
 
-By default the wallet can be equipped in a wallet slot visible in your inventory. If this wallet slot overlaps with buttons or slots from another mod, its position can be changed in the [client config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#client-config).
+If Curios is not installed, you can quick-equip your wallet by using the Wallet from your hotbar while crouching
 
-Wallets can also be equipped without opening your inventory by shift-right clicking on them while holding it, if no other wallet is already equipped (disabled if curios is installed).
-
-If Curios is installed, the wallet can be equipped in a wallet slot added to the Curios API.
+Equipped wallets have the following abilities:
+* Can be opened by pressing the key-bind noted in the Wallets Tooltip (`V` by default)
+  * Tooltip may not show in older versions of LC
+* Wallets with the "Coin Pickup" ability will automatically take any coin items you personally pick up and place them in your wallet instead of your inventory
+* Money stored within equipped wallets can be used for any in-person monetary interaction such as purchasing or selling items from a trader.
+* Coin Magnet enchantment can be added to all wallets capable of coin pickup, and will increase the range from which coins will be collected.
 
 ## Wallet UI
 ![](https://i.imgur.com/qezpuNE.png)
@@ -76,7 +76,7 @@ Wallets with Coin Pickup capabilities will have another button below the exchang
 Wallets with Bank Account capabilities (Netherite Wallets by default) will have an ATM button in the top-left, allowing you to access the Wallet Bank Account UI.
 
 ## Wallet Bank Account UI
-![](https://i.imgur.com/8oFEfXQ.png)
+![](https://i.imgur.com/iPHWy37.png)
 
 The Wallet Bank Account UI, allows you to deposit/withdraw coins to/from your currently selected bank account, and/or change which bank account is selected.
 
