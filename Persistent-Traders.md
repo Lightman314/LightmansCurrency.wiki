@@ -7,11 +7,11 @@ As of v1.0.4.0, there is a new "persistentTraders.json" file that can be found i
 
 Persistent Traders are a tool intended for modpack developers, that allows you to have pre-defined Creative [Network Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) that will automatically be created in any single-player or multiplayer world. By default it will not have any traders, so you will need to either edit the file manually, or use a test world to define the persistent traders.
 
-Warning: As Persistent Traders are always creative, any data deemed insignificant (such as the traders item storage) will be lost when the world is reloaded or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repurcussions.
+Warning: As Persistent Traders are always creative, any data deemed insignificant (such as the traders item storage) will be lost when the world is reloaded or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repercussions.
 
 **Persistent Auctions**
 
-Persistent Auctions allow server owners to set certain items to be up for auction permanently. The behavior for persistent auctions is significantly different from that of persistent traders though, so I'll list their behaviour below.
+Persistent Auctions allow server owners to set certain items to be up for auction permanently. The behavior for persistent auctions is significantly different from that of persistent traders though, so I'll list their behavior below.
 
 * Checks the auction house every minute to check whether the auction should be created.
 * If no auction flagged as being created by a persistent auction with the same id, AuctionData will be generated based on the persistent auctions data.
@@ -22,14 +22,15 @@ Persistent Auctions allow server owners to set certain items to be up for auctio
 Running the /lcreload command will reload the persistent traders & auctions from file, removing the need to reboot the server to make changes.
 
 ## Creating a Persistent Trader In-Game
-![](https://i.imgur.com/V3Dkf9m.png)
+![](https://i.imgur.com/HTblAqK.png)
 
 As of v1.1.6.4, you can now create Persistent Traders in-game without the need to edit the file directly. The process for doing so is as follows:
 
 1. Place down any Trader of the type that you wish to create a Persistent Trader of.
 2. Set up the Trader to be in the same state you'd like the Persistent Trader to be in. (Define the trades/trade rules, change it's name, etc.)
 3. While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), open the Traders Settings.
-4. Input the desired "Owner Name" & ID into the text fields.
+3b. Navigate to the "Build Persistent Copy" settings tab
+4. Input the desired "Owner Name" & ID into the text fields
 4a. If no Owner Name is defined, will default to "Minecraft".
 4b. If no ID is defined, it will generate a non-conflicting id for you.
 5. Click on the "Create Persistent Trader" button in the bottom-left corner.
