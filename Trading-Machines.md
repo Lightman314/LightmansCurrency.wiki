@@ -152,30 +152,43 @@ On this tab you can add/remove other players from the list of allies. Simply typ
 On this tab you can define what permissions players on the ally list have. Note that some permissions require other permissions to work (i.e. they must have permissions to Access Settings in order to be capable of changing the trader's name, etc.)
 The permissions available for edit may/will depend on the traders type (e.g. only item traders will have the "Change Item Settings" permission)
 
-#### Notifications Tab
-![](https://i.imgur.com/NKSJRIX.png)
+#### Misc Settings Tab
+![](https://i.imgur.com/dIO6hZp.png)
 
-This tab has options related to the Traders notifications. Enabling Notifications on this tab, allows players to be notified in their personal [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications) whenever a player interacts with a trade. The notifications received are the same as those displayed in the Trader Logs tab.
+This tab has miscellaneous options that don't really warrant an entire tab for themselves alone.
 
-If Notify in Chat is enabled, you will also receive a push notification in your in-game chat whenever you receive a notification from this trader.
+###### Enable Search Box
+This option adds a search box to the customers interaction screen, allowing them to search for trades containing a specific item, etc. Recommended if your trader has a lot of trade offers for your customers to look through (especially if you utilize admin abilities to increase the traders offer count to a large amount)
+
+###### Link to Bank Account
+This option disables the traders local money storage, and makes it so that all money earned and/or paid through the trades is instead sourced from the owners bank account directly. Useful if you have a lot of traders you are trying to manage, and don't want to have to constantly walk around to all of your traders and collect the money manually.
+
+**Note**: This option will not appear if the traders current owner does not have a bank account to be linked to. For security reasons, this option is automatically disabled whenever the traders owner changes.
+
+###### Notifications
+Activating the "Notifications Enabled" option will make it so that the owner will be notified of all trades and other such notifications in the personal [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications) whenever a player interacts with a trade. The notifications received are the same as those displayed in the Trader Logs tab.
+
+If "Notify in Chat" is enabled, you will also receive a push notification in your in-game chat whenever you receive a notification from this trader.
 
 If the trader is owned by a Team, you can also customize which members of the team receive the notifications (only the owner, only the admins, or all members).
 
 #### External Input/Output Tab
 ![](https://i.imgur.com/vaLZh2M.png)
 
-This tab is unique to Item Traders. It allows you to define sides from which items can be added or extracted from the traders storage. If the green square is shown on that side, input/output is permitted from that side.
+This tab is unique to Item Traders, though it also appears in the Fluid & Energy traders added by LC Tech. It allows you to define sides from which items can be added or extracted from the traders storage. If the green square is shown on that side, input/output is permitted from that side.
 
 Items input are limited by what items are allowed in the Traders Storage. Items output are limited by items that are NOT being sold by any trades (even if the trade is not fully defined).
 
 **Note**: Since the Display Case does not rotate based on your placement angle, it's "back" will always be north, and "left" will always be west.
 
 #### Ownership Tab
-![](https://i.imgur.com/BftZY2U.png)
+![](https://i.imgur.com/KnMOP3N.png)
 
-On this tab you can transfer the traders ownership to another player, or to a Team. Please do so with caution, as transferring ownership cannot be undone without the new owner transfers the traders ownership back to you.
+On this tab you can transfer the traders ownership to another Player or to a Team. Please do so with caution, as transferring ownership cannot be undone without the new owner transfers the traders ownership back to you.
 
-Note that transferring ownership to another player/team will automatically disable the bank account link for security reasons.
+By default this screen will show a list of all known potential owners, with the current owner being placed at the very top, then showing any teams your a member of, followed by a list of known players. You can search through the list by typing in a player/teams name in the search box above the list, and if a player is not on the list, you can click the button on the top right to switch to manual input mode, upon which a text box will appear allowing you to manually type in a players username.
+
+As mentioned above, transferring ownership to another player/team will automatically disable the bank account link for security reasons.
 
 For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
 
