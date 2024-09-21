@@ -123,15 +123,23 @@ The Trader Logs Tab allows you to view the interaction logs stored by the trader
 The trader settings tab (formerly the trader settings screen), consists of several sub-tabs displayed on the right edge of the screen, each of which includes a different setting or customization option for you to edit.
 
 #### Trader Name Tab
-![](https://i.imgur.com/R2arFiY.png)
+![](https://i.imgur.com/TZVAb7G.png)
+
 On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
-If you have the Link bank account permission, a checkmark toggle button will appear, allowing you do enable or disable a bank account link. Full details on what this does can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#traders) (note that this does not work if the trader is owned by a team with no bank account).
+
+Towards the bottom, a "Pickup Entire Trader" button may be shown. Clicking on this allows to to pick up and move the trader elsewhere without losing the traders data/storage.
+
+Note: Even if the trader is a network trader, the trader cannot be interacted with while it's still in item form. If the item is somehow lost or destroyed while you're moving it, an admin can use the `/lcadmin traderdata recover <traderID>` command to re-create the item.
 
 If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the bottom-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders).
 
 While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you can also forcibly add/remove trades (between 1 & 100) by clicking the +/- buttons that appear next to the creative toggle button.
 
-While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders), persistent trader options appear at the bottom. More details on how this works can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#creating-a-persistent-trader-in-game)!
+#### Persistent Trader Tab
+![](https://i.imgur.com/HTblAqK.png)
+
+This tab will only appear while in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders).
+More details on how this works can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#creating-a-persistent-trader-in-game)!
 
 #### Trader Allies Tab
 ![](https://i.imgur.com/rRWADyg.png)
