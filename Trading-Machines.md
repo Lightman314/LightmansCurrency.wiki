@@ -172,6 +172,11 @@ If "Notify in Chat" is enabled, you will also receive a push notification in you
 
 If the trader is owned by a Team, you can also customize which members of the team receive the notifications (only the owner, only the admins, or all members).
 
+#### Tax Settings Tab
+![](https://i.imgur.com/VBwWkuD.png)
+
+This tab allows you to edit any settings related to the [Tax Collectors](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes). At the present moment, the only relevant option is the acceptable tax rate which can be increased or lowered by clicking on the +/- buttons next to the label. If the Tax Rate applied by all relevant Tax Collectors exceeds this tax rate the trader will lock itself from further interaction until this issue is resolved.
+
 #### External Input/Output Tab
 ![](https://i.imgur.com/vaLZh2M.png)
 
@@ -191,6 +196,25 @@ By default this screen will show a list of all known potential owners, with the 
 As mentioned above, transferring ownership to another player/team will automatically disable the bank account link for security reasons.
 
 For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
+
+### Statistics Tab
+![](https://i.imgur.com/YiFRvez.png)
+
+This tab allows you to view various statistics about the trader such as how much money it's paid, earned, how many times it's been interacted with, etc.
+
+Players with Settings permissions can wipe the stats clean for a clean slate.
+
+### Tax Information Tab
+![](https://i.imgur.com/fkFfxBe.png)
+
+This tab displays useful details about which [Tax Collectors](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes) are currently applying taxes to this trader, and what tax rate they're applying. The Tax Collectors name will change color depending on it's current status:
+* Green: Means that this Tax Collector is currently taxing this Trader
+* Gray: Means that this Tax Collector _can_ tax this Trader, but does not yet have your consent to do so
+* Red: Means that this Tax Collector has been intentionally blocked from taxing this trader by an Admin
+
+If a Tax Collector _wishes_ to apply taxes to this trader, but does not currently (which will occur if a Tax Collector is not activated until after your trader is placed), there will be a button to the right of it's Tax Rate asking you if you "Accept" its taxes, making it so that your trader will be taxed by it in the future.
+
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you will see an [X] button to the left of each Tax Collectors tax rate as well. Clicking this will toggle whether this trader should ignore all taxes from this Tax Collector (and thus change it's name to Red as noted above)
 
 ## Network Traders
 There are also network traders, which behave the same but can be accessed from any location via a Trading Terminal, details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
