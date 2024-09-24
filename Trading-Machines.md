@@ -123,9 +123,11 @@ The Trader Logs Tab allows you to view the interaction logs stored by the trader
 The trader settings tab (formerly the trader settings screen), consists of several sub-tabs displayed on the right edge of the screen, each of which includes a different setting or customization option for you to edit.
 
 #### Trader Name Tab
-![](https://i.imgur.com/TZVAb7G.png)
+![](blob:https://imgur.com/496f42be-c5d5-44b6-a113-fbd189b97099)
 
 On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
+
+If the trader is a [Network Trader](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) or has a [Network Upgrade](https://github.com/Lightman314/LightmansCurrency/wiki/Machine-Upgrades#network-upgrade), a phantom slot will also be drawn and placing any item within that slot will allow you to customize the traders icon on the Trading Terminal to that item instead.
 
 Towards the bottom, a "Pickup Entire Trader" button may be shown. Clicking on this allows to to pick up and move the trader elsewhere without losing the traders data/storage.
 
