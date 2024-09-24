@@ -2,7 +2,7 @@
 A universal trader behaves exactly like a normal [Trading Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines), however unlike normal traders they can be accessed from anywhere by using a Trading Terminal. As such they are useful for creating online shops that all players can interact with from the comfort of their own base, however they are slightly more expensive to craft, requiring an eye of ender to make the wireless item interactions from across dimensions.
 
 ## Trading Terminal
-There are two  Trading Terminal blocks that can be crafted, one that made from stone that looks like a computer monitor, and one made from Amethyst to more easily fit in to a low-tech environment. Both Terminals have an item version that can be interchanged at will in the crafting grid for easier access from your inventory or (if Curios is installed) with a key-bind while equipped.
+There are two  Trading Terminal blocks that can be crafted, one that made from stone that looks like a computer monitor, and one made from Amethyst to more easily fit in to a low-tech environment. Both Terminals have an item version that can be interchanged at will in the crafting grid for easier access by using it from your hotbar, or (if Curios is installed) with a key-bind while equipped.
 
 ![](https://i.imgur.com/MztbCmu.png)![](https://i.imgur.com/wWwRdDD.png)
 
