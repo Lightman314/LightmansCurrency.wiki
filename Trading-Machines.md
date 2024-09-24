@@ -112,7 +112,7 @@ The two arrow buttons are quick interaction buttons that allow you to quickly co
 
 This tab allows you to change the trades type, set the price (if applicable), or set a trades item to an item that you don't have in your inventory (if said item is an input). The current trade type is displayed in the button on the top-right, and clicking it will cycle the trade through the valid trade types (sale -> purchase -> barter). The currently selected portion of the trade will have a small arrow above it. If the price is selected, a price selection widget will appear that you can use to define the trades price. If an item is selected, a Custom Name input will appear (if the selected item is an output), or an item selection widget will appear where you can search for items and define the trade with an item from that list (if the selected item is an input).
 
-When this tab is selected, a Trade Rule button will appear in the top-right of the screen, allowing you to edit trade rules that only apply to this trade (note that this is separate from the Trade Rule tab mentioned below).
+When this tab is selected, a Trade Rule button will appear in the top-right of the screen, allowing you to edit trade rules that only apply to this trade. See the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) page for more details on how Trade Rules work.
 
 ### Trader Logs Tab
 ![](https://i.imgur.com/8UN9xJ2.png)
@@ -217,6 +217,10 @@ This tab displays useful details about which [Tax Collectors](https://github.com
 If a Tax Collector _wishes_ to apply taxes to this trader, but does not currently (which will occur if a Tax Collector is not activated until after your trader is placed), there will be a button to the right of it's Tax Rate asking you if you "Accept" its taxes, making it so that your trader will be taxed by it in the future.
 
 If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you will see an [X] button to the left of each Tax Collectors tax rate as well. Clicking this will toggle whether this trader should ignore all taxes from this Tax Collector (and thus change it's name to Red as noted above)
+
+### Trader Rules Tab
+
+This tab allows you to edit the Trade Rules that apply to the entire trader. See the [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules) page for more details on how Trade Rules work.
 
 ## Network Traders
 There are also network traders, which behave the same but can be accessed from any location via a Trading Terminal, details of which can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders).
