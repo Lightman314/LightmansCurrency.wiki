@@ -1,11 +1,7 @@
-
-***
 ## Recipes
-![](https://i.imgur.com/8pdWRl8.png)
+![](https://i.imgur.com/UVMbM2i.png)
 
-![](https://i.imgur.com/y4RIP05.png)
-
-The ATM machine is used to exchange coins for other coins of the same value, as well as accessing your bank account(s) to deposit or withdraw coins. There are two variants, one that can be used in your inventory, and the other that must be placed to be interacted with.
+The ATM machine is used to exchange coins for other coins of the same value, as well as accessing your bank account(s) to deposit or withdraw coins. The ATM also has an item version that can be interchanged at will in the crafting grid for easier access by using it from your hotbar, or (while Curios is installed) with a key-bind while equipped.
 
 ### Coin Exchange Tab
 ![](https://i.imgur.com/Bef6S0M.png)
