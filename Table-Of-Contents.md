@@ -19,6 +19,7 @@
 * [Bank Accounts & ATM](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM)
 * [Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
 * [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications)
+* [Machine Upgrades](https://github.com/Lightman314/LightmansCurrency/wiki/Machine-Upgrades)
 * [Taxes](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes)
 * [Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Tickets)
 
