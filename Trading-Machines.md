@@ -123,7 +123,7 @@ The Trader Logs Tab allows you to view the interaction logs stored by the trader
 The trader settings tab (formerly the trader settings screen), consists of several sub-tabs displayed on the right edge of the screen, each of which includes a different setting or customization option for you to edit.
 
 #### Trader Name Tab
-![](blob:https://imgur.com/496f42be-c5d5-44b6-a113-fbd189b97099)
+![](https://i.imgur.com/71AeUxb.png)
 
 On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
 
