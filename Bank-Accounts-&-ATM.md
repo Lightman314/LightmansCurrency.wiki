@@ -11,13 +11,13 @@ To exchange coins, simply place the coins you wish to exchange in one of the ATM
 This page is fully configurable so that modpack makers can change the coin exchange options to match the coins that their mod has registered. Details on how to do so can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration).
 
 ### Account Selection Tab
-![](https://i.imgur.com/iSYILzH.png)
+![](https://i.imgur.com/nA3iP98.png)
 
-This tab allows you to select which bank account you wish to interact with on the Account Management Tab. By default your personal account will be selected, thus the button will be greyed out. If you are a member of any teams with a Team bank account, and you have permission to access their bank account the team will show up on the team selection list to be selected.
+This tab allows you to select which bank account you wish to interact with on the Account Management Tab. By default your currently selected account will appear on the list, and all other accounts you have access to will be listed below.
 
 Note that the bank account you select here will remain selected until you either select another account, or lose access to a selected team bank account.
 
-If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), a Command Block button will appear in the top-right allowing you to access the Account Admin Selection where you can gain admin access to other players personal bank accounts. All teams with a bank account will also be select-able in the team selection list as well.
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), a Command Block button will appear in the top-right allowing you to access the Account Admin Selection where you can gain admin access to other players personal bank accounts by typing their name in the Text Box
 
 #### Account Admin Selection
 ![](https://i.imgur.com/uz1rjke.png)
@@ -25,19 +25,22 @@ If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki
 This version of the Account Selection Tab allows you to type in a players name, and thusly access their bank account on the other tabs as though you were them. After typing in the players name and clicking the button, an appropriate response will be printed below (error if there's no player with that name, or a success message if you select their account) once you receive the response from the server (and thus lag may cause delays in the response).
 
 ### Account Management Tab
-![](https://i.imgur.com/Yvpkwix.png)
+![](https://i.imgur.com/YwBAiyh.png)
 
-This tab allows you to deposit or withdraw coins from the selected bank account. The accounts current balance is displayed below the Deposit & Withdraw buttons. You can deposit coins by placing them in the 9 coin slots above your inventory and clicking the Deposit button, and you can also use the Coin Value widget at the top to define a specific amount of coins to deposit should should you wish to do so, although if no amount is defined it will simply deposit every coin in the coin slots. You can withdraw coins from the account by selecting the amount to Withdraw in the Coin Value widget at the top, and clicking the Withdraw button. If you ever attempt to deposit or withdraw more coins than available, it will automatically deposit or withdraw the maximum amount allowed.
+This tab allows you to deposit or withdraw coins from the selected bank account. The accounts current balance is displayed below the Deposit & Withdraw buttons. You can deposit coins by placing them in the 9 coin slots above your inventory and clicking the Deposit button, and you can also use the Money Value input at the top to define a specific amount of coins to deposit should should you wish to do so, although if no amount is defined it will simply deposit every coin in the coin slots. You can withdraw coins from the account by selecting the amount to Withdraw in the Money Value input at the top, and clicking the Withdraw button. If you ever attempt to deposit or withdraw more coins than available, it will automatically deposit or withdraw the maximum amount allowed.
 
 _Friendly Reminder_: You can hold down the Shift key to increase the coin difference when pressing an arrow button on the Coin Value widget, and hold the control key to multiply that amount by 10x.
 
 ### Balance Notification Tab
-![](https://i.imgur.com/pBwVvrq.png)
+![](https://i.imgur.com/0gvRXwO.png)
 
 This tab allows you to select a balance level on which you wish to be notified of your bank accounts balance via a [Notification](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications). It doesn't have much application for everyday use, but is intended as a tool to let you know you need to deposit more money into your bank account if you have a Trader or a Trader Interface linked to your bank account and it's used up all (or most) of its available funds.
 
 If no value is defined, then you will not receive any notifications about your accounts balance.
 If this is defined for a Team-Owned bank account, the notification will be sent all members of the team that are capable of accessing the bank account.
+You may define a single notification limit per money type (i.e. get a notification when under 10n OR when there's less than 100CC in your bank account)
+
+This tab also has a button allowing you to reset all [ATM Cards](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Cards-&-Prepaid-Cards) linked to this bank account, making all ATM Cards unusable until they're re-linked by a player who has access to this account.
 
 ### Account Log Tab
 ![](https://i.imgur.com/42q7UKo.png)
