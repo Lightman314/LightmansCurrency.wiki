@@ -123,7 +123,7 @@ The Trader Logs Tab allows you to view the interaction logs stored by the trader
 The trader settings tab (formerly the trader settings screen), consists of several sub-tabs displayed on the right edge of the screen, each of which includes a different setting or customization option for you to edit.
 
 #### Trader Name Tab
-![](https://i.imgur.com/71AeUxb.png)
+![](https://i.imgur.com/03vSBio.png)
 
 On this tab you can change and/or reset the traders custom display name, as would appear in the title of the storage/trader screen.
 
@@ -175,7 +175,7 @@ If "Notify in Chat" is enabled, you will also receive a push notification in you
 If the trader is owned by a Team, you can also customize which members of the team receive the notifications (only the owner, only the admins, or all members).
 
 #### Tax Settings Tab
-![](https://i.imgur.com/VBwWkuD.png)
+![](https://i.imgur.com/Sw0ojAt.png)
 
 This tab allows you to edit any settings related to the [Tax Collectors](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes). At the present moment, the only relevant option is the acceptable tax rate which can be increased or lowered by clicking on the +/- buttons next to the label. If the Tax Rate applied by all relevant Tax Collectors exceeds this tax rate the trader will lock itself from further interaction until this issue is resolved.
 
@@ -200,14 +200,14 @@ As mentioned above, transferring ownership to another player/team will automatic
 For more details on how to create a team, and how they interact with traders go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Teams).
 
 ### Statistics Tab
-![](https://i.imgur.com/YiFRvez.png)
+![](https://i.imgur.com/DT08BRA.png)
 
 This tab allows you to view various statistics about the trader such as how much money it's paid, earned, how many times it's been interacted with, etc.
 
 Players with Settings permissions can wipe the stats clean for a clean slate.
 
 ### Tax Information Tab
-![](https://i.imgur.com/fkFfxBe.png)
+![](https://i.imgur.com/3rnAIRu.png)
 
 This tab displays useful details about which [Tax Collectors](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes) are currently applying taxes to this trader, and what tax rate they're applying. The Tax Collectors name will change color depending on it's current status:
 * Green: Means that this Tax Collector is currently taxing this Trader
