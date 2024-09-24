@@ -19,16 +19,16 @@ Clicking on an entry will open that network trader's Trading Screen, allowing yo
 
 ## Network Trader List
 ### Item Network Trader T1
-![](https://i.imgur.com/McOr4ZO.png)
+![](https://i.imgur.com/j4vrEEA.png)
 * Trade Count: 4
 ### Item Network Trader T2
-![](https://i.imgur.com/Ignd17C.png)
+![](https://i.imgur.com/W3XpTBT.png)
 * Trade Count: 8
 ### Item Network Trader T3
-![](https://i.imgur.com/nz7bvHx.png)
+![](https://i.imgur.com/2r0OiuS.png)
 * Trade Count: 12
 ### Item Network Trader T4
-![](https://i.imgur.com/hCIBuO9.png)
+![](https://i.imgur.com/qDuBOHc.png)
 * Trade Count: 16
 
 Note: Most normal traders can be given a [Network Upgrade](https://github.com/Lightman314/LightmansCurrency/wiki/Machine-Upgrades#network-upgrade) which will make them appear on the Terminals list just like any normal Network Trader
