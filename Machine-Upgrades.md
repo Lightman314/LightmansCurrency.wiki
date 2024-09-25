@@ -1,5 +1,6 @@
 # Machine Upgrades
-*WIP*
+
+Many machine 
 
 ### Network Upgrade
 *WIP*
