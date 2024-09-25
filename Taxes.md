@@ -1,7 +1,7 @@
 **NOTE** This page is still a work in progress!
 
 ## The Tax Collector
-![](https://i.imgur.com/41DLkgj.png)
+![](https://i.imgur.com/umSdfrE.png)
 
  The Tax Collector is the only method of applying any form of Taxes on the economy. It does so by applying a percentage-based sales tax on all [Trading Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines) within a defined area. Admins may create/access a Server-wide Tax Collector via the `/lcadmin taxes openServerTax` command.
 
@@ -62,16 +62,12 @@ This tab allows you to view some more detailed info about the Tax Collector and 
 You can clear the data by clicking the "Clear Stats" button in the top-right of the menu.
 
 ### Ownership Tab
-*WIP*
+[](https://i.imgur.com/nFrfBJg.png)
 
-This tab allows the you to change the Tax Collectors owner.
-
-Simply type the players name into the text box and click the "Transfer Ownership" button to give ownership to another player.
-
-To transfer ownership to a Team click the mode toggle button in the top-right, select the team from the list, and click the "Transfer Ownership" button.
+This tab allows the you to change the Tax Collectors owner. Behaves exactly like the Traders [Ownership Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#ownership-tab)
 
 ### Admin Options
-*WIP*
+![](https://i.imgur.com/K44mwDn.png)
 
 This tab only appears to players who are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), and contains the following options.
 
@@ -79,7 +75,10 @@ This tab only appears to players who are in [Admin Mode](https://github.com/Ligh
 * `Infinite Range`: When enabled this Tax Collector will attempt to tax all traders within that dimension.
 
 ## Taxes on Traders
-*WIP*
+
+Traders have their own settings and behaviour around Tax Collectors. See their pages about their respective [Tax Information Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#tax-information-tab) and [Tax Settings Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#tax-settings-tab).
+
+In addition to the info listed there, whenever a Trader is placed within a taxable area it will send a message to the player in chat informing them that taxes may apply.
 
 ## Additional Notes:
 * The Area of a Tax Collector is always centered around the Tax Collector block, so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
