@@ -24,4 +24,12 @@ The button at the bottom toggles whether the Coin Exchange is allowed to happen 
 
 ![](https://i.imgur.com/fhqdHLu.png)![](https://i.imgur.com/vqxk0fl.png)
 
+The Coin Magnet Upgrade has 4 levels with increasing range. While equipped and active, the Money Chest will automatically collect coins within the given radius around the chest.
+
+### Bank Upgrade
+
+*WIP*
+
+### Security Upgrade
+
 *WIP*
