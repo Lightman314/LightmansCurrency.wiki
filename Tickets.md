@@ -28,3 +28,12 @@ All machines that directly handle & consume tickets (only the [Paygate](https://
 ![](https://i.imgur.com/Q52zpmA.png)
 
 The ticket kiosk is a unique trader that can handle 4 trade slots, but can only sell or purchase ticket-related items. However it has the advantage of having a built-in ticket machine, such that you can define a ticket sale with a master ticket and it will be able to print and sell child tickets so long as ticket crafting materials are in stock. It's also unique in that when it prints a ticket, said ticket will be named to the name defined in the Display Name field in the Price Screen.
+
+## Ticket Commands
+
+Two ticket-related commands are available for convenience:
+
+* `/tickets create <color>` will create a new Master Ticket with the given color
+* `/tickets changeColor <color>` will change the color of any ticket held in the players hand to the given color
+
+Color arguments above can be either a color name (YELLOW,RED, etc.) or a hex code (0xFFFFFF, etc.)
