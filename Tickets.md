@@ -18,9 +18,11 @@ Once you've crafted a master ticket, you can place it in the far-left slot and t
 Note: Tickets & Passes have the same recipe, however a preview of the resulting item is always shown in the phantom slot in the top-right corner of the menu. Using the scroll wheel while hovering over that slot will change the item you will craft, and it will be noted in the tooltip that there are multiple possible results and that you can use the scroll wheel to switch recipe targets.
 
 ### Ticket Crafting Materials
-There are 2 types of tickets you can make, Paper Tickets, and Golden Tickets. Both are functionally the same, however one is crafted from paper, while the other from gold. All machines that directly handle & consume tickets (only the [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate) at this point) will create a Ticket Stub in its place allowing for all tickets to be recycled after use.
+There are 2 types of tickets you can make, Paper Tickets, and Golden Tickets. Both are functionally the same, however one is crafted from paper, while the other from gold.
 
 Note: New Tickets can also be crafted by recycling old & unwanted Master Tickets, Tickets, Passes, and/or Ticket Stubs of the same variety.
+
+All machines that directly handle & consume tickets (only the [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate) at this point) will create a Ticket Stub in its place allowing for all tickets to be recycled after use.
 
 ## Ticket Kiosk
 ![](https://i.imgur.com/Q52zpmA.png)
