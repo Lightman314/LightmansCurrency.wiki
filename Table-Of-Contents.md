@@ -23,6 +23,7 @@
 * [Bank Accounts & ATM](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM)
 * [Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
 * [Notifications](https://github.com/Lightman314/LightmansCurrency/wiki/Notifications)
+* [Trader Interfaces](https://github.com/Lightman314/LightmansCurrency/wiki/Trader-Interfaces)
 * [Taxes](https://github.com/Lightman314/LightmansCurrency/wiki/Taxes)
 #### Experimental Features
 * [ATM Cards & Prepaid Cards](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Cards-&-Prepaid-Cards)
