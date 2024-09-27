@@ -49,5 +49,14 @@ While in Withdraw Mode, the upgrade with withdraw money from the bank account un
 In either mode, if the withdraw/deposit interaction results in the chest containing more items than it can hold, the overflow items will be stored within the upgrade and the upgrade will cease to function until said overflow items are removed (a chest button will appear in the top-right corner what you can click to collect the overflow items into your inventory).
 
 ### Security Upgrade
+![](https://i.imgur.com/Ugbx4oG.png)
 
-*WIP*
+![](https://i.imgur.com/uF2mmqI.png)
+
+The Security Upgrade allows you to limit who can access the chest to either only yourself, or members of your team. The tab for this upgrade is a simple [Ownership Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#ownership-tab) tab similar to the one on various other machines.
+
+The main things of note are as follows:
+* By default, the upgrade will NOT have a defined owner. You will need to select yourself as the owner manually for the protection to start taking effect.
+* The Security Upgrade does not in any way prevent or protect the chest from having items removed via item automation (hoppers, etc.)
+* Only the Team Admins can access the Security Upgrade's tab when a Money Chest is owned by a team, however they can still remove the upgrade from the upgrade slot
+* The Security Upgrade cannot be disabled (may not apply to older LC versions)
