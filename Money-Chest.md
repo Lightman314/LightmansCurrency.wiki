@@ -11,7 +11,7 @@ The Money Chest has a standard 27 slot item storage that can hold any registered
 ## Money Chest Upgrades
 
 ### Coin Exchange Upgrade
-![](https://i.imgur.com/evfMI47.png)
+![](https://i.imgur.com/Aiz2bQh.png)
 
 ![](https://i.imgur.com/wC0Y6NZ.png)
 
@@ -27,8 +27,26 @@ The button at the bottom toggles whether the Coin Exchange is allowed to happen 
 The Coin Magnet Upgrade has 4 levels with increasing range. While equipped and active, the Money Chest will automatically collect coins within the given radius around the chest.
 
 ### Bank Upgrade
+![](https://i.imgur.com/mGvE36e.png)
 
-*WIP*
+![](https://i.imgur.com/hbH3IE8.png)
+
+The Bank Upgrade allows the Money Chest to automatically deposit or withdraw money from a defined bank account. This upgrade adds two new tabs to the chest, one strictly for selecting the bank account, and another for more advanced settings.
+
+![](https://i.imgur.com/crSAPe6.png)
+
+The large button at the top of this tab allows you to toggle the upgrades mode from Deposit mode to Withdraw mode, etc.
+
+The Money Value input defines the target value. This value is used differently depending on the mode.
+
+While in Deposit Mode, the upgrade will deposit all contents of the chest once the stored contents hit the target value
+* If no target value is defined, it will simply deposit all contents regardless of their type or value
+* If a target value is defined, it will only deposit coins of the same value type as the target
+
+While in Withdraw Mode, the upgrade with withdraw money from the bank account until the chest contains coins of the defined value
+* If no target value is defined, no money will be withdrawn
+
+In either mode, if the withdraw/deposit interaction results in the chest containing more items than it can hold, the overflow items will be stored within the upgrade and the upgrade will cease to function until said overflow items are removed (a chest button will appear in the top-right corner what you can click to collect the overflow items into your inventory).
 
 ### Security Upgrade
 
