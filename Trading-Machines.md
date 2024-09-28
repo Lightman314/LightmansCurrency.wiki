@@ -149,7 +149,7 @@ More details on how this works can be found [here](https://github.com/Lightman31
 On this tab you can add/remove other players from the list of allies. Simply type the account name into the text box, and click the Add button to add them to the list, or click the Remove button to remove them from the list.
 
 #### Ally Permissions Tab
-![](https://i.imgur.com/IWFtPv5.png)
+![](https://i.imgur.com/d0m7GWX.png)
 
 On this tab you can define what permissions players on the ally list have. Note that some permissions require other permissions to work (i.e. they must have permissions to Access Settings in order to be capable of changing the trader's name, etc.)
 The permissions available for edit may/will depend on the traders type (e.g. only item traders will have the "Change Item Settings" permission)
