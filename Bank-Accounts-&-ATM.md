@@ -17,7 +17,7 @@ This tab allows you to select which bank account you wish to interact with on th
 
 Note that the bank account you select here will remain selected until you either select another account, or lose access to a selected team bank account.
 
-If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), a Command Block button will appear in the top-right allowing you to access the Account Admin Selection where you can gain admin access to other players personal bank accounts by typing their name in the Text Box
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), a Command Block button will appear in the top-right allowing you to access the Account Admin Selection where you can gain admin access to other players personal bank accounts by typing their name in the Text Box
 
 #### Account Admin Selection
 ![](https://i.imgur.com/uz1rjke.png)
