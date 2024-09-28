@@ -86,4 +86,4 @@ In addition to the info listed there, whenever a Trader is placed within a taxab
 * Only monetary exchanges will be taxed. If a player wishes to avoid sales tax from a Tax Collector, they **can** use barter trades to avoid being taxed, and this will remain a possibility until the end of time.
 
 ## Tax Collector Configuration
-The Tax Collector has various config options to limit the use of Tax Collectors in the [Server Config](https://github.com/Lightman314/LightmansCurrency/wiki/Config-Files#server-config).
+The Tax Collector has various config options to limit the use of Tax Collectors in the [Server Config](https://github.com/Lightman314/LightmansCurrency/wiki/Config-Files#server-config) such as setting a maximum tax rate and making it so that only admins can activate a Tax Collector.
