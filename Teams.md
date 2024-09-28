@@ -70,6 +70,8 @@ The "Separate Admin Salaries" toggle enables the Admin Salary input, and makes i
 
 If the Admin Salary is separated from the Member Salary, the Salary trigger will still function even if one of the two salaries is undefined. There is also no requirement that the two salaried be the same type of money (so admins can be paid in Chocolate Coins, whereas members are paid in Normal Coins, etc.)
 
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), a Creative Toggle button will appear in the top-right corner. Clicking this will enable/disable creative salaries. While a team has Creative Salaries enabled, the salaries will be paid without taking out or requiring money in the Teams Bank Account.
+
 Note: Only the Teams Owner can access the Admin Salary inputs, so admins can't change their own salaries.
 
 ### Team Statistics Tab
