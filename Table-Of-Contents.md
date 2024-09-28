@@ -32,6 +32,7 @@
 
 ## Admin & Configuration
 * [Admin Features](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features)
+* [Money Value Arguments](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments)
 #### In-game Features
 * [Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
 * [Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
