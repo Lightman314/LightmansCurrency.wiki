@@ -18,7 +18,7 @@ When a Tax Collector is placed it will start displaying the Area around it to it
 Notes about the Area display:
 * Color changes depending on the Tax Collectors active status (red for inactive, green for active).
 * Non-owners of the Tax Collector will see the area in yellow if active (and cannot see the area at all if it's inactive)
-* Players in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) will always see the area in the same colors the owner would see.
+* Players in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode) will always see the area in the same colors the owner would see.
 
 ### Main Settings Tab
 ![](https://i.imgur.com/9DIDWLq.png)
@@ -27,7 +27,7 @@ This tab gives you access to most of the Tax Collectors important settings.
 
 You can collect the Tax Collectors stored money by clicking the "Collect Money" button in the top-right of the menu. Note: This button is visible from all tabs, and will be hidden if the Tax Collector is linked to a bank account.
 
-The "Active" text in the top-left has a different color depending on if it is currently active (red for inactive, green for active). Click the checkbox to its left to Activate the Tax Collector. Admins can make it so that only players in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) can activate Tax Collectors, so if the checkbox is not there contact your server admins to request permission.
+The "Active" text in the top-left has a different color depending on if it is currently active (red for inactive, green for active). Click the checkbox to its left to Activate the Tax Collector. Admins can make it so that only players in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode) can activate Tax Collectors, so if the checkbox is not there contact your server admins to request permission.
 
 Just below that is the Tax Rate setting. Press the +/- button to increase/decrease the Tax Rate by 1% (hold shift to change by 10%). This will determine what percentage of money you will collect.
 
@@ -69,7 +69,7 @@ This tab allows the you to change the Tax Collectors owner. Behaves exactly like
 ### Admin Options
 ![](https://i.imgur.com/K44mwDn.png)
 
-This tab only appears to players who are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), and contains the following options.
+This tab only appears to players who are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), and contains the following options.
 
 * `Force Acceptance`: When enabled, all machines within the area will be taxed regardless of whether they were placed before the Tax Collector was. Does not prevent the Traders "Acceptable Tax Rate" setting from locking the trader.
 * `Infinite Range`: When enabled this Tax Collector will attempt to tax all traders within that dimension.
@@ -84,3 +84,6 @@ In addition to the info listed there, whenever a Trader is placed within a taxab
 * The Area of a Tax Collector is always centered around the Tax Collector block, so make sure you place your Tax Collector in the approximate center of the area you wish to tax (you may take advantage of the vertical offset to hide it underground so that only staff can see the block).
 * The taxes collected will always be rounded down (e.g. A 1% sales tax applied to a 99 copper coin purchase will round down to 0 money collected as 99/100 < 1)
 * Only monetary exchanges will be taxed. If a player wishes to avoid sales tax from a Tax Collector, they **can** use barter trades to avoid being taxed, and this will remain a possibility until the end of time.
+
+## Tax Collector Configuration
+The Tax Collector has various config options to limit the use of Tax Collectors in the [Server Config](https://github.com/Lightman314/LightmansCurrency/wiki/Config-Files#server-config).
