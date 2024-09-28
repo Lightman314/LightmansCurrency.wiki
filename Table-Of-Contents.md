@@ -6,7 +6,7 @@
 
 ## User Guides
 #### Basic Systems
-* [Basic Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Basic-Machines)
+* [Coin Mint](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-Mint)
 * [Wallets](https://github.com/Lightman314/LightmansCurrency/wiki/Wallets)
 #### Traders
 * [Trading Machines](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines)
@@ -15,6 +15,7 @@
 * [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate)
 * [Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
 * [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)
+* [Cash Register](https://github.com/Lightman314/LightmansCurrency/wiki/Cash-Register)
 #### Misc
 * [Money Chest](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Chest)
 * [Machine Upgrades](https://github.com/Lightman314/LightmansCurrency/wiki/Machine-Upgrades)
