@@ -1,6 +1,6 @@
 # Mod Configuration
 
-**IMPORTANT NOTE** This page lists how things are configured in LC Forge v2.2.0.1 or newer. To view documentation for older versions of LC Forge, or for LC Fabric, please go here.
+**IMPORTANT NOTE** This page lists how things are configured in LC Forge v2.2.0.1 or newer. To view documentation for older versions of LC Forge, or for LC Fabric, please go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration-2.2.0.0%E2%80%90).
 
 As a Currency/Economy mod, Lightman's Currency has a lot of configuration options to help you balance your economy in any way you wish. Below is a more detailed list of all configuration options and what they change.
 
