@@ -1,4 +1,4 @@
-# Mod Configuration
+# Config Files
 
 **IMPORTANT NOTE** This page lists how things are configured in LC Forge v2.2.0.1 or newer. To view documentation for older versions of LC Forge, or for LC Fabric, please go [here](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration-2.2.0.0%E2%80%90).
 
