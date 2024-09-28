@@ -36,7 +36,7 @@
 * [Game Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Game-Rules)
 * [Commands](https://github.com/Lightman314/LightmansCurrency/wiki/Commands)
 #### Configuration
-* [Config Files](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration)
+* [Config Files](https://github.com/Lightman314/LightmansCurrency/wiki/Config-Files)
 * [Master Coin List Config](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config)
 * [ATM Data Config](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Exchange-Option-Configuration)
 #### World & Modpack Tools
