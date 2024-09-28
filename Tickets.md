@@ -40,4 +40,4 @@ Color arguments above can be either a color name (YELLOW,RED, etc.) or a hex cod
 
 ## Ticket Recipes
 
-The Ticket Station can have customized recipes created. See the [Ticket Station Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Ticket-Station-Recipe-Data) page for details on how these recipes are formatted if you wish to add your own with a datapack.
+The Ticket Station can have customized recipes loaded from a data pack. See the [Ticket Station Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Ticket-Station-Recipe-Data) page for details on how these recipes are formatted if you wish to add your own.
