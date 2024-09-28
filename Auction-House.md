@@ -28,7 +28,7 @@ You can cancel an Auction by clicking on it from the Basic Trade Edit tab in the
 
 If an auction is cancelled after someone has made a bid, the money will be returned to the last bidder's personal storage.
 
-If in Admin Mode, you will see all Auctions on the Basic Trade Edit tab, and can cancel another players auction. Note that items returned to storage will be sent to the auction owners storage, not yours, so if you need to confiscate an item, you should return the items to your inventory.
+If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), you will see all Auctions on the Basic Trade Edit tab, and can cancel another players auction. Note that items returned to storage will be sent to the auction owners storage, not yours, so if you need to confiscate an item, you should return the items to your inventory.
 
 ## Accessing your Personal Storage
 ![](https://i.imgur.com/CAkVZXH.png)
