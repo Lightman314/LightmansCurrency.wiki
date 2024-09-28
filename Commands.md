@@ -1,12 +1,40 @@
 # Commands
 
-Lightman's Currency adds a few commands to the game. Most of which are admin-only, but there are a few commands that are not. The commands are as follows:
+Lightman's Currency adds a few commands to the game, and this page lists them all out for your convenience.
 
-### Public Commands
-`/lcbaltop [<page>]` Lists the top bank account balances of all players on the server. Only displays 10 entries per page.
+Notes: Arguments surrounded in <> are required, while arguments surround in [] are optional
+
+### /lcbaltop
+`/lcbaltop [page]` Lists the top bank account balances of all players on the server. Only displays 10 entries per page.
+
+Can be run by all players
+
+### /lcconfig
+
+`/lcconfig reload` reloads all config files added by my mod (including the Master Coin List and other such configs)
+
+If run by an Admin, all config files will be reloaded on the server
+
+If run by a non-Admin, only their personal client config will be reloaded
+
+`/lcconfig view <fileName> <configOption>` allows you to view the value of the given config option
+
+`/lcconfig edit <fileName> <configOption> <newValue>` allows you to edit the value of the given config option
+
+`/lcconfig edit <fileName> <listConfigOption> add <newValue>` allows you to add a new entry to the given config option
+
+`/lcconfig edit <fileName> <listConfigOption> replace <index> <newValue>` allows you to replace the list entry at the given index with the new value
+
+`/lcconfig edit <fileName> <listConfigOption> remove <index>` allows you to remove the list entry at the given index (starting at 0)
+
+Note: The `newValue` inputs must be formatted exactly as expected by the config file including quotation marks, square brackets, etc.
+
+`/lcconfig reset <fileName> <configOption>` allows you to reset the value of the given config option back to its default value
+
+Note: All editing/resetting commands can only be run by Admins for Server & Common config files. All such commands run for Client config files will only edit the players local client configs.
 
 ### Admin Commands
-`/lcadmin help` List helpful info on what the /lcadmin sub-commands do.
+
 
 `/lcadmin toggleadmin` Enables or Disables `ADMIN MODE`, which is required to access admin features such as accessing other players bank accounts, accessing another players trader's storage, or making a Creative Trader.
 
