@@ -20,6 +20,7 @@
 * [Money Chest](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Chest)
 * [Machine Upgrades](https://github.com/Lightman314/LightmansCurrency/wiki/Machine-Upgrades)
 * [Tickets](https://github.com/Lightman314/LightmansCurrency/wiki/Tickets)
+* [Player Trading](https://github.com/Lightman314/LightmansCurrency/wiki/Player-Trading)
 #### Advanced Systems
 * [Bank Accounts & ATM](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM)
 * [Teams](https://github.com/Lightman314/LightmansCurrency/wiki/Teams)
