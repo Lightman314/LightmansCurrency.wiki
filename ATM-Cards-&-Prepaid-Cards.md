@@ -16,7 +16,6 @@ Which Bank Account the ATM Card is linked to, as well as said Bank Accounts curr
 Once the ATM Card is linked to a bank account, it can be placed in the Money Slot of a Trader and used to pay for items/trades instead of the money in your wallet. If you lose an ATM Card and it's at risk of being used by someone not authorized to, you can reset the validation of the Bank Account to forcibly unlink all ATM Cards linked to that Bank Account from the ATM's [Balance Notification Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#balance-notification-tab).
 
 ## Prepaid Cards
-
 Prepaid Cards behave similarly to an ATM Card, except they only have a finite amount of money stored within themselves and they will disappear once that money has been consumed.
 
 Prepaid Cards can only be created using the `/lcadmin makePrepaidCard <players> <amount> [color]` where the `amount` argument is a valid [Money Value](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments).
