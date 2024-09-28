@@ -19,7 +19,7 @@ Persistent Auctions allow server owners to set certain items to be up for auctio
 
 ***
 
-Running the /lcreload command will reload the persistent traders & auctions from file, removing the need to reboot the server to make changes.
+Running the `/lcconfig reload` command will reload the persistent traders & auctions from file, removing the need to reboot the server to make changes.
 
 ## Creating a Persistent Trader In-Game
 ![](https://i.imgur.com/HTblAqK.png)
