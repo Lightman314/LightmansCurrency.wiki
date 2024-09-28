@@ -133,14 +133,14 @@ Towards the bottom, a "Pickup Entire Trader" button may be shown. Clicking on th
 
 Note: Even if the trader is a network trader, the trader cannot be interacted with while it's still in item form. If the item is somehow lost or destroyed while you're moving it, an admin can use the `/lcadmin traderdata recover <traderID>` command to re-create the item.
 
-If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), the Creative toggle button will also appear on this screen in the bottom-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders).
+If in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), the Creative toggle button will also appear on this screen in the bottom-right corner. You can get a better idea of the features of a creative trader [here](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#creative-traders).
 
-While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you can also forcibly add/remove trades (between 1 & 100) by clicking the +/- buttons that appear next to the creative toggle button.
+While in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), you can also forcibly add/remove trades (between 1 & 100) by clicking the +/- buttons that appear next to the creative toggle button.
 
 #### Persistent Trader Tab
 ![](https://i.imgur.com/HTblAqK.png)
 
-This tab will only appear while in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders).
+This tab will only appear while in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode) while interacting with a trader that can be made persistent (which is all except for the Paygate and Auction House traders).
 More details on how this works can be found [here](https://github.com/Lightman314/LightmansCurrency/wiki/Persistent-Traders#creating-a-persistent-trader-in-game)!
 
 #### Trader Allies Tab
@@ -216,7 +216,7 @@ This tab displays useful details about which [Tax Collectors](https://github.com
 
 If a Tax Collector _wishes_ to apply taxes to this trader, but does not currently (which will occur if a Tax Collector is not activated until after your trader is placed), there will be a button to the right of it's Tax Rate asking you if you "Accept" its taxes, making it so that your trader will be taxed by it in the future.
 
-If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation), you will see an [X] button to the left of each Tax Collectors tax rate as well. Clicking this will toggle whether this trader should ignore all taxes from this Tax Collector (and thus change it's name to Red as noted above)
+If you are in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode), you will see an [X] button to the left of each Tax Collectors tax rate as well. Clicking this will toggle whether this trader should ignore all taxes from this Tax Collector (and thus change it's name to Red as noted above)
 
 ### Trader Rules Tab
 
