@@ -7,7 +7,7 @@ As of v1.0.4.0, there is a new `PersistentTraders.json` file that can be found i
 
 Persistent Traders are a tool intended for modpack developers, that allows you to have pre-defined Creative [Network Traders](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders) that will automatically be created in any single-player or multiplayer world. By default it will not have any traders, so you will need to either edit the file manually, or use a test world to define the persistent traders.
 
-Warning: As Persistent Traders are always creative, any data deemed insignificant (such as the traders item storage) will be lost when the world is reloaded or when the /lcreload command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repercussions.
+Warning: As Persistent Traders are always creative, any data deemed insignificant (such as the traders item storage) will be lost when the world is reloaded or when the `/lcconfig reload` command is run. Only persistent data (trade logs, and certain trade rule data) will be maintained when reloaded, in order to allow persistent traders to be changed in the config without any repercussions.
 
 **Persistent Auctions**
 
@@ -35,9 +35,9 @@ As of v1.1.6.4, you can now create Persistent Traders in-game without the need t
 4b. If no ID is defined, it will generate a non-conflicting id for you.
 5. Click on the "Create Persistent Trader" button in the bottom-left corner.
 
-Doing this will add the persistent trader to the data list, load the new data (same as runnning /lcreload, but only persistent data will be reloaded), and save the new data to file.
+Doing this will add the persistent trader to the data list, load the new data (same as runnning `/lcconfig reload`, but only persistent data will be reloaded), and save the new data to file.
 
-**WARNING:** If the PersistentTrader.json file has been edited externally but not reloaded (via the `/lcreload` command or a reboot), creating a persistent trader will cause those changes to be lost.
+**WARNING:** If the `PersistentTrader.json` file has been edited externally but not reloaded (via the `/lcconfig reload` command or a reboot), creating a persistent trader will cause those changes to be lost.
 
 ## Creating a Persistent Auction
 
@@ -49,4 +49,4 @@ As of v1.1.6.3, you can now create Persistent Auctions in-game in a similar mann
 3a. If no ID is defined, it will generate a non-conflicting id for you.
 4. Click the "Create Persistent Auction" button in the top-right corner of the screen.
 
-**WARNING:** If the PersistentTrader.json file has been edited but not reloaded (via the `/lcreload` command or a reboot), creating a persistent auction will cause those changes to be lost.
+**WARNING:** If the `PersistentTrader.json` file has been edited but not reloaded (via the `/lcconfig reload` command or a reboot), creating a persistent auction will cause those changes to be lost.
