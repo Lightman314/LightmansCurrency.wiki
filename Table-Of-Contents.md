@@ -44,9 +44,9 @@
 #### Data Pack Data
 * [Coin Mint Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Coin-Mint-Recipe-Data)
 * [Ticket Station Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Ticket-Station-Recipe-Data)
+* [Money Mending Enchantment Data](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Mending-Enchantment-Data)
 #### Resource Pack Data
 * [Item Position Data](https://github.com/Lightman314/LightmansCurrency/wiki/Item-Position-Data)
-
 
 ## Development & API
 * [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
