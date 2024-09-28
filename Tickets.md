@@ -37,3 +37,7 @@ Two ticket-related commands are available for convenience:
 * `/tickets changeColor <color>` will change the color of any ticket held in the players hand to the given color
 
 Color arguments above can be either a color name (YELLOW,RED, etc.) or a hex code (0xFFFFFF, etc.)
+
+## Ticket Recipes
+
+The Ticket Station can have customized recipes created. See the [Ticket Station Recipe Data](https://github.com/Lightman314/LightmansCurrency/wiki/Ticket-Station-Recipe-Data) page for details on how these recipes are formatted if you wish to add your own with a datapack.
