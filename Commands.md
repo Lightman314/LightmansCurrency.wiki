@@ -9,6 +9,14 @@ Notes: Arguments surrounded in <> are required, while arguments surround in [] a
 
 Can be run by all players
 
+### /lctrade
+
+Command used to initialize a [Player Trade](https://github.com/Lightman314/LightmansCurrency/wiki/Player-Trading)
+
+`/lctrade <player>` request a trade with the given player
+
+`/lctradeaccept <tradeID>` accept the player trade with the given trade id (typically auto-filled by clicking on the "Accept" button from the request message)
+
 ### /lcconfig
 
 `/lcconfig reload` reloads all config files added by my mod (including the Master Coin List and other such configs)
@@ -33,10 +41,9 @@ Note: The `newValue` inputs must be formatted exactly as expected by the config 
 
 Note: All editing/resetting commands can only be run by Admins for Server & Common config files. All such commands run for Client config files will only edit the players local client configs.
 
-### Admin Commands
+### /lcadmin
 
-
-`/lcadmin toggleadmin` Enables or Disables `ADMIN MODE`, which is required to access admin features such as accessing other players bank accounts, accessing another players trader's storage, or making a Creative Trader.
+`/lcadmin toggleadmin` Enables or Disables [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#admin-mode)
 
 `/lcadmin traderdata list` Lists helpful info on all traders in existence, such as world position, owner, etc.
 
@@ -49,5 +56,3 @@ Note: All editing/resetting commands can only be run by Admins for Server & Comm
 `/lcadmin traderdata addToWhitelist <traderID> <player>` Allows you to add the given player(s) to the traders whitelist trade rule. Requires that the whitelist rule be enabled by the traders owner.
 
 `/lcadmin prepareForStructure <traderPos>` Allows you to save a trader blocks current trader state into the trader blocks NBT data. When used on a trader, it allows it to be safely copied to a different location via tools such as vanilla Structures, World Edit, and even NBT copying via middle click (only if used on a traders core block, which would be the bottom-left block for multi-block traders).
-
-`/lcreload` Reloads all Lightman's Currency json configuration files, such as the PersistentTraders.json, the MasterCoinList.json, and the ATMData.json.
