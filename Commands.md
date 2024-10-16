@@ -51,8 +51,28 @@ Note: All editing/resetting commands can only be run by Admins for Server & Comm
 
 `/lcadmin traderdata delete <traderID>` Allows you to forcibly delete a trader. Note that doing so will forfeit all items/money within the trader, so manually locating and breaking the traders block is preferred. You may use `/lcadmin traderdata list/search` to get a traders ID for deletion.
 
-`/lcadmin traderdata debug <traderID>` Allows you to see a traders raw NBT tag for debug purposes.
+`/lcadmin traderdata debug <traderID>` Allows you to see a traders raw NBT tag for debug purposes. Also sends a debug packet to the client to be printed in the logs. Useful for testing any server-client de syncs with the trader data.
 
-`/lcadmin traderdata addToWhitelist <traderID> <player>` Allows you to add the given player(s) to the traders whitelist trade rule. Requires that the whitelist rule be enabled by the traders owner.
+`/lcadmin traderdata addToWhitelist <traderID> <player>` Allows you to add the given player(s) to the traders [whitelist trade rule](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules#whitelistblacklist). Requires that the whitelist rule be enabled by the traders owner. TraderID field accepts persistent trader ids, and this command is mostly intended for modpack devs to grant players access to said persistent trader(s).
+
+`/lcadmin traderdata recover <traderID>` Allows you to recover the "Pickup Item" of any trader block that was picked up and/or destroyed illegally. TraderID field will auto suggest any trader ids that are currently in a recoverable state.
 
 `/lcadmin prepareForStructure <traderPos>` Allows you to save a trader blocks current trader state into the trader blocks NBT data. When used on a trader, it allows it to be safely copied to a different location via tools such as vanilla Structures, World Edit, and even NBT copying via middle click (only if used on a traders core block, which would be the bottom-left block for multi-block traders).
+
+`/lcadmin taxes list` Same functionality as the `/lcadmin traderdata list` command, but specifically for Tax Collectors.
+
+`/lcadmin taxes delete` Allows you to forcibly delete a Tax Collector. Just like with Traders, however, locating them and destroying the block manually is preferred.
+
+`/lcadmin taxes openServerTax` Allows you to access the cross-dimensional Server Tax Collector. Once opened, you can edit the settings as you wish.
+
+`/lcadmin taxes forceDisableTaxCollectors` Forces all Tax Collectors to be disabled, but does not delete or otherwise interfere with them. Mostly useful if you've decided to switch on the "Admin Only Activation" config option for tax collectors after players have already crafted and enabled Tax Collectors of their own.
+
+`/lcadmin events <player> list` Lists all event flags that the player has unlocked
+
+`/lcadmin events <player> unlock <event>` Adds the given event flag to the player so that they can use the given coin chain
+
+`/lcadmin events <player> lock <event>` Removes the given event flag from the player so that they can no-longer use the given coin chain
+
+`/lcadmin events <player> reward <item> <count>` Gives the given item to the player, same as the vanilla `/give` command. Used by my event advancements to give players their seasonal rewards, however the command no longer functions if the "advancement rewards" config option is disabled.
+
+`/lcadmin makePrepaidCard <players> <value> [color]` Gives a [Prepaid Card](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Cards-&-Prepaid-Cards#prepaid-cards) to each player with the given stored money value & item color. If the color is not given, it will default to white. Value uses standard [Money Value](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) inputs
