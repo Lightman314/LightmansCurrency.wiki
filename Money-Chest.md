@@ -15,7 +15,7 @@ The Money Chest has a standard 27 slot item storage that can hold any registered
 
 ![](https://i.imgur.com/wC0Y6NZ.png)
 
-The Coin Exchange Upgrade allows the Money Chest to automatically exchange the coins inside the chest automatically. The tab for this upgrades settings will display a similar screen as shown on the ATM's [Coin Exchange Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#coin-exchange-tab), however when a button is clicked it will become "selected" and that exchange will then automatically be triggered whenever an item is inserted or removed from the chest.
+The Coin Exchange Upgrade allows the Money Chest to exchange the coins inside the chest automatically. The tab for this upgrades settings will display a similar screen as shown on the ATM's [Coin Exchange Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#coin-exchange-tab), however when a button is clicked it will become "selected" and that exchange will then automatically be triggered whenever an item is inserted or removed from the chest.
 
 The button at the bottom toggles whether the Coin Exchange is allowed to happen when a player is interacting with the chest. Set it to "Block When Open" if you don't want items being moved around while you're interacting with the chest.
 
