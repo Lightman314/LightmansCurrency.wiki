@@ -76,3 +76,27 @@ Note: All editing/resetting commands can only be run by Admins for Server & Comm
 `/lcadmin events <player> reward <item> <count>` Gives the given item to the player, same as the vanilla `/give` command. Used by my event advancements to give players their seasonal rewards, however the command no longer functions if the "advancement rewards" config option is disabled.
 
 `/lcadmin makePrepaidCard <players> <value> [color]` Gives a [Prepaid Card](https://github.com/Lightman314/LightmansCurrency/wiki/ATM-Cards-&-Prepaid-Cards#prepaid-cards) to each player with the given stored money value & item color. If the color is not given, it will default to white. Value uses standard [Money Value](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) inputs
+
+### /tickets
+
+`/tickets changeColor <color>` Changes the color of the ticket item currently held in your hand.
+
+`/tickets create [color]` Crafts a new Master Ticket with the given color. If no color is given, it will default to the next color in the cycle.
+
+### /lcbank
+
+`/lcbank give <all|allPlayers|allTeams> <amount> [notifyPlayers]` Gives the given amount of money to all bank accounts (allPlayers and allTeams specifically target private player accounts & team bank accounts respectively)
+
+`/lcbank give players <players> <amount> [notifyPlayers]` Gives the given amount of money to the given players personal bank accounts
+
+`/lcbank give team <teamID> <amount> [notifyPlayers]` Gives the given amount of money to the given teams bank account. Team ID can be found at the bottom of the Teams [Name & Ownership](https://github.com/Lightman314/LightmansCurrency/wiki/Teams#name--ownership-tab) tab.
+
+`/lcbank take <all|allPlayers|allTeams> <amount> [notifyPlayers]` Takes the given amount of money from all bank accounts (allPlayers and allTeams specifically target private player accounts & team bank accounts respectively)
+
+`/lcbank take players <players> <amount> [notifyPlayers]` Takes the given amount of money from the given players personal bank accounts
+
+`/lcbank take team <teamID> <amount> [notifyPlayers]` Takes the given amount of money from the given teams bank account. Team ID can be found at the bottom of the Teams [Name & Ownership](https://github.com/Lightman314/LightmansCurrency/wiki/Teams#name--ownership-tab) tab.
+
+`/lcbank delete player online <player>` Clears the contents of the given players personal bank account. Also resets their currently selected account back to their personal bank account.
+
+`/lcbank delete player offline <nameOrID>` Completely deletes the players personal bank account of the given offline player. Input can be either their name, or their UUID. Also resets their currently selected account.
