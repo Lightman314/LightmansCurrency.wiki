@@ -41,7 +41,7 @@ The Money Value input defines the target value. This value is used differently d
 
 While in Deposit Mode, the upgrade will deposit all contents of the chest once the stored contents hit the target value
 * If no target value is defined, it will simply deposit all contents regardless of their type or value
-* If a target value is defined, it will only deposit coins of the same value type as the target
+* If a target value is defined, it will only deposit coins of the same value type as the target, and it will not attempt a deposit until the requisite amount of money is contained within the chest
 
 While in Withdraw Mode, the upgrade with withdraw money from the bank account until the chest contains coins of the defined value
 * If no target value is defined, no money will be withdrawn
