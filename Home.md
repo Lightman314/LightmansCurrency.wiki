@@ -2,7 +2,7 @@ Welcome to the Lightman's Currency wiki!
 
 Here you will find the most up-to-date tutorials on how to use Lightman's Currency!
 
-This wiki is in the process of being updated to include features & changes from v2.2.3.3!
+This wiki is in the process of being updated to include features & changes from v2.2.3.5!
 
 To view a list of all helpful pages, please take a look at the [Table of Contents](https://github.com/Lightman314/LightmansCurrency/wiki/Table-Of-Contents)
 
