@@ -58,9 +58,14 @@ Below is a list of the included display types, and the required & optional input
 
 **Adds the following inputs to the Chain Entry input**:
 
-`displayFormat`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text` if using a string literal (i.e. not a translation text field), and if using translation text, the language file should use the normal format of `text%smore_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
+`displayFormat`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used to display the value. REQUIRED. 
 
-`displayFormatWordy`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
+- If the text is a string literal (i.e. `"displayFormat":{"text":"input_text"}`), it should be formatted as `text{value}more_text` where `{value}` will be replaced by the numerical value.
+- If the text is translatable text (i.e. `"displayFormat":{"translate":"some.translation.key"}`), the translation for the given translation key should use a more standardized format of `text%smore_text` where `%s` will be replaced by the numerical value.
+
+An input of `${value}` (or `$%s` for translated text) will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
+
+`displayFormatWordy`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given. Follows the exact same formatting requirements as the `displayFormat` when it comes to how the literal/translation should be formatted to insert the number.
 
 **Adds the following inputs to each Coin Entry input**:
 
@@ -68,5 +73,5 @@ Below is a list of the included display types, and the required & optional input
 
 ## Important Warnings
 * The same coin item cannot be used within multiple chains, nor can it be in the same chain twice. Doing so will result in an error to parse the config file, and the default values will be loaded instead.
-* Changes to this file will not be reflected in-game until the `/lcconfig reload` command is run by an admin. Any errors while parsing this file will be reported in the server logs.
-* The values contained within this file will be automatically synced with players connecting to a server on login, and will be re-synced if reloaded.
+* Changes to this file will not be reflected in-game until the `/lcconfig reload` command is run by an admin, or until the server has been rebooted.
+* Any issues parsing this config file will be reported in the servers logs during a reload, so if something is not loading correctly **read the logs** and it will tell you exactly what input is missing and/or formatted incorrectly.
