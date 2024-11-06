@@ -46,9 +46,9 @@ Below is a list of the included display types, and the required & optional input
 
 **Adds the following inputs to each Coin Entry input**:
 
-`initial`: The display name of this coins initial, used for displaying the value. Can be a simple string, or use minecraft text formatting. Should only result in a 1 or 2 character string. If not present, it will default to using the first character of the item name in lower-case.
+`initial`: The display name of this coins initial, used for displaying the value. Can be a simple string, or use minecraft [json text formatting](https://minecraft.fandom.com/wiki/Raw_JSON_text_format). Should only result in a 1 or 2 character string. If not present, it will default to using the first character of the item name in lower-case.
 
-`plural`: The name of the coin in a plural format, used for displaying the coins tooltips. Can be a simple string, or use minecraft text formatting. If not present, it will default to appending an `s` to the end of the coins name (or whatever format is defined in the `item.lightmanscurrency.generic.plural` language entry for your selected language).
+`plural`: The name of the coin in a plural format, used for displaying the coins tooltips. Can be a simple string, or use minecraft [json text formatting](https://minecraft.fandom.com/wiki/Raw_JSON_text_format). If not present, it will default to appending an `s` to the end of the coins name (or whatever format is defined in the `item.lightmanscurrency.generic.plural` language entry for your selected language).
 
 ### Number Display
 `"displayType": "lightmanscurrency:number"`
@@ -58,7 +58,7 @@ Below is a list of the included display types, and the required & optional input
 
 **Adds the following inputs to the Chain Entry input**:
 
-`displayFormat`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
+`displayFormat`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text` if using a string literal (i.e. not a translation text field), and if using translation text, the language file should use the normal format of `text%smore_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
 
 `displayFormatWordy`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
 
