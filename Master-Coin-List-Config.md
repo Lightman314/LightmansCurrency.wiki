@@ -58,9 +58,9 @@ Below is a list of the included display types, and the required & optional input
 
 **Adds the following inputs to the Chain Entry input**:
 
-`displayFormat`: A text input of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
+`displayFormat`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used to display the value. REQUIRED. Should be in the format of `text{value}more_text`. An input of `${value}` will display the values as shown in the examples above, while an input of `{value} Gold` would display it as `5 Gold`, `12.5 Gold`, etc.
 
-`displayFormatWordy`: A text input of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
+`displayFormatWordy`: A [json text input](https://minecraft.fandom.com/wiki/Raw_JSON_text_format) of the format used explicitly in the Value Input widget. **OPTIONAL**. If not present, will default to the `displayFormat` already given.
 
 **Adds the following inputs to each Coin Entry input**:
 
@@ -68,5 +68,5 @@ Below is a list of the included display types, and the required & optional input
 
 ## Important Warnings
 * The same coin item cannot be used within multiple chains, nor can it be in the same chain twice. Doing so will result in an error to parse the config file, and the default values will be loaded instead.
-* Changes to this file will not be reflected in-game until the `/lcreload` command is run by an admin. Any errors while parsing this file will be reported in the server logs.
+* Changes to this file will not be reflected in-game until the `/lcconfig reload` command is run by an admin. Any errors while parsing this file will be reported in the server logs.
 * The values contained within this file will be automatically synced with players connecting to a server on login, and will be re-synced if reloaded.
