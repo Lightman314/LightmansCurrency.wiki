@@ -36,7 +36,7 @@
 - Fixed an issue where a notifications tooltip would still display when hovering over the delete notification button.
 
 **1.21 Exclusive Changes**
-- Wallet Data (numerical level for config handling, storage capacity, indestructible status, etc.) is now all handled via Data Components
+- Wallet Data (numerical level, storage capacity, model id, etc) is now all handled via Data Components
 - Re-added Supplementary's villager & trade offer manipulation compatibility as it has now updated to MC 1.21
 
 API Notes:
