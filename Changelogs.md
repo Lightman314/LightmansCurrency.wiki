@@ -39,6 +39,10 @@
 - Wallet Data (numerical level, storage capacity, model id, etc) is now all handled via Data Components
 - Re-added Supplementary's villager & trade offer manipulation compatibility as it has now updated to MC 1.21
 
+**1.21 Patch A**
+- Fixed a crash with getting the name from a PlayerReference
+- Made Curios Datagen only load if curios is installed to not force any addons to have curios installed when running their own datagen
+
 **API Notes:**
 * Added new `ClientPlayerNameCache` class with various methods for getting player names on the logical client. If a result is not found instantly, it will return null but send a packet to the server requesting more data, so the result is subject to change.
 * `TraderStorageScreen`/`TraderStorageMenu` classes now utilize the formerly experimental `EasyTabbedMenu` and `EasyTabbedMenuScreen` classes for a more uniform tabbed screen experience. Very little has changed functionally, however the ChangeTab functions are different and EasyMenuTab#createClientTab has different returns/inputs, so an update will be needed to be made compatible with these changes.
