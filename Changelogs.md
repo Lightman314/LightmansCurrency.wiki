@@ -1,4 +1,5 @@
-# Lightman's Currency v2.2.4.0
+# v2.2.4.0
+**Released for 1.21 on 11/19/2024**
 
 - Added new Basic Wallet
   - Is functionally the same as a Copper Wallet but is slightly cheaper and can be colored with dyes like leather armor.
