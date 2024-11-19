@@ -39,7 +39,7 @@
 - Wallet Data (numerical level, storage capacity, model id, etc) is now all handled via Data Components
 - Re-added Supplementary's villager & trade offer manipulation compatibility as it has now updated to MC 1.21
 
-API Notes:
+**API Notes:**
 * Added new `ClientPlayerNameCache` class with various methods for getting player names on the logical client. If a result is not found instantly, it will return null but send a packet to the server requesting more data, so the result is subject to change.
 * `TraderStorageScreen`/`TraderStorageMenu` classes now utilize the formerly experimental `EasyTabbedMenu` and `EasyTabbedMenuScreen` classes for a more uniform tabbed screen experience. Very little has changed functionally, however the ChangeTab functions are different and EasyMenuTab#createClientTab has different returns/inputs, so an update will be needed to be made compatible with these changes.
 * All `EasyWidget` widgets added by my mod now utilize a Builder sub-class to remove the need for several redundant constructors for various common widgets, as well as removing the need for certain variables to be public (such as MoneyValueWidget#drawBG).
