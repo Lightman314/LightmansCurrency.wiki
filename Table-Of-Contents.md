@@ -3,6 +3,7 @@
 ## Basics
 * [Home](https://github.com/Lightman314/LightmansCurrency/wiki)
 * [Frequently Asked Questions](https://github.com/Lightman314/LightmansCurrency/wiki/Frequently-Asked-Questions)
+* [Changelogs](https://github.com/Lightman314/LightmansCurrency/wiki/Changelogs)
 
 ## User Guides
 #### Basic Systems
