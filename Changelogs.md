@@ -52,6 +52,10 @@
 - Fixed an issue where the Auction House did not block interaction if used within a quarantined dimension
 - Fixed an issue where the initial wallet recipes (not the upgrade versions) were generated at the wrong location
 
+**1.20.1 Patch B**
+- Fixed an issue where the ATM's Coin Slots would always render regardless of which tab you had selected
+- Fixed an issue where Trader Interfaces don't properly collect statistics on their interactions
+
 **API Notes:**
 * Added new `ClientPlayerNameCache` class with various methods for getting player names on the logical client. If a result is not found instantly, it will return null but send a packet to the server requesting more data, so the result is subject to change.
 * `TraderStorageScreen`/`TraderStorageMenu` classes now utilize the formerly experimental `EasyTabbedMenu` and `EasyTabbedMenuScreen` classes for a more uniform tabbed screen experience. Very little has changed functionally, however the ChangeTab functions are different and EasyMenuTab#createClientTab has different returns/inputs, so an update will be needed to be made compatible with these changes.
