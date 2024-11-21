@@ -43,6 +43,9 @@
 - Fixed a crash with getting the name from a PlayerReference
 - Made Curios Datagen only load if curios is installed to not force any addons to have curios installed when running their own datagen
 
+**1.20.1 Patch A**
+- Fixed an issue where scrolling text (normal buttons & Bank Account buttons) would render at the wrong place.
+
 **1.21 Patch B**
 - Fixed an issue where the prefix text for Text Money Value Inputs would render in the wrong position (fixed in 1.20.1 at initial release)
 - Fixed an issue where the Slot Machine Screen placed the preview widgets at the wrong y positions
