@@ -56,6 +56,9 @@
 - Fixed an issue where the ATM's Coin Slots would always render regardless of which tab you had selected
 - Fixed an issue where Trader Interfaces don't properly collect statistics on their interactions
 
+**1.20.1 Patch C**
+- Fixed an issue where EasyWidget#renderTick was not being called, resulting in various widgets not hiding or moving themselves when appropriate
+
 **API Notes:**
 * Added new `ClientPlayerNameCache` class with various methods for getting player names on the logical client. If a result is not found instantly, it will return null but send a packet to the server requesting more data, so the result is subject to change.
 * `TraderStorageScreen`/`TraderStorageMenu` classes now utilize the formerly experimental `EasyTabbedMenu` and `EasyTabbedMenuScreen` classes for a more uniform tabbed screen experience. Very little has changed functionally, however the ChangeTab functions are different and EasyMenuTab#createClientTab has different returns/inputs, so an update will be needed to be made compatible with these changes.
