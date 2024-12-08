@@ -1,3 +1,34 @@
+# v2.2.4.1
+**Releases for 1.20.1 & 1.21 on 12/8/2024**
+
+- Added new PlayerListWidget that can be used to edit lists of players
+  - New widget is now used for the Traders Ally Settings, Discount & Whitelist/Blacklist Trade Rules, and Team Member Management
+- Removed Team Members display-only tab
+- Team Owner is now listed in the Team Member Management tab, though they cannot be interacted with from that tab
+- Team Member Management Tab icon now displays the member count
+- Ctrl Clicking on a Trades Price now opens up a new tab that allows you to edit the price of all trades on the given trader.
+  - An additional tooltip has been added to make note of this new ability.
+- Added 3 new "Interaction Upgrades". These can be used to increase the number of traders or trades a Trader Interface can select and interact with.
+  - Selected Trades & Traders on the Trade/Trader Selection Tabs now draw green backgrounds.
+  - You must now de-select your selected trade/trader in order to select a different one if you've reached your selection limit, even when the limit is only 1.
+  - You can still only select 1 trader if the Trader Interface is in Trade Mode.
+  - Functionally it will interact with each trade (or trader if in restock/drain mode) in the order that they were selected during each interaction tick.
+- Added new "Daily Trades" Trader-only Trade Rule that allows you to force players to interact with your trades in order and after a predefined delay.
+- Simple Config Options now list their default value in their comment (not shown for complex options such as lists, etc.)
+- Added new `coin_mint.soundVolume` config option allowing you to increase/decrease the volume of the Coin Mints anvil sound effects upon the completion of an items crafting.
+- REI Coin Mint plugin now uses the coin mint arrow textures instead of the built-in REI arrow
+- Certain Trade Tooltips no longer display in storage if you don't have the permissions required to perform the action.
+- Fixed an issue where the Owner Selection widget did not offset the owner buttons off of the search box.
+- Fixed a crash that could occur when opening the Paygates Storage Menu.
+- Fixed an issue where Money Mending would not confirm that curios items are actually damaged before selecting it a possible repair target.
+
+**API Notes:**
+- Ctrl + Interaction Clicks for TradeData input/output/other handling will no longer be passed on to the relevant trade data's interaction functions as they're overwritten by the Basic Trade Edit Tabs selection capabilities
+- Added LazyPacketData#setList and LazyPacketData#getList functions which allow for the easy reading/writing of lists to a packet. An empty flag will be set at the given key to confirm the writing of the list, whereas the actual values will be written to KEY_INDEX
+- Added TradeRenderManager#lazyPriceDisplay & TradeRenderManager#lazyPriceDisplayList utility functions to make it easier to define the price displays with built-in tooltip for setting the price if in storage mode with permissions.
+- Added TradeRenderManager#hasPermission, so that various storage mode trade tooltips can now more easily check for permissions
+- Added TradeButton$Builder#extraTooltips & TradeButtonArea$Builder#extraTooltips capabilities so that you can define additional tooltips to be drawn when the trade is hovered
+
 # v2.2.4.0
 **Released for 1.21 on 11/19/2024**
 **Released for 1.20.1 on 11/20/2024**
