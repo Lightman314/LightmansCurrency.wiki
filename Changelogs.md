@@ -6,7 +6,7 @@
 - Removed Team Members display-only tab
 - Team Owner is now listed in the Team Member Management tab, though they cannot be interacted with from that tab
 - Team Member Management Tab icon now displays the member count
-- You can now Ctrl+Click on trades to select them and edit all of their prices at once
+- You can now Ctrl+Click on trades to select them, allowing you to edit the price of multiple trades at once
   - Button to select all trades, and the button to actually open the tab that edits all trades prices can be found on the right edge of the Basic Trade Edit tab.
   - Tooltip has been added to all trades to inform you that they can be selected in this manner.
 - Added 3 new "Interaction Upgrades". These can be used to increase the number of traders or trades a Trader Interface can select and interact with.
