@@ -23,6 +23,9 @@
 - Fixed a crash that could occur when opening the Paygates Storage Menu.
 - Fixed an issue where Money Mending would not confirm that curios items are actually damaged before selecting it a possible repair target.
 
+**Patch A**
+- Fixed a crash that could occur if a Trade Button is clicked on when it has no trade context, which can sometimes happen in the Trader Interface Info tab.
+
 **API Notes:**
 - Ctrl + Interaction Clicks for TradeData input/output/other handling will no longer be passed on to the relevant trade data's interaction functions as they're overwritten by the Basic Trade Edit Tabs selection capabilities
 - Added LazyPacketData#setList and LazyPacketData#getList functions which allow for the easy reading/writing of lists to a packet. An empty flag will be set at the given key to confirm the writing of the list, whereas the actual values will be written to KEY_INDEX
