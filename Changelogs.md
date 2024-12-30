@@ -29,7 +29,7 @@
 **1.20.1 Patch B**
 - Fixed an error that would happen when attempting to create the server-wide Tax Collector when the `/lcadmin taxes openServerTax` command was run for the first time.
 
-**1.21 Patch B & 1.20.1 Patch C**
+**1.20.1 Patch C**
 - Fixed an issue that prevented the Ender Dragon Wallets from being upgraded to their maximum slot capacity
 
 **API Notes:**
