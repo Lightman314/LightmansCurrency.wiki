@@ -1,5 +1,47 @@
+# 2.2.4.2
+**Released for 1.21 on 1/21/2025**
+
+*Backport to 1.20.1 is in-progress*
+
+- Added 16 new Ancient Coins of 8 different types.
+  - New coins can be placed in your wallet
+  - Once discovered, new coins can be set as a price for trades
+  - Ancient Coins do not have relative values or exchange rates
+  - Prices using Ancient Coins can only select a singular ancient coin type to accept (and a matching quantity)
+- Increase input character limit for the Text Money Input from 10 characters to 32 characters (default vanilla character limit)
+- Added 2 new Village structures for each village type (one banker house and one cashier shop)
+- Added 1 new Ancient City structure
+- Added `structures` section to the common config, allowing you to disable the addition of these new structures to the structure template pools
+- The next Ticket ID is now synced to clients for more accurate Ticket Station recipe output peeking.
+- Various QoL improvements to how the `lightmanscurrency:number` coin chain display type loads.
+  - If no `baseUnit` flag is present the chain will still load, and it will now default to the lowest value coin.
+  - If multiple `baseUnit` flags are given, it will only use the first one found, and give a warning announcing that there are duplicate flags.
+
+**Texture Changes**
+- ATMData buttons can now define a "height" input to change the buttons height away from the default height of 18px
+- Tab Buttons can no longer change color, and now utilize different sprites for the yellow/red variants used by notifications/disabled coin chest tabs.
+
+**1.21 ONLY**
+- Updated Curios integration to utilize the new release of the official Curios API port to 1.21, as they have decided to continue official development.
+- Re-added Immersive Engineering rotation blacklist for LC multi-blocks
+- Reworked Money Mending json parsing.
+  - Removed `infinityExtraCost` field.
+  - Added `enchantmentExtraCost` array field. Each entry has a `bonusCost` field with the added price, an `enchantment` field with the enchantment id, and an optional `maxLevelCalculation` field (default of 1) to determine the maximum number of times the price will be increased by this enchantment
+  - Added `itemOverrides` array field. Each entry has a `baseCost` field with the replacement base repair cost, and a string array `items` field with a list of item ids/item tags for items to apply the override on
+  - Added ability to parse Money Value config options as `baseCost`/`bonusCost` fields in the format of `config;config_file;option.path.in.file` and blank input fields will no longer default to the configured values.
+- Fixed an issue with how my Villager Trade Offer modifications worked resulting in an error whenever attempting to replace an emerald in the "cost" portion of a trade offer.
+
+**1.20.1 ONLY**
+- **WIP**: will update when 1.20.1 build is released
+
+**API Notes:**
+- Added `MoneyValue#allowInterest`. If it returns false, Bank Accounts will not attempt to calculate interest for this money type
+- Added `MoneyInputHandler#isForValue(MoneyValue)`. Used as a backup to allow a singular MoneyInputHandler to be used to generate MoneyValue's that have several `MoneyValue#getUniqueName` results
+- Added CustomData class and various internal classes (such as TraderSaveData, etc.) are now utilizing this new system and have been moved & renamed as a result.
+  - **Should** not break compatibility as all add-ons should be utilizing the available API functions instead of calling these internal classes directly, but I'm making note of it just to be safe.
+
 # v2.2.4.1
-**Releases for 1.20.1 & 1.21 on 12/8/2024**
+**Released for 1.20.1 & 1.21 on 12/8/2024**
 
 - Added new PlayerListWidget that can be used to edit lists of players
   - New widget is now used for the Traders Ally Settings, Discount & Whitelist/Blacklist Trade Rules, and Team Member Management
