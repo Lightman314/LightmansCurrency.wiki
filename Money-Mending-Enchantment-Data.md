@@ -57,3 +57,17 @@ Notes:
 - The base cost defined by an override *may* be a different money type as the default base cost, however if the new base cost is not the same type as any extra enchantment costs that also apply to the item, it will not trigger correctly.
   - There is nothing that prevents you from adding multiple `enchantmentExtraCost` entries for the same enchantment with different bonus cost fields, potentially with different money types, to work around this limitation
 - The base cost overrides are applied in order, so if an item is accepted by multiple entries only the last one on the list will be applied as that is the last one that was checked.
+
+## Other Info
+The other enchantment fields can be easily copied from the vanilla mending enchantment file, but here's a other tidbits of helpful information that should help you more easily set up a customized Money Mending enchantment:
+
+#### Exclusive Sets
+There's exclusive set for mending in vanilla MC, as there's only one mending enchantment, so I took the liberty of creating the `c:exclusive_set/mending` enchantment tag that includes the vanilla & money mending enchantments.
+
+#### Money Mending Tag
+For convenience, I created a `lightmanscurrency:money_mending` tag that you can add your custom enchantment to if you wish, and doing so will easily add your new enchantment to the various vanilla enchantment tags required to make it available to a player in the same way vanilla mending is.
+
+It also adds your enchantment to the aforementioned `c:exclusive_set/mending` tag so that you won't get multiple mending/money mending enchantments on the same item, etc.
+
+#### Translation/Description
+Since Money Mending repair prices are listed in the tooltip, there's no true requirement for each variant to have a different enchantment name. Therefore, feel free to use the default "enchantment.lightmanscurrency.money_mending" translation key for the enchantments name.
