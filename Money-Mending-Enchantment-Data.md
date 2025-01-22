@@ -59,10 +59,10 @@ Notes:
 - The base cost overrides are applied in order, so if an item is accepted by multiple entries only the last one on the list will be applied as that is the last one that was checked.
 
 ## Other Info
-The other enchantment fields can be easily copied from the vanilla mending enchantment file, but here's a other tidbits of helpful information that should help you more easily set up a customized Money Mending enchantment:
+The other enchantment fields can be easily copied from the vanilla mending enchantment file (or from the built-in Money Mending enchantment in my mods jar file), but here's a few other tidbits of helpful information that should help you more easily set up a customized Money Mending enchantment:
 
 #### Exclusive Sets
-There's exclusive set for mending in vanilla MC, as there's only one mending enchantment, so I took the liberty of creating the `c:exclusive_set/mending` enchantment tag that includes the vanilla & money mending enchantments.
+There's no exclusive set for mending in vanilla MC as there is only one mending enchantment, so I took the liberty of creating the `c:exclusive_set/mending` enchantment tag that includes the vanilla & money mending enchantments.
 
 #### Money Mending Tag
 For convenience, I created a `lightmanscurrency:money_mending` tag that you can add your custom enchantment to if you wish, and doing so will easily add your new enchantment to the various vanilla enchantment tags required to make it available to a player in the same way vanilla mending is.
@@ -70,4 +70,4 @@ For convenience, I created a `lightmanscurrency:money_mending` tag that you can 
 It also adds your enchantment to the aforementioned `c:exclusive_set/mending` tag so that you won't get multiple mending/money mending enchantments on the same item, etc.
 
 #### Translation/Description
-Since Money Mending repair prices are listed in the tooltip, there's no true requirement for each variant to have a different enchantment name. Therefore, feel free to use the default "enchantment.lightmanscurrency.money_mending" translation key for the enchantments name.
+Since Money Mending repair prices are listed in the tooltip, there's no true requirement for each variant to have a different enchantment name so using the default `enchantment.lightmanscurrency.money_mending` translation key for the enchantments name is a perfectly valid option.
