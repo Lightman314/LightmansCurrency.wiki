@@ -34,6 +34,9 @@
 **1.20.1 ONLY**
 - **WIP**: will update when 1.20.1 build is released
 
+**1.21 Patch A**
+- Fixed an issue where the sus jar would not properly copy the color from the item to the block.
+
 **API Notes:**
 - Added `MoneyValue#allowInterest`. If it returns false, Bank Accounts will not attempt to calculate interest for this money type
 - Added `MoneyInputHandler#isForValue(MoneyValue)`. Used as a backup to allow a singular MoneyInputHandler to be used to generate MoneyValue's that have several `MoneyValue#getUniqueName` results
