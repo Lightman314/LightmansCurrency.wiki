@@ -16,6 +16,8 @@
 - Various QoL improvements to how the `lightmanscurrency:number` coin chain display type loads.
   - If no `baseUnit` flag is present the chain will still load, and it will now default to the lowest value coin.
   - If multiple `baseUnit` flags are given, it will only use the first one found, and give a warning announcing that there are duplicate flags.
+- Interacting with a trader block whose trader is in the `EJECTED` state will reset the state back to normal and move the traders data to it's new position.
+  - A warning will be logged on the server whenever this happens as traders *should* not be moved in this manner.
 
 **Texture Changes**
 - ATMData buttons can now define a "height" input to change the buttons height away from the default height of 18px
