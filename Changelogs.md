@@ -51,6 +51,12 @@
 - Fixed an issue where various data wasn't properly flagged as being on the logical client resulting in many instances where the client attempted to get server data that isn't available when connected to a dedicated server.
 - Fixed an issue where the registry access wasn't always available when attempting to write/load the custom villager trade files from json.
 
+**1.21 Patch D**
+- Fixed a crash that would happen when attempting to get the repair cost for an item with money mending
+
+**1.20.1 Patch A**
+- Fixed an issue where the mod would crash while loading on a dedicated server.
+
 **API Notes:**
 - Added `MoneyValue#allowInterest`. If it returns false, Bank Accounts will not attempt to calculate interest for this money type
 - Added `MoneyInputHandler#isForValue(MoneyValue)`. Used as a backup to allow a singular MoneyInputHandler to be used to generate MoneyValue's that have several `MoneyValue#getUniqueName` results
