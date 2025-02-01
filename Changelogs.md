@@ -34,7 +34,12 @@
 - Fixed an issue with how my Villager Trade Offer modifications worked resulting in an error whenever attempting to replace an emerald in the "cost" portion of a trade offer.
 
 **1.20.1 ONLY**
-- **WIP**: will update when 1.20.1 build is released
+- Added 2 new [IDAS](https://www.curseforge.com/minecraft/mc-mods/idas) village structures that can be spawned in villages with an additional config option in the `structures` section of the common config allowing you to disable their generation.
+- Removed the `server.enchantments.moneyMendingInfinityCost` server config option
+- Added the `server.enchantments.moneyMendingItemOverrides` server config option allowing you to replace the base repair cost for different items.
+  - Formatted as `"baseCost|namespace:item_id,#namespace:item_tag,..."` where `baseCost` is a standard Money Value config input
+- Added the `server.enchantments.moneyMendingBonusForEnchantments` server config option allowing you to increase the repair cost depending on what enchantments the item has (replaces the functionality of the old `moneyMendingInfinityCost` config option)
+  - Formatted as `"bonusCost|namespace:some_enchantment|maxLevelCalculation"` OR `"bonusCost|namespace:some_enchantment"` where `bonusCost` is a standard Money Value config input, and `maxLevelCalculation` is the maximum number of times the bonus cost will be applied (bonus cost is applied 1 time for each level of the enchantment)
 
 **1.21 Patch A**
 - Fixed an issue where the sus jar would not properly copy the color from the item to the block.
