@@ -1,7 +1,7 @@
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
-*Backport to 1.20.1 is in-progress*
+**Released for 1.20.1 on 1/31/2025**
 
 - Added 16 new Ancient Coins of 8 different types.
   - New coins can be placed in your wallet
