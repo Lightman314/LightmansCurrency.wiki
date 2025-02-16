@@ -38,6 +38,15 @@ Various Inputs that let you customize the location of the Wallet HUD.
 * `ITEMS_NARROW` Same as `ITEMS_WIDE` but the contained coins will be closer together and may/will overlap.
 * `TEXT` Draws the value text of the wallets contents as defined by the money type/coin chain.
 
+### network_terminal
+Various inputs that let you customize the size and filters on the [Network Terminal](https://github.com/Lightman314/LightmansCurrency/wiki/Network-Traders#trading-terminal)
+
+`columnLimit` The maximum number of button columns the terminal will display. Actually displayed amount may be less than this depending on your screen size and gui scale.
+
+`rowLimit` The maximum number of button rows the terminal will display. Actually displayed amount may be less than this depending on your screen size and gui scale.
+
+`searchFilter` A default search filter to be added to whatever search text you type into the search bar. Make it blank (`searchFilter=""`) to disable.
+
 ### inventory_buttons
 Various inputs that let you customize the location of the notification & team manager buttons in your inventory menu. Useful if another mod places their own buttons where my buttons are placed.
 
@@ -63,8 +72,11 @@ Settings related to the Slot Machine and its animation.
 `animationRestDuration` The duration of the slot machine animations "rest" state (only used when the 5x or 10x buttons were pressed)
 
 ### sounds
+
 `moneyMendingClink` Whether money mending will trigger a coin sound when repairing a tool.
 
+### debug
+`debugScreenBG` Naturally intended for debug purposes, enabling this will make all screens in my mod draw a solid white background behind it. I mostly added this to make it easier to take screenshots for this wiki 😄 
 
 ## Common Config
 Found in `FOLDER/config/lightmanscurrency-common.lcconfig`
@@ -76,11 +88,19 @@ Various config options to disable the recipes of certain blocks/items. There are
 
 Note: Disabling the crafting recipe does **NOT** disable their use for players who already have them, and will not prevent them from being obtained via command, creative mode. or admin trader. If you wish to disable a recipe that isn't listed in the config, I highly recommend the use of [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker).
 
+Note #2: As of v2.2.4.3, all coin mint recipe config options have been moved into this section as well.
+
 ### events
 
-`chocolate` Whether the Chocolate Coin event will trigger during the Christmas season!
+`advancementRewards` Whether the various event advancements will give you chocolate coins when you first obtain them.
 
-`chocolateRate` The chance of a default coin being replaced by a chocolate coin when dropped by an entity or spawned in a chest.
+`chocolate` Whether chocolate coins will be manually inserted into the master coin list as their own independent coin chain.
+
+`chocolateDrops` Whether chocolate coins will partially replace normal coin drops during seasonal events (currently only valentines & christmas, but may change in the future)
+
+`chocolateRate` The chance of a normal coin being replaced by a chocolate coin when dropped by an entity or spawned in a chest.
+
+Note: Chocolate coin drops will replace coins of the corresponding tier as configured in the loot section, so chocolate copper coins will replace the T1 loot item, etc.
 
 ### villagers
 Various config options to customize how my mod interacts with Vanilla and/or Modded Villagers.
@@ -88,7 +108,7 @@ Note: Due to how villagers work, any changes made here **CANNOT** apply to any e
 
 `addCustomWanderingTrades` Whether my mod will insert some custom trades into the Wandering Traders trade pool.
 
-`addBanker/addCashier` Whether the Banker or Cashier villagers added by my mod will have any trades registered.
+`addBanker/addCashier` Whether the Banker or Cashier villagers added by my mod will have any trades registered. Unfortunately it's not possible to disable their ability to obtain that profession though.
 
 #### modification
 `changeVanillaTrades` Whether villagers added by vanilla Minecraft will have their Emeralds replaced with coins.
@@ -105,6 +125,9 @@ Entries should be formatted as "`villager_id`-`coin_id`".
 
 For example, replacing the Butcher's emeralds with a Gold Coin would be
 "minecraft:butcher-lightmanscurrency:coin_gold"
+
+You can also add additional regional replacement coins for a given profession by appending a `r;region_id;coin_id` with each regional section seperated by an additional `-`
+i.e. "minecraft:butcher-lightmanscurrency:coin_gold-r;minecraft:snow;lightmanscurrency:coin_chocolate_gold" will replace emeralds with gold coins, but if they're a snowy villager it'll instead replace emeralds with chocolate gold coins.
 
 ### loot
 Various config options allowing you to define the coins used for Entity and Chest loot.
@@ -142,31 +165,35 @@ Various config options allowing you to define what chests loot tables will spawn
 
 Note: If a loot table is on multiple lists, only the lowest tier of loot will be triggered.
 
+### structures
+Various config options that allow you to disable certain structures that my mod adds
+
+`villageHouses` Whether custom banker & cashier houses will have a chance to spawn in vanilla villages
+
+`ancientCity` Whether a small archaeology site will have a chance to spawn in ancient cities
+
+`idasStructures` (1.20.1 only) Whether certain larger structures will have a chance to spawn in vanilla villages if [IDAS](https://www.curseforge.com/minecraft/mc-mods/idas) is also installed
+
 ## Server Config
 Found in `FOLDER/config/lightmanscurrency-server.lcconfig`
 Will not be generated client-side when connecting to a dedicated server.
 
 ### notifications
-`notificationLimit` The maximum number of player notifications allowed before old entries are deleted. Required to keep notification sync packets from getting too large.
+`limit` The maximum number of player and/or machine notifications allowed before old entries are deleted. Required to keep notification sync packets from getting too large.
 
 ### machine_protection
+
 `safeEjection` Whether protected blocks (such as traders, trader interfaces, etc.) broken by non-players (such as Create Drills, or other modded blocks that don't call Forges Block Break Events) will have their contents safely ejected into a temporary storage that will only be accessible by the protected blocks owner/admins. If disabled, the protected blocks contents will be thrown on the ground as though the owner had broken it.
 
+`anarchyMode` Whether any protection is provided at all. Enable at your own risk as this makes it so that all machines that normally have protection no longer do, and can be broken by any player unless protected by some other mod (such as a land claiming mod).
+
+`quarantinedDimensions` A list of dimension ids (i.e. "minecraft:overworld") that are banned from using any form of network trading and/or bank account interactions. Intended to allow the existence of "Creative Dimensions" where players can cheat items in without being able to cheat in an ATM and deposit a bunch of cheated money into their personal bank accounts. Does still allow in-person trading, so you can get creative with this if you'd like to create the concept of "the end is beyond the range of our network satelites" or something silly and/or cool like that.
 
 ### coin_mint
-`canMint` Whether coin mint recipes of mintType `MINT` will be craftable in the Coin Mint. Set to false to disable the minting of coins (unless added by a datapack using mintType `OTHER`).
-
-`canMelt` Whether coin mint recipes of mintType `MELT` will be craftable in the Coin Mint. Set to false to disable the melting of coins (unless added by a datapack using mintType `OTHER`).
 
 `defaultMintDuration` The default time period it will take for the Coin Mint to mint/melt a coin. Ignored if the recipe has a defined "duration".
 
-#### recipes.mint
-Config options that allow you to disable the minting of a specific default coin.
-Note: Only affects recipes with a mintType of `MINT`
-
-#### recipes.melt
-Config options that allow you to disable the melting of a specific default coin.
-Note: Only affects recipes with a mintType of `MELT`
+`soundVolume` Changes the volume of the coin mints **clang** noise that is played after each successful mint. Feel free to lower this if you have mint recipes with a low duration (either via custom recipe or by lowering the default duration)
 
 ### wallet
 Config options that allow you to determine which Wallet Tiers have which abilities. The Wallet Tiers are as follows:
@@ -176,6 +203,8 @@ Config options that allow you to determine which Wallet Tiers have which abiliti
 3. Emerald Wallet
 4. Diamond Wallet
 5. Netherite Wallet
+6. Nether Star & Ender Dragon Wallet
+7. No Wallet (i.e. disable)
 
 `exchangeLevel` The Wallet Tier that gains the ability to exchange coins via a button in the Wallet Menu.
 
@@ -183,25 +212,35 @@ Config options that allow you to determine which Wallet Tiers have which abiliti
 
 `bankLevel` The Wallet Tier that gains the ability to interact with their bank account.
 
-### upgrades.item_capacity
+`allowCapacityUpgrade` Whether you can upgrade your wallets capacity by right-clicking on it with an upgrade item (defaults to diamonds, but accepts any item with the "lightmanscurrency:wallet_upgrade_material" item tag)
+
+`manualDropOverride` Changes the behavior of the wallet drops upon your death, forcing the game to manually spawn the item entity instead of passing the dropped items along to the LivingDropsEvent. Enable if you are having problems with a grave mod collecting wallet drops if you don't want it to (i.e. if you have keepWallet on, but want the money dropped from the `coinDropPercent` rule to spawn in the world where it can be lost/stolen instead of going in the gravestone where it's protected)
+
+### upgrades.*
 Config values to define the power of certain upgrades
 
-`itemCapacity1/2/3` The number of items added to a machines item storage when given an Item Capacity Upgrade of the given tier (1-Iron, 2-Gold, 3-Diamond)
-
-### upgrades.money_chest_magnet
-Config values to define the power of the Money Chest Magnet Upgrade
-
-`radius1/2/3/4` The radius (in meters) of the Money Chest Magnet Upgrade of the given tier (1-Copper, 2-Iron, 3-Gold, 4-Emerald)
+Contains several sections for each upgrade type that I won't get into here as they should be fairly self-explanatory base on each options comment. Long story short though is that any upgrade with a number in it's tooltip can have said number configured (i.e. change how many bonus items an item capacity upgrade provides, etc.)
 
 ### enchantments
 Config values to define the power of certain enchantments
 
-`moneyMendingRepairCost` A [Money Value Input](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) to define the cost of repairing a single unit of durability with the Money Mending enchantment.
+`tickDelay` Defines how often the Money Mending & Coin Magnet enchantments trigger their effects. Defaults to 20 ticks or once per second.
 
 `coinMagnetBaseRange` The coin collection range (in meters) of the Coin Magnet I enchantment.
 
 `coinMagnetLeveledRange` The range (in meters) added by each extra level of the Coin Magnet enchantment.
 
+`coinMagnetCalculationLevelCap` The maximum level of Coin Magnet enchantment that will have its range calculated.
+
+`moneyMendingRepairCost` A [Money Value Input](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) to define the cost of repairing a single unit of durability with the Money Mending enchantment.
+
+**1.21+ ONLY**
+`moneyMendingInfinityCost` A [Money Value Input](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) to define the additional cost of repairing an item with the Infinity Enchantment
+
+**1.20.1 ONLY**
+`moneyMendingBonusForEnchantment` A list of bonus costs for each given enchantment. Formatted as "cost|enchantment_id|max_level" where `cost` is a [Money Value Input](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments), `enchantment_id` is a valid enchantment id (i.e. "minecraft:infinity", and `max_level` is an integer defining how many times this bonus cost can/will be applied. Functions the same as the [Enchantment Extra Cost](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Mending-Enchantment-Data#enchantmentextracost) portion of the 1.21 enchantment data.
+
+`moneyMendingItemOverrides` A list of base cost overrides for each given item. Formatted as "cost|item_input1,item_input2,..." where `cost` is a [Money Value Input](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments), and everything else is a list of either item ids (i.e. "minecraft:wooden_sword") or item tags (i.e. "#example:expensive_repairs"). Functions the same as the [Item Overrides](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Mending-Enchantment-Data#itemoverrides) portion of the 1.21 enchantment data.
 
 ### auction_house
 
@@ -217,16 +256,39 @@ Note: Even when set as 0 days, an auction can still be no less than 1 hour long.
 
 `maximumDuration` The maximum number of days an auction can define as its duration.
 
+### bank_accounts
+Various bank account options mostly to allow server-generated interest on money deposited in a bank account
+
+`interest` a number between 0.0 and 1.0 to define the interest rate applied to all bank accounts. An interest rate of 1.0 will result in the money doubling on each interest payment.
+
+`forceInterest` Whether players should always receive *something* from their interest even if their interest rounds to less than a single coin
+
+`interestNotification` Whether players should receive an interest notification to their personal notifications whenever interest is given. Regardless of whether this is enabled, the interest will still always appear in their bank accounts private logs.
+
+`interestUpperLimits` A list of [Money Value Inputs](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments) that define the largest amount of money a player can receive for each given coin chain/money type. For example an input of `"coin;1-lightmanscurrency:coin_netherite"` will mean that no matter how much money that player has they can never receive more than 1n worth of interest for the default coins.
+
 ### terminal
+
+`lcterminalCommand` Whether the `/lcterminal` command will be accessible to all players, allowing them to access the Trading Terminal menu regardless of whether they have crafted and/or have a terminal item.
+
 `sortUnnamedTradersToBottom` Whether traders with no custom name will be sorted to the bottom of the Network Terminal list. Enable to discourage players leaving a bunch of "Item Network Terminal T4" traders on the trader list.
+
+### paygate
+
+`maxRedstoneDuration` The maximum number of ticks that the paygate is allowed to send a redstone signal for.
+
+### command_trader
+
+`maxPermissionLevel` The maximum permission level that a Command Trader is allowed to run commands at.
 
 ### player_trading
 
 `maxPlayerDistance` The maximum distance allowed between players in order for a player trader to persist.
 
-Note: Input of -1 will always allow a player trade regardless of position or dimension, while an input of 0 will allow a player trade regardless of position but will require that they be in the same dimension.
+Note: Input of -1 will always allow a player trade regardless of position or dimension, while an input of 0 will allow a player trade regardless of position but will require that both players be in the same dimension.
 
 ### taxes
+
 `adminOnlyActivation` Whether only players in [Admin Mode](https://github.com/Lightman314/LightmansCurrency/wiki/Administrator-Features#moderation) can activate a Tax Collector. Enable to require administrator authorization in order to tax an area.
 
 `maxTaxRate` The maximum tax rate that a Tax Collector is allowed to enforce.
@@ -247,7 +309,7 @@ Various config options about my compatibility features with other mods.
 #### claim_purchasing
 Config options around my mods Claim & Forceload purchasing.
 
-Compatible with FTB Chunks & Cadmus.
+Compatible with FTB Chunks, Cadmus, & Flan.
 
 `allowClaimPurchase` Whether players can buy claims via the `/lcclaims buy claim` command.
 
