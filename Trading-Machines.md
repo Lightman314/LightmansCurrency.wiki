@@ -6,6 +6,9 @@ In order to craft any type of trader, you must first craft (or purchase) a tradi
 The trading core is the core part of every trader that handles the automatic distribution of money & items.
 
 ## Trading Machine List
+### Display Case
+![](https://i.imgur.com/UKyaf9l.png)
+* Trade Count: 1
 ### Shelves
 ![](https://i.imgur.com/CowWGfu.png)
 * Trade Count: 1
@@ -14,9 +17,6 @@ The trading core is the core part of every trader that handles the automatic dis
 ![](https://i.imgur.com/tmwgCzY.png)
 * Trade Count: 4
 * Special Notes: Can be crafted using any supported wood type
-### Display Case
-![](https://i.imgur.com/UKyaf9l.png)
-* Trade Count: 1
 ### Card Display
 ![](https://i.imgur.com/hamWqWD.png)
 * Trade Count: 4
