@@ -34,6 +34,10 @@
 **1.20.1 Patch A**
 - Fixed an issue where the "command_trader" section of the config didn't end itself properly, resulting in it having all future config sections as sub-sections of itself.
 
+**1.20.1 Patch B & 1.21 Patch A**
+- Renamed `IKeyboardListener#keyPressed` function to prevent an issue where it was being obfuscated under the assumption that is was the vanilla `keyPressed` function.
+- Admins can now access the `/lcterminal` command regardless of whether it's enabled in the config.
+
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
