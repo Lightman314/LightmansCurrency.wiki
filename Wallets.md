@@ -1,5 +1,5 @@
 ## How To Craft A Wallet
-There are 7 types of wallets that can be crafted.
+There are 8 types of wallets, 7 of which can be crafted.
 ### Copper Wallet
 ![](https://i.imgur.com/tkMfpMY.png)
 * Default Capacity: 6 stacks.
@@ -45,9 +45,20 @@ There are 7 types of wallets that can be crafted.
 * Bank Account: YES
 * Indestructible: YES
 * +1 to the Coin Magnet Enchantment level
-  * May not be noted in MC 1.21+ due to their system changes, but it will be visible via the wallet tooltip noting the wallets collection radius
+### Ender Dragon Wallet
+![](https://i.imgur.com/AbW0PuN.png)
+* Default Capacity: 42 Stacks
+* Coin Exchanging: YES
+* Coin Pickup: YES
+* Bank Account: YES
+* Fireproof: YES
+* Can upgraded 2 additional times
+* +3 to the Coin Magnet Enchantment level
 
-In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level material. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded.
+**Special Note**:
+Due to the changes in system, the bonus Coin Magnet levels will not appear in MC 1.21 or newer, however they will still be reflected in the wallets tooltip where it details its current collection radius.
+
+In addition to the above crafting recipes, wallets can also be upgraded to higher level wallets by crafting them with a higher level material. Doing so will maintain the wallets contents, custom name, and any applied enchantments when upgraded. The Ender Dragon Wallet cannot be crafted, but has a 10% chance to spawn in all end city chests.
 
 ## Wallet Features
 * Wallets can be opened and their contents accessed by using them from your hotbar
