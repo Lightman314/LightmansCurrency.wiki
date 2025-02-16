@@ -7,7 +7,7 @@ As a Currency/Economy mod, Lightman's Currency has a lot of configuration option
 Note, unlike forge configs, changes to these files will not be automatically loaded. To reload them you must run the `/lcconfig reload` command. Running this command will reload commands on the server if you are an admin, as well as reload all configs on your client.
 
 ## Client Config
-Found in `FOLDER/config/lightmanscurrency-client.lcconfig`
+Found in `FOLDER/config/lightmanscurrency-client.txt`
 
 ### quality
 `itemTraderRenderLimit` The maximum number of items (per trade) that an Item Trader is allowed to render in-world. Setting to 0 will disable, but setting to 1 should be enough to reduce lag in trader-heavy areas.
@@ -79,7 +79,7 @@ Settings related to the Slot Machine and its animation.
 `debugScreenBG` Naturally intended for debug purposes, enabling this will make all screens in my mod draw a solid white background behind it. I mostly added this to make it easier to take screenshots for this wiki 😄 
 
 ## Common Config
-Found in `FOLDER/config/lightmanscurrency-common.lcconfig`
+Found in `FOLDER/config/lightmanscurrency-common.txt`
 
 `debugLevel` The debug level of the mod. Useful if you don't want to see log messages from me in the server console. Note that even if disabled, logs will still appear in the debug.log file.
 
@@ -175,7 +175,7 @@ Various config options that allow you to disable certain structures that my mod 
 `idasStructures` (1.20.1 only) Whether certain larger structures will have a chance to spawn in vanilla villages if [IDAS](https://www.curseforge.com/minecraft/mc-mods/idas) is also installed
 
 ## Server Config
-Found in `FOLDER/config/lightmanscurrency-server.lcconfig`
+Found in `FOLDER/config/lightmanscurrency-server.txt`
 Will not be generated client-side when connecting to a dedicated server.
 
 ### notifications
