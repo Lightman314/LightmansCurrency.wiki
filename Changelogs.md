@@ -1,5 +1,5 @@
 # 2.2.4.3
-**Released for 1.21 on 2/16/2025**
+**Released for 1.21 & 1.20.1 on 2/16/2025**
 
 **New Features**
 - Added new Command Trader that allows you to purchase a single commands execution.
