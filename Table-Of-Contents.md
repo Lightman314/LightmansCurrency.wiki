@@ -1,5 +1,3 @@
-# Table Of Contents
-
 ## Basics
 * [Home](https://github.com/Lightman314/LightmansCurrency/wiki)
 * [Frequently Asked Questions](https://github.com/Lightman314/LightmansCurrency/wiki/Frequently-Asked-Questions)
