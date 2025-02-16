@@ -1,4 +1,35 @@
 # 2.2.4.2
+**Released for 1.21 on 2/16/2025**
+
+**New Features**
+- Added new Command Trader that allows you to purchase a single commands execution.
+  - Trader has no recipe by default and is intended for admin-use only
+- Added `command_trader.maxPermissionLevel` server config option to allow limiting the maximum permission level allowed for command traders.
+
+**Technical Changes**
+- Changed file extension for custom config files from `*.lcconfig` to `*.txt` to make it easier for the system to determine what to open them with.
+- Moved Coin Mint Minting/Melting options from the server config's `coin_mint` section to the common configs `crafting.coin_mint` section.
+  - Recipes are now disabled using forges recipe conditions instead of manually disabled after being loaded
+  - A coins mint/melt recipes now require a full datapack reload to be applied
+  - Existing config options from the server config will NOT be copied over to their new location
+  - Coin mint options that aren't recipe related remain in their current location
+- Added config option to disable the ability to craft the coin mint itself to the crafting section of the common config
+
+**QoL Changes**
+- Reworked trader/trade search system to allow for filters to be provided in the search text (i.e. `type:item` or `stock:>1`, etc.)
+- Network Terminal search input now scales with the width of the screen.
+- Added client config option to set default search filters that will always be applied regardless of your search input
+- ATM Card & Prepaid Card now have an additional tooltip to explain how they're intended to be used
+
+**Bug Fixes**
+- Fixed an issue where toggling the "Free" state on the money value widget didn't properly inform consumers resulting in various issues
+- Fixed an issue where traders never got properly deleted from the trader list on the client after being deleted server-side
+
+**API Notes:**
+- Added new `IKeyboardListener` interface for EasyScreen children to make it easier to listen to keyboard events directly
+- Original `ITraderSearchFilter#filter` and `ITradeSearchFilter#filterTrade` functions are now deprecated in favor of the new methods
+
+# 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
 **Released for 1.20.1 on 1/31/2025**
