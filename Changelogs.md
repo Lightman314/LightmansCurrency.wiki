@@ -13,6 +13,7 @@
   - A coins mint/melt recipes now require a full datapack reload to be applied
   - Existing config options from the server config will NOT be copied over to their new location
   - Coin mint options that aren't recipe related remain in their current location
+- Removed `mintType` field from Coin Mint recipes as they are now irrelevant
 - Added config option to disable the ability to craft the coin mint itself to the crafting section of the common config
 
 **QoL Changes**
