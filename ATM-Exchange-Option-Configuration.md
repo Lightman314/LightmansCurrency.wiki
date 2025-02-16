@@ -2,7 +2,7 @@
 
 In v2.2.0.0 or newer, this data is located in the `ATMData` section of the Master Coin List's [Chain Entry](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config#chain-entries), and the `ATMData.json` file will be ignored.
 
-In older versions (Forge 2.1 and Fabric), this data will be loaded from the `ATMDAta.json` file located within the `config/lightmanscurrency/` folder.
+In older versions (Forge 2.1 and Fabric), this data will be loaded from the `ATMData.json` file located within the `config/lightmanscurrency/` folder.
 
 The ATM Data is responsible for changing what coin exchange buttons are displayed in the [ATM Exchange Tab](https://github.com/Lightman314/LightmansCurrency/wiki/Bank-Accounts-&-ATM#coin-exchange-tab). By default changing this should not be needed, but if you are adding or replacing the default currency by editing the [MasterCoinList](https://github.com/Lightman314/LightmansCurrency/wiki/Master-Coin-List-Config) you will likely want to edit this as well so that the ATM is capable of exchanging the new currency types.
 
