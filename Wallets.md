@@ -101,7 +101,7 @@ This enchantment can only be applied to wallets that are capable of collecting c
 This enchantment can be put on a wallet by enchanting it in an enchanting table.
 
 ### Money Mending
-Money mending isn't an enchantment that goes on the wallet itself, but instead got on any damageable tool (same as the vanilla Mending enchantment).
+Money mending isn't an enchantment that goes on the wallet itself, but instead goes on any damageable tool (same as the vanilla Mending enchantment).
 When an item with Money Mending is equipped (main-hand, off-hand, or armor slots) it will be automatically repaired to full durability every second, at a defined money cost that will be taken from your equipped wallet.
 The default repair cost is 1 copper coin per unit of durability, but this can be changed in the [server config](https://github.com/Lightman314/LightmansCurrency/wiki/Mod-Configuration#server-config).
 If you have no wallet equipped in your wallet slot (or curios wallet slot), or your equipped wallet does not have enough money to repair the tool, no repairs will happen until your wallet is given some money.
