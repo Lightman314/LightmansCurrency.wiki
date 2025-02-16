@@ -28,6 +28,7 @@
 **API Notes:**
 - Added new `IKeyboardListener` interface for EasyScreen children to make it easier to listen to keyboard events directly
 - Original `ITraderSearchFilter#filter` and `ITradeSearchFilter#filterTrade` functions are now deprecated in favor of the new methods
+- Added various config events to allow you to listen in to when my config files are loaded and/or reloaded more easily.
 
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
