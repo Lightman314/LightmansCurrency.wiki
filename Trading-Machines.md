@@ -10,6 +10,10 @@ The trading core is the core part of every trader that handles the automatic dis
 ![](https://i.imgur.com/CowWGfu.png)
 * Trade Count: 1
 * Special Notes: Can be crafted using any supported wood type
+### Double Shelves
+![](https://i.imgur.com/tmwgCzY.png)
+* Trade Count: 4
+* Special Notes: Can be crafted using any supported wood type
 ### Display Case
 ![](https://i.imgur.com/UKyaf9l.png)
 * Trade Count: 1
