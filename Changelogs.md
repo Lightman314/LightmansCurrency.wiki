@@ -6,6 +6,12 @@
   - Trader has no recipe by default and is intended for admin-use only
 - Added `command_trader.maxPermissionLevel` server config option to allow limiting the maximum permission level allowed for command traders.
 
+**QoL Changes**
+- Reworked trader/trade search system to allow for filters to be provided in the search text (i.e. `type:item` or `stock:>1`, etc.)
+- Network Terminal search input now scales with the width of the screen.
+- Added client config option to set default search filters that will always be applied regardless of your search input
+- ATM Card & Prepaid Card now have an additional tooltip to explain how they're intended to be used
+
 **Technical Changes**
 - Changed file extension for custom config files from `*.lcconfig` to `*.txt` to make it easier for the system to determine what to open them with.
 - Moved Coin Mint Minting/Melting options from the server config's `coin_mint` section to the common configs `crafting.coin_mint` section.
@@ -15,12 +21,6 @@
   - Coin mint options that aren't recipe related remain in their current location
 - Removed `mintType` field from Coin Mint recipes as they are now irrelevant
 - Added config option to disable the ability to craft the coin mint itself to the crafting section of the common config
-
-**QoL Changes**
-- Reworked trader/trade search system to allow for filters to be provided in the search text (i.e. `type:item` or `stock:>1`, etc.)
-- Network Terminal search input now scales with the width of the screen.
-- Added client config option to set default search filters that will always be applied regardless of your search input
-- ATM Card & Prepaid Card now have an additional tooltip to explain how they're intended to be used
 
 **Bug Fixes**
 - Fixed an issue where toggling the "Free" state on the money value widget didn't properly inform consumers resulting in various issues
