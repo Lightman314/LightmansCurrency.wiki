@@ -31,6 +31,9 @@
 - Original `ITraderSearchFilter#filter` and `ITradeSearchFilter#filterTrade` functions are now deprecated in favor of the new methods
 - Added various config events to allow you to listen in to when my config files are loaded and/or reloaded more easily.
 
+**1.20.1 Patch A**
+- Fixed an issue where the "command_trader" section of the config didn't end itself properly, resulting in it having all future config sections as sub-sections of itself.
+
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
