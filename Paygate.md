@@ -5,6 +5,8 @@ The Paygate is a unique trading machine in that it doesn't give an item in retur
 
 If a player is holding a valid ticket when right-clicking on the paygate, the paygate will automatically trigger a trade using that ticket as payment instead of opening the UI, allowing customers to quickly interact with the paygate.
 
+If a player has a valid Pass when triggering a ticket trade, the trade will be activated but the pass **will not** be consumed allowing a customer to utilize a ticket trade multiple times without having to buy a new ticket every time.
+
 ### The Trading Screen
 The trading screen works the same as any other trader. See the original [Trading Screen](https://github.com/Lightman314/LightmansCurrency/wiki/Trading-Machines#the-trading-screen) section for details.
 
