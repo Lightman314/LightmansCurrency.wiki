@@ -38,6 +38,9 @@
 - Renamed `IKeyboardListener#keyPressed` function to prevent an issue where it was being obfuscated under the assumption that is was the vanilla `keyPressed` function.
 - Admins can now access the `/lcterminal` command regardless of whether it's enabled in the config.
 
+**1.20.1 Patch C & 1.21 Patch B**
+- Fixed an issue where the Notification Settings Tab could sometimes cause a crash.
+
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
