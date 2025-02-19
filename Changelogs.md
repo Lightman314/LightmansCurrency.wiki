@@ -43,6 +43,7 @@
 
 **1.20.1 Patch D & 1.21 Patch C**
 - Fixed a couple issues with the trade-specific trade rule tab, one of which could sometimes result in the game crashing upon opening the tab.
+- Fixed a translation error with the Free Sample tooltips.
 
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
