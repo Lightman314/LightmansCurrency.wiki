@@ -41,6 +41,9 @@
 **1.20.1 Patch C & 1.21 Patch B**
 - Fixed an issue where the Notification Settings Tab could sometimes cause a crash.
 
+**1.20.1 Patch D & 1.21 Patch C**
+- Fixed a couple issues with the trade-specific trade rule tab, one of which could sometimes result in the game crashing upon opening the tab.
+
 # 2.2.4.2
 **Released for 1.21 on 1/21/2025**
 
