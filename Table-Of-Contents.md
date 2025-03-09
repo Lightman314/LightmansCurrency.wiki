@@ -13,6 +13,7 @@
 * [Auction House](https://github.com/Lightman314/LightmansCurrency/wiki/Auction-House)
 * [Paygate](https://github.com/Lightman314/LightmansCurrency/wiki/Paygate)
 * [Slot Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Slot-Machine)
+* [Gacha Machine](https://github.com/Lightman314/LightmansCurrency/wiki/Gacha-Machine)
 * [Trade Rules](https://github.com/Lightman314/LightmansCurrency/wiki/Trade-Rules)
 * [Cash Register](https://github.com/Lightman314/LightmansCurrency/wiki/Cash-Register)
 #### Misc
