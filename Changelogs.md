@@ -1,3 +1,34 @@
+# 2.2.4.4
+**Released for 1.21 & 1.20.1 on 3/9/2025**
+
+**New Features**
+- Added new Gacha Machine trader type
+  - Comes in all 16 vanilla colors
+  - Has a singular trade that sells a single random item from the machines inventory for a predefined price (similar to the slot machine)
+  - Will not be considered out of stock until the machines storage is completely empty
+  - Items given to the customer will be in a "gacha ball" of a random color. Using the gacha ball item will release the item inside.
+
+**Changes**
+- Added new tab to the Trader Storage menu, allowing you to collect and/or store a specific amount of money to/from the Traders internal money storage.
+  - Now supports storing money directly from your wallet without needing to manually place the coins in the coin slots
+  - Coin Slots for storing money in the trader are no longer visible unless this tab is open
+  - Various tabs have had their contents resized to utilize the newly available screen area
+- Due to the large number of tabs, the "Return to Trades" button has been moved to the top-right of the screen.
+  - The button will now be hidden when a tab that uses the right edge of the screen is open such as the settings or trade rule tabs
+  - To match this new positioning, the "Open Storage" buttons are also now moved to the top-right of the normal Trader Menu
+- Paygate Trades now have an additional tooltip explaining how to set a ticket trade while in the traders storage in addition to the normal "edit price" tooltip
+- Added two new replacers for Command Trader commands
+  - `%PLAYER%` within a command will now be replaced with the players game profile name (i.e. actual account name which should be unmodified)
+  - `%PLAYER_NAME%` within a command will now be replaced with the players display name (name displayed above their head, may be modified by other mods)
+- Gave all owner-protected blocks the `create:non_breakable` block tag so that they cannot be broken by create machines in Create 6.0 or newer
+
+**Bug Fixes**
+- Fixed an issue where the Command Trader didn't have the owner-protected tag, nor could it be mined more quickly by a pickaxe.
+- Fixed a critical issue where deposit amounts could be overflown into negative values often resulting in the game crashing.
+
+** 1.21 Only**
+- Fixed an issue where wallets in the Curios slot would not intercept normal coin collection.
+
 # 2.2.4.3
 **Released for 1.21 & 1.20.1 on 2/16/2025**
 
