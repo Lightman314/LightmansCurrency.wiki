@@ -1,3 +1,31 @@
+# 2.2.4.5
+**Released for 1.21 & 1.20.1 on 3/16/2025**
+
+**New Features**
+- Added a new built-in Fancy Icons resource pack, thanks to Dowar!
+
+**Changes**
+- Gacha Machines can now have items inserted via hopper or other item movement techniques
+- Gacha Balls can now only be placed within another gacha ball up to 16 times before it will refuse to place the item inside another gacha ball
+- Gacha Balls can no longer be placed inside shulker boxes to avoid infinite shulker to gacha inception
+- Ancient Money Values will now be combined into fewer lines when displaying a wallets contents or your available funds on the trader menu
+- Various QoL changes to the Paygate Trades:
+  - Can now define the redstone power level from 1 -> 15 for each given trade
+  - Can now define a text description input to replace the duration display on the trade
+    - Paygate Trades with a defined description will now be significantly wider
+
+**Bug Fixes**
+- Fixed an issue that prevented you from creating Persistent Traders/Auctions from the in-game systems
+- Fixed an issue where the Gacha Machine didn't run the pre/post trade events resulting in various trade rules not working as intended
+- Fixed an issue where the Gacha Machine Screen didn't display the inventory label, nor your available funds
+- Fixed an issue where Ancient Coins could not be placed in the traders Money Slots
+- Fixed an issue where the Wallet Tooltip didn't mention any Ancient Coins that were contained within the wallet
+
+**API Changes**
+- Added CurrencyType#getGroupTooltip to allow you to group the tooltip lines for similar money values
+- Added MoneyView#getAllText to easily get the grouped tooltip lines for money storage contents
+- Added MoneyView#getRandomValueLine so that you can get a random line of value text instead of the text from a random money value
+
 # 2.2.4.4
 **Released for 1.21 & 1.20.1 on 3/9/2025**
 
