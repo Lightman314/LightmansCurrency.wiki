@@ -13,6 +13,7 @@
   - Can now define the redstone power level from 1 -> 15 for each given trade
   - Can now define a text description input to replace the duration display on the trade
     - Paygate Trades with a defined description will now be significantly wider
+- Descriptions for all built-in Resource Packs now utilize translation keys and can now be translated into other languages
 
 **Bug Fixes**
 - Fixed an issue that prevented you from creating Persistent Traders/Auctions from the in-game systems
