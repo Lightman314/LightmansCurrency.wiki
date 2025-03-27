@@ -1,3 +1,41 @@
+# 2.2.5.0
+**Released for 1.21 & 1.20.1 on 3/27/2025**
+
+**New Features**
+- Added new SeasonalEvents.json config file to the `config/lightmanscurrency` folder allowing you to modify, add, and/or remove seasonal loot events to the game
+  - Removed the `events.chocolateDrops` and `events.chocolateRate` config options.
+  - Added the `events.startingRewards` & `events.lootReplacements` config options to allow you to more easily disable portions of this new system without having to manually edit the json file.
+  - Removed the `/lcadmin events reward` command as it is no longer needed
+  - Added the `/lcadmin events clearRewardCache <eventID>` command to allow you to manually clear the data storing which players have received that events reward
+
+**Changes**
+- Completely reworked and upgraded the Directional Input/Output widgets.
+  - Input/Output widgets are now combined into a single widget, with different colors (and the tooltip) declaring different states (input,output,both,etc.)
+  - Widget now actually shows the actual block sides instead of using the card display as a placeholder block
+- Trade Rule selection/toggle tab has been reworked.
+  - Instead of a checkmark, you instead must click a toggle slider to activate/deactivate
+  - The Trade Rules icon is now drawn to the left of the rules name
+  - The Trade Rules name no longer changes color based on the rules active/deactive state
+  - You must now scroll up/down to view all trade rules, which means that this tab can now support more than 9 available rules
+- Tweaked various Trade Rule tabs to make them more consistent across rules with similar widgets, as well as recolored all gui text to the vanilla dark-gray color.
+- Trade Rule & Settings sub-tabs now use smaller tab buttons for their sub-tabs
+- Ally Permissions tab has been reworked. They are now scrollable, but display fewer options on the screen.
+- You can no longer craft other items using traders that are linked to an already existing machine and were simply picked up
+  - Dev Note: This limitation only properly applies to vanilla shaped/shapeless recipes. Any modded recipes beyond this scope may be able to circumvent this limitation.
+- You can no longer switch money input types in various places where they're required to match an existing money value
+- True/False values from the settings change notifications now have a proper translation
+  - Existing notifications will not be updated, this will only be fixed for newly created notifications
+
+**Compatibility**
+- Added Create 6.0 Compat allowing you to pay for Stock Ticker purchases with coins from your wallet.
+
+**Bug Fixes**
+- Fixed an issue with certain multi-line notifications not displaying their tooltip correctly.
+- Fixed an issue where tooltips drawn on the Slot Machine & Gacha Machine screens sometimes ignored resource packs that change the tooltip background.
+- Fixed an issue where you could not correctly define or clear low balance notification limits for ancient coins
+- Fixed an issue where the Timed Sale rule didn't properly display after the timer has been completed
+- Fixed an issue where the game could crash when certain inputs resulted in more widgets being added or removed at the same time that the rendering methods were being processed in another thread
+
 # 2.2.4.5
 **Released for 1.21 & 1.20.1 on 3/16/2025**
 
