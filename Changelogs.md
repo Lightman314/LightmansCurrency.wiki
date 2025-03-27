@@ -36,6 +36,12 @@
 - Fixed an issue where the Timed Sale rule didn't properly display after the timer has been completed
 - Fixed an issue where the game could crash when certain inputs resulted in more widgets being added or removed at the same time that the rendering methods were being processed in another thread
 
+**API Changes**
+- Added `TraderData#supportsMultiPriceEditing` allowing certain trader types to opt-out of the multi-price editing options in the Basic Trade Edit Tab
+- `Notification#getMessage` has been removed in favor of `Notification#getMessageLines` (`Notification#getGeneralMessage` and `Notification#getChatMessage` now also return lists instead of a single MutableComponent)
+  - Extend `SingleLineNotification` to more simply extend the previously normal Notification methods.
+- `MoneyValueHandler` now have various protected functions allowing you to check whether we're allowed the change handler, and to notify the listener when a handler has been changed internally within this handler. Useful for single handlers that change through different money types.
+
 # 2.2.4.5
 **Released for 1.21 & 1.20.1 on 3/16/2025**
 
