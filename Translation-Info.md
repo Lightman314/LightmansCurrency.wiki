@@ -5,11 +5,13 @@
 * Czech (provided by HonzaVinCZ)
 * Russian (provided by LeoCrypt)
 * Chinese (provided by Anson)
+* French (provided by Dowar)
+* Japanese (provided by Meatwo310)
 
 ### Help by providing more translations
-If you're interested in playing with this mod, but would like this to support another language you may join [this](https://discord.gg/uVFWAshgbZ) discord server and give yourself the Development role via the #roles channel, and then post your intent (i.e. "I've created a {language} translation for Lightman's Currency, what should I do?") in the #lightmans-currency channel of the discord and I'll guide you through the rest of the process. If you are helping by providing translations, I'll include your name (most likely your discord name, if no other name is given, although you may of course request to credited by any name you wish) in any relevant patch notes/changelogs, as well as giving you credit on this page.
+If you're interested in playing with this mod, but would like this to support another language you may go to the Issues page and create a "Translation Upload" issue and attach the relevant language json file in the requested field. You can find an up-to-date copy of the english language file [here](https://github.com/Lightman314/LightmansCurrency/blob/LC-1.20.1/src/generated/resources/assets/lightmanscurrency/lang/en_us.json), and if you require any additional context for any translation keys feel free to ask for help on my Discord Group
 
 ### Updating translations
-As of v1.0.1.3, I've started including a [language-changelog.txt](https://github.com/Lightman314/LightmansCurrency/blob/main/language-changelog.txt) every time I add or remove entries from the language files, so you can use these to keep track of any changes to your languages translations should I not be able to notify you of the changes beforehand.
+As of v2.2.5.0, I've created a [Translation Changelog](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Changelog) wiki page that I update every so often that you can use to get recent changes if you've translated in a somewhat recent version, as well as getting previews of upcoming translation changes.
 
 **Disclaimer**: _These translations are provided on a volunteer basis, and as an English speaking person, I cannot in any way validate their contents. Please report any inaccurate or inappropriate translations in the Issues tab of this github._
