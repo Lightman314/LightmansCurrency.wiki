@@ -33,7 +33,8 @@ Removing lines is unfortunately a slightly more difficult process as the english
 - "tooltip.lightmanscurrency.money_bag.size": "Bag Size: %s"
 
 **Changed**
-- "tooltip.lightmanscurrency.coinjar.holdshift": "Hold SHIFT to view contents" -> "tooltip.lightmanscurrency.coinjar.holdctrl": "Hold CTRL to view contents"
+- "tooltip.lightmanscurrency.coinjar.holdshift": "Hold SHIFT to view contents" **ORIGINAL**
+  - "tooltip.lightmanscurrency.coinjar.holdctrl": "Hold CTRL to view contents" **NEW**
 
 
 ## 2.2.5.0
