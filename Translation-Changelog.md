@@ -1,6 +1,17 @@
 After completing v2.2.5.0 I've now started keeping a log of additions & removals from the language/translation files added by my mod and noting them here.
 Changes noted in the **Pending Build** section are coming in a future update and are subject to change, but should allow translators to preemptively translate any newly added blocks, items, tooltips and/or menus.
 
+### Multi-Line Translations
+
+I have several instances "multi-line" text that support a flexible line counts. These are noted by a bold **Mult-line** text after the initial translation key (e.g. `"some.translation.key.*") followed by several smaller bullet points of `*.#` indicating the line number. Under most conditions, you can simply translate this text directly (i.e. `"some.translation.key.1":"example of the first line"`), but there are also ways to add/remove lines from your translation file.
+
+#### ADDING LINES
+Adding lines is a super-easy process. Simply just add an extra translation for the next number in the sequence (i.e. if by default there's only 3 lines, you can simply add a new translation key for `"some.translation.key.4":"Bonus fourth line cause I wanna explain things in more detail"`) and it'll automatically be detected and displayed in-game with no extra fuss. Theoretically you can add infinite lines to a multi-line text instance, but I should note that going too crazy with these can result in text and/or tooltips being drawn in weird placed and/or not fitting on the screen.
+
+#### REMOVING LINES
+Removing lines is unfortunately a slightly more difficult process as the english translations are always loaded in the background, meaning that if you can fit all 3 lines of the english text in only 1 or 2 lines in your language there is a slightly more difficult process to follow. Fortunately there is a workaround, and to force a line to be ignored you can simply replace the translation with nothing but it's translation key (i.e. `"some.translation.key.3":"some.translation.key.3"`) and it'll ignore that line 
+
+
 ## Pending Build
 
 **Added**
@@ -12,12 +23,13 @@ Changes noted in the **Pending Build** section are coming in a future update and
 - "data.lightmanscurrency.name.trader_name": "Trader Name"
 - "notifications.source.event": "Events"
 - "tooltip.lightmanscurrency.container_item.loot_table": "Has Loot Table '%s'"
-- "tooltip.lightmanscurrency.money_bag.1": "Money Bag: When placed, up to 576 coins can be inserted by interacting with the bag while holding a coin",
-- "tooltip.lightmanscurrency.money_bag.2": "Interacting with the bag with an empty hand will extract a random coin from the bag",
-- "tooltip.lightmanscurrency.money_bag.3": "When mined the bag will drop with the coins still inside",
-- "tooltip.lightmanscurrency.money_bag.4": "Bag increases in size the more coins are contained within",
-- "tooltip.lightmanscurrency.money_bag.5": "In a pinch a sufficiently full bag can be used as a blunt weapon",
-- "tooltip.lightmanscurrency.money_bag.size": "Bag Size: %s",
+- "tooltip.lightmanscurrency.money_bag.X" **Multi-Line**
+  - "*.1":"Money Bag: When placed, up to 576 coins can be inserted by interacting with the bag while holding a coin"
+  - "*.2": "Interacting with the bag with an empty hand will extract a random coin from the bag"
+  - "*.3": "When mined the bag will drop with the coins still inside"
+  - "*.4": "Bag increases in size the more coins are contained within"
+  - "*.5": "In a pinch a sufficiently full bag can be used as a blunt weapon"
+- "tooltip.lightmanscurrency.money_bag.size": "Bag Size: %s"
 
 **Changed**
 - "tooltip.lightmanscurrency.coinjar.holdshift": "Hold SHIFT to view contents" -> "tooltip.lightmanscurrency.coinjar.holdctrl": "Hold CTRL to view contents"
