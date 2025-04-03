@@ -15,6 +15,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 ## Pending Build
 
 **Added**
+- "gui.lightmanscurrency.trader.paygate.tooltip": "Tooltip:"
 - "block.lightmanscurrency.money_bag": "Money Bag"
 - "data.lightmanscurrency.category.input_settings": "Input/Output Settings"
 - "data.lightmanscurrency.category.trader_display": "Trader Display Settings"
