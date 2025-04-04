@@ -11,7 +11,7 @@ Adding lines is a super-easy process. Simply just add an extra translation for t
 #### REMOVING LINES
 Removing lines is unfortunately a slightly more difficult process as the english translations are always loaded in the background, meaning that if you can fit all 3 lines of the english text in only 1 or 2 lines in your language there is a slightly more difficult process to follow. Fortunately there is a workaround, and to force a line to be ignored you can simply replace the translation with nothing but it's translation key (i.e. `"some.translation.key.3":"some.translation.key.3"`) and it'll ignore that line 
 
-
+# Changelog
 ## Pending Build
 
 **Added**
