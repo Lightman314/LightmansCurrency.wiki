@@ -29,7 +29,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 - "data.lightmanscurrency.name.trader_name": "Trader Name"
 - "notifications.source.event": "Events"
 - "tooltip.lightmanscurrency.container_item.loot_table": "Has Loot Table '%s'"
-- "tooltip.lightmanscurrency.money_bag.X" **Multi-Line**
+- "tooltip.lightmanscurrency.money_bag.*X*" **Multi-Line**
   - "*.1":"Money Bag: When placed, up to 576 coins can be inserted by interacting with the bag while holding a coin"
   - "*.2": "Interacting with the bag with an empty hand will extract a random coin from the bag"
   - "*.3": "When mined the bag will drop with the coins still inside"
