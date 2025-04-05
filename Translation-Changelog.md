@@ -15,6 +15,9 @@ Removing lines is unfortunately a slightly more difficult process as the english
 ## Pending Build
 
 **Added**
+- "command.lightmanscurrency.lcadmin.viewWallet.empty": "%s does not have a wallet equipped"
+- "command.lightmanscurrency.lcadmin.viewWallet.success": "%1$s has a %2$s equipped"
+- "rei.lightmanscurrency.group.display_case": "Display Cases"
 - "data.lightmanscurrency.category.trader_bank": "Trader Bank Settings"
 - "data.lightmanscurrency.name.store_money_in_creative": "Store Money in Creative"
 - "gui.lightmanscurrency.trader.paygate.tooltip": "Tooltip:"
