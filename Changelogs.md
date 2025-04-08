@@ -1,3 +1,57 @@
+# 2.2.5.1
+**Released for 1.21.1 & 1.20.1 on 4/8/2025**
+
+**Additions**
+- Added a new Money Bag cosmetic block that allows you to store more coins than a Coin Jar
+  - Can store up to 576 miscellaneous coin items
+  - Bag gets larger and heavier the more coins are inside
+  - When mined, contents will still be stored within the bag in item form
+  - Can be used as a weapon in a pinch, and it will deal more damage the larger the bag is
+  - Added `money_bag` config options to the server config allowing you to define the money bags damage, attack speed, and/or give it a chance to drop coins when used as a weapon
+- Added Translation Keys to various settings values, names, and categories in preparation for an upcoming change.
+- Display Cases now come in all 16 vanilla colors
+- Added new `/lcbank view <player|team>` command allowing admins to more easily view a bank accounts current balance
+- Added new `/lcadmin viewWallet <player>` command allowing admins to see a players currently equipped wallet
+  - In order to see the wallets contents you must hover over the message to see the wallets tooltips, etc.
+- Added Japanese translation thanks to Meatwo310
+
+**Changes**
+- You can now extract items from the Gacha Machine if an output side is defined
+  - Note: The item extraction has no filter unlike normal item traders, so do this with caution as it will indescriminately remove items otherwise
+- Added Output Sides option to each individual Paygate Trade, allowing you to have a little more precision on where the redstone output is sent
+  - Also increased the maximum paygate trade count from 8 to 16 as it's now plausible for that many trades to be relevant
+- Various QoL changes to serveral text input fields that were used for number fields
+- Seasonal Events now log the starting reward message in your personal notifications just in case you missed the chat message
+- Wallets will no longer pick up coins reserved for other targets
+- The Coin Jar item now requires that you hit Ctrl to view contents so that you can view your jars contents without also seeing the items instructions
+- The Coin Exchange Upgrade now allows you to select up to 10 exchange actions to be executed in the order that you selected them.
+  - You must now click on the originally selected exchange button in order to de-select it
+- The Paygate now allows you to define a tooltip as well.
+  - Click the small toggle switch next to the description input to switch between the description & tooltip inputs.
+
+**Compatibility**
+- Added compatibility with Impactors economy API
+  - Impactors money can now be used to set prices for trades
+  - Impactors money can now be taken directly from your personal account and used for payment or stored in LC bank accounts
+  - Added "compat.impactorModule" option to the common config allowing you to disable this compatibility if there are issues with it as I was unable to properly test this compat.
+  - Note: As Impactors money is not item-based, it will be automatically be deposited in the players Impactor account when a trader is destroyed (if owned by a team, it will go into the teams owners account)
+  - Note: As Impactors economy system is incompatible with mine in various ways, this compatibility only functions in one direction meaning that LC money cannot be used with Impactor compatible economy systems, etc.
+  - Note: As Impactors uses a non-vanilla text system, translations may not be properly utilized from LC commands that display money values (such as the /lcbaltop command)
+
+**Bug Fixes**
+- Fixed a couple of display issues with the new permissions tab
+- Fixed a couple of minor issues where the Ancient Coin input wouldn't lock itself if the price is currently free
+- **1.21**: Fixed an issue where the Trader Interface input/output settings would not be saved/loaded to file correctly
+
+**API Changes**
+- Moved and reworked the TextInputUtil utility class (not an API class, but it's possible some of you were using this)
+  - Instead of various utility functions, it instead has a custom EditBox builder class that you can use to more easily accept numerical inputs.
+  - Comes paired with the new Int/Float/Long/Double Parser classes that you can use to define the ranges.
+  - More direct IsInteger/GetIntegerValue functions were properly moved to the NumberUtil class
+- Various Trade Rule changes to allow various functions to confirm the player is allowed to make the changes
+  - Intended to make it possible for an Admin-Only trade rule, etc.
+
+
 # 2.2.5.0
 **Released for 1.21 & 1.20.1 on 3/27/2025**
 
