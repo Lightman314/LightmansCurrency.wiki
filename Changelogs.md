@@ -52,6 +52,10 @@
 - Various Trade Rule changes to allow various functions to confirm the player is allowed to make the changes
   - Intended to make it possible for an Admin-Only trade rule, etc.
 
+**Patch A**
+- Fixed an issue where the Paygate didn't properly provide a redstone signal
+- Editing a Traders Creative setting now uses the original CreativeToggleNotification
+- Editing a Traders Icon is now logged
 
 # 2.2.5.0
 **Released for 1.21 & 1.20.1 on 3/27/2025**
