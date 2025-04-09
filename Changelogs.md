@@ -28,6 +28,7 @@
   - You must now click on the originally selected exchange button in order to de-select it
 - The Paygate now allows you to define a tooltip as well.
   - Click the small toggle switch next to the description input to switch between the description & tooltip inputs.
+- Updated various textures & models courtesy of Dowar
 
 **Compatibility**
 - Added compatibility with Impactors economy API
