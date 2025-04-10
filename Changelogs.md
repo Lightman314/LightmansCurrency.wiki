@@ -60,7 +60,7 @@
 **Patch B**
 - Fixed an issue where Book Traders didn't draw their books with the correct lighting
 - Fixed an issue where Wallets could no longer pick up coins properly
-- Fixed an issue where the Team Selection widget was extremely small on the Team Management screen.
+- **1.21:** Fixed an issue where the Team Selection widget was extremely small on the Team Management screen
 
 # 2.2.5.0
 **Released for 1.21 & 1.20.1 on 3/27/2025**
