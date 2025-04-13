@@ -62,6 +62,11 @@
 - Fixed an issue where Wallets could no longer pick up coins properly
 - **1.21:** Fixed an issue where the Team Selection widget was extremely small on the Team Management screen
 
+**Patch C**
+- Added new CustomModelData data loader that lets you create or apply custom models for items being drawn by any Item Trader
+- LC Config files now have and use a file ID (resource location) instead of the file name for various commands and crafting conditions
+- Fixed an issue where the Teams Salary Input widgets didn't properly reset after a different team was selected, making it appear as though it had the same settings as the previously selected team
+
 # 2.2.5.0
 **Released for 1.21 & 1.20.1 on 3/27/2025**
 
