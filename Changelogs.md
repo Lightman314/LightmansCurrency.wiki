@@ -1,3 +1,32 @@
+# 2.2.5.2
+**Released for 1.21.1 on 4/28/2025**
+*Pending 1.20.1 backport*
+
+**Additions**
+- Added new `quality.itemScaleOverrides` config option that allows you to forcibly scale items or item tags that are too large when drawn by item traders, etc.
+  - By default includes items with the `lightmanscurrency:display_half_size` item tag
+- Added the ability to add `Model Variants` with a Resource Pack.
+  - Model Variant data can be placed in the `assets/namespace/lightmanscurrency/model_variants/` directory of your resource pack
+  - Added new Glassless variants to the Armor Display & Display Case blocks
+  - Added 5 new "Skinned" variants to the Armor Display with matching Glassless variants
+  - Added new Footless variants to the Vending Machine & Large Vending Machine blocks
+  - Variants can be selected by using the new Variant Wand on any block that supports it
+  - Possible to define custom ItemPositionData for relevant blocks by adding a "lightmanscurrency:item_position_data" property
+    - Allows either a resource location of an existing ItemPositionData file, or the raw ItemPositionData json data
+  - See the Trader Skins suggestion post on my discord for a list of unsupported blocks (https://discord.com/channels/718724106404757616/1351422592871039048)
+- Updated French translations thanks to Dowar
+
+**Changes**
+- Updated Ticket textures thanks to Dowar
+- Updated Vending Machine models and textures thanks to Dowar
+  - The interior of Vending Machines now glow in the dark to a certain extent emulating interior lighting
+- You can now define a "MinLight" property to the ItemPositionData entries to define a minimum light level the items will be rendered at
+
+**Bug Fixes**
+- Fixed an issue where you could set the Price Fluctuation trade rule to fluctuate the price every second
+- Fixed an issue where a trade sync packet wouldn't be sent when editing the items from within the Item Trade Edit tab
+- **1.21** Fixed an issue with the Exchange Upgrade's stream codec, causing a disconnect whenever a menu attempted to syncronize the items data.
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
