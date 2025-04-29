@@ -27,6 +27,13 @@
 - Fixed an issue where a trade sync packet wouldn't be sent when editing the items from within the Item Trade Edit tab
 - **1.21** Fixed an issue with the Exchange Upgrade's stream codec, causing a disconnect whenever a menu attempted to syncronize the items data.
 
+**Patch A (1.21 exclusive)**
+- Optimized the VariantBlockModel so that certain calculations are only done once per reload
+- Added `quality.variantBlockModels` config option to the client config allowing you to disable the `VariantBlockModel` class and other relevant block state injects so that LC can still be used when a mod conflict is present.
+  - Still loads Model Variants and `Item` models from file and you can still use the Variant Wand/Selection Menu to define Model Variants for other players to see.
+- Fixed a minor UV issue with the Footless Large Vending Machine model
+- Removed refmap data from lightmanscurrency.mixins.json as this is no longer required in MC 1.21+
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
