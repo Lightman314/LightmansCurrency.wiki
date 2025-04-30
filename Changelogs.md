@@ -34,6 +34,9 @@
 - Fixed a minor UV issue with the Footless Large Vending Machine model
 - Removed refmap data from lightmanscurrency.mixins.json as this is no longer required in MC 1.21+
 
+**Patch B (1.21 exclusive**
+- Fixed a crash that would happen when launched on a dedicated server
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
