@@ -44,6 +44,13 @@
 - Blocks broken while a variant is applied will now keep their variant in item form
   - Crouching while selecting a block with a variant applied will attempt to select an item with that variant already applied
 
+**Patch D (1.21 exclusive)**
+- Fixed some issues with the Armor Display skin variants
+- Improved key-pad lighting for the vending machine models
+- Directional Settings Input widget now displays the blocks current variant
+- JEI should now display all ancient coin types
+- Jade now properly displays the variant icon & variant name in the tooltip
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
