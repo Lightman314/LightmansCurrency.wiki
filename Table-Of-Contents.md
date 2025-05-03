@@ -49,6 +49,7 @@
 * [Money Mending Enchantment Data](https://github.com/Lightman314/LightmansCurrency/wiki/Money-Mending-Enchantment-Data)
 #### Resource Pack Data
 * [Item Position Data](https://github.com/Lightman314/LightmansCurrency/wiki/Item-Position-Data)
+* [Model Variants](https://github.com/Lightman314/LightmansCurrency/wiki/Model-Variants)
 
 ## Development & API
 * [Translation Info](https://github.com/Lightman314/LightmansCurrency/wiki/Translation-Info)
