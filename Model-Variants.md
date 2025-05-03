@@ -3,7 +3,7 @@
 Model Variants are a way I made in v2.2.5.2 that allows you to change the model and/or textures of nearly any block added by Lightman's Currency without removing or replacing the default model/texture.
 
 ### How they work
-Model Variants are 99% client-side (with the only server interaction being the saving & synchronizing of the variants id, and updating the block state to match it's new "variant=true" state), and can be used without any special action from the server owner. If one player uses a resource pack that provides a Model Variant that other players do not have, they will simply miss out on your cool looking model and see that blocks default model instead.
+Model Variants are 99% client-side (with the only server interaction being the saving & synchronizing of the variants id), and can be used without any action from the server owner. If one player uses a resource pack that provides a Model Variant that other players do not have, they will simply miss out on your cool looking model and see that blocks default model instead.
 
 ### Changing a variant in-game
 In order to change a blocks variant in-game you must first craft a "Variant Wand" (see JEI for recipe). Once you've made one of those, you can now right-click on any supported block and it will open up the Variant Selection Menu. The variant highlighted in green is the current variant, and you can click on any variant in the item slots below to get a large preview of the variant in the top-left corner of the screen. Clicking the "Select Variant" button on the top-right of the screen will officially select the Variant that you are currently viewing and will close the menu automatically. With that the block will now have a different appearance, but otherwise function exactly the same.
