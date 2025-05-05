@@ -12,6 +12,29 @@ Adding lines is a super-easy process. Simply just add an extra translation for t
 Removing lines is unfortunately a slightly more difficult process as the english translations are always loaded in the background, meaning that if you can fit all 3 lines of the english text in only 1 or 2 lines in your language there is a slightly more difficult process to follow. Fortunately there is a workaround, and to force a line to be ignored you can simply replace the translation with nothing but it's translation key (i.e. `"some.translation.key.3":"some.translation.key.3"`) and it'll ignore that line 
 
 # Changelog
+
+## 2.2.5.2
+**Added**
+- "button.lightmanscurrency.block_variants.select": "Select Variant"
+- "gui.lightmanscurrency.block_variants.title": "Variant Selection"
+- "item.lightmanscurrency.variant_wand": "Variant Wand"
+- "lightmanscurrency.block_variant.default": "Default Model"
+- "lightmanscurrency.block_variant.unnamed": "Unnammed"
+- "lightmanscurrency.block_variant.glassless": "#Glassless"
+- "lightmanscurrency.block_variant.vending_machine.footless": "#Footless"
+- "lightmanscurrency.block_variant.armor_display.skin": "Skin (%s)"
+- "lightmanscurrency.block_variant.armor_display.glassless_skin": "Skin (%s) #Glassless"
+- "lightmanscurrency.block_variant.armor_display.skin.1": "Steve"
+- "lightmanscurrency.block_variant.armor_display.skin.2": "Zuri"
+- "lightmanscurrency.block_variant.armor_display.skin.3": "Ari"
+- "lightmanscurrency.block_variant.armor_display.skin.4": "Kai"
+- "lightmanscurrency.block_variant.armor_display.skin.5": "Garrett"
+- "tooltip.lightmanscurrency.model_variant.id": "Variant ID: %s"
+- "tooltip.lightmanscurrency.model_variant.name": "Variant: %s"
+- "tooltip.lightmanscurrency.variant_wand.X" **Multi-Line**
+  - "*.1": "Right click on most Lightman's Currency blocks to select a model variant"
+  - "*.2": "Not all blocks have variants by default, but more can be added via resource pack"
+
 ## 2.2.5.1a
 **Added**
 - "data.lightmanscurrency.name.trader.bank_link": "Bank Account Link"
