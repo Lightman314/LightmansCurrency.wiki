@@ -51,6 +51,15 @@
 - JEI should now display all ancient coin types
 - Jade now properly displays the variant icon & variant name in the tooltip
 
+**Patch E (1.21 exclusive)**
+- Reworked name formatting for certain Model Variants
+- Added Jade plugin for providing proper icons for variant blocks, as well as including the variant name in the tooltip
+- Added Jade plugin that displays the time left on the Paygates activation
+- Fixed an issue where the Model Variant preview would be drawn in front of tooltips, etc.
+- Fixed an issue where the Paygate powered model would not work correctly for model variants
+- Fixed a small typo with the Ticket Station tooltip
+- Fixed an issue where the Auction Trades didn't display the full tooltip of the items being auctioned
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
