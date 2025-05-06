@@ -34,6 +34,9 @@ Removing lines is unfortunately a slightly more difficult process as the english
 - "tooltip.lightmanscurrency.variant_wand.X" **Multi-Line**
   - "*.1": "Right click on most Lightman's Currency blocks to select a model variant"
   - "*.2": "Not all blocks have variants by default, but more can be added via resource pack"
+- "tooltip.lightmanscurrency.trader.paygate.time_remaining": "Time Remaining: %s"
+- "config.jade.plugin_lightmanscurrency.model_variant": "Model Variant"
+- "config.jade.plugin_lightmanscurrency.paygate": "Paygate Info"
 
 ## 2.2.5.1a
 **Added**
