@@ -53,6 +53,7 @@
 
 **Patch E (1.21 exclusive)**
 - Reworked name formatting for certain Model Variants
+- Added animated Paygate face when powered thanks to Dowar
 - Added Jade plugin for providing proper icons for variant blocks, as well as including the variant name in the tooltip
 - Added Jade plugin that displays the time left on the Paygates activation
 - Fixed an issue where the Model Variant preview would be drawn in front of tooltips, etc.
