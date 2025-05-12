@@ -62,6 +62,11 @@
 - Fixed a small typo with the Ticket Station tooltip
 - Fixed an issue where the Auction Trades didn't display the full tooltip of the items being auctioned
 
+**Patch F (1.21 exclusive)**
+- Updated Jade plugin for the Paygate to be more consistent with vanilla plugin timers
+- Cleaned up some unecessary/unused code
+- Added two new quality options to the client config allowing you to disable the items rendered in the Gacha Balls drawn by the Gacha Machine, and from all Gacha Balls
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
