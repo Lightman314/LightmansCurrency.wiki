@@ -1,7 +1,7 @@
 # 2.2.5.2
 **Released for 1.21.1 on 4/28/2025**
 
-*Pending 1.20.1 backport*
+**Released for 1.20.1 on 5/12/2025**
 
 **Additions**
 - Added new `quality.itemScaleOverrides` config option that allows you to forcibly scale items or item tags that are too large when drawn by item traders, etc.
