@@ -67,6 +67,9 @@
 - Cleaned up some unecessary/unused code
 - Added two new quality options to the client config allowing you to disable the items rendered in the Gacha Balls drawn by the Gacha Machine, and from all Gacha Balls
 
+**1.20.1 Patch A & 1.21 Patch G**
+- Fixed various potential mixin conflicts, as apparently flagging methods as @Unique isn't enough in some cases...
+
 # 2.2.5.1
 **Released for 1.21.1 & 1.20.1 on 4/8/2025**
 
