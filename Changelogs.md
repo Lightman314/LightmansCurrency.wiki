@@ -1,3 +1,26 @@
+# 2.2.5.3
+**Released for 1.20.1 & 1.21.1 on 5/20/2025**
+
+**Changes**
+- Completely reworked the Model Variant system and how it forces models to be loaded.
+  - **Should** fix any incompatibilities with ModernFix and it's Dynamic Resources system
+- Model Variant properties no longer require a namespace be provided if it is using the "lightmanscurrency" namespace
+- Added new "targetSelector" field to the Model Variant data allowing you to define a search phrase
+  - Accepts both single string or a list of strings.
+  - Should be formatted as either "namespace:partial_id_*", "*back_end_of_id", or "*center_of_id*"
+  - Use with caution as it may increase load times in modpacks with large block counts as it has to manually search all block ids to find matches
+- Added new "input_display_offset" property that allows you to offset that variants rendering in the DirectionalSettingsWidget
+- Added new "tooltip_info" property that allows you to define a tooltip that will be displayed in various places
+  - Contains 3 boolean options, one for being displayed in the item tooltip, in the selection screens tooltip, and in jades tooltip.
+- Glassless Display Case variants now have custom item position data ("lightmanscurrency:display_case_open") that draws the items slightly higher & larger since we no longer need to be contained within the glass
+
+**Bug Fixes**
+- Fixed an issue where Variant Properties were not registered before the resource packs were first loaded
+- **1.20.1** Fixed an issue where items with variant data didn't properly display the variant when placed until a neighboring block was updated
+  
+**API Changes**
+- Completely changed how Variant Properties are registered. You must now listen to the `RegisterVariantPropertiesEvent` in the mod bus to register your custom variant properties
+
 # 2.2.5.2
 **Released for 1.21.1 on 4/28/2025**
 
