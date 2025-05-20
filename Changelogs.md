@@ -21,6 +21,9 @@
 **API Changes**
 - Completely changed how Variant Properties are registered. You must now listen to the `RegisterVariantPropertiesEvent` in the mod bus to register your custom variant properties
 
+**Patch A**
+- Reworked how I listen to the texture atlases. Should hopefully fix any issues related to textures being assigned randomly.
+
 # 2.2.5.2
 **Released for 1.21.1 on 4/28/2025**
 
