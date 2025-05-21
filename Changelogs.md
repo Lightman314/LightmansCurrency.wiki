@@ -24,6 +24,11 @@
 **Patch A**
 - Reworked how I listen to the texture atlases. Should hopefully fix any issues related to textures being assigned randomly.
 
+**Patch B**
+- **1.20.1** Fixed some refmap issues with the Create 6.0 compat that resulted in it not functioning correctly after being compiled.
+- Wallet contents are now properly compressed after making a purchase at a Stock Ticker shop
+- Master Coin List now includes the item id of the duplicate coin when logging that particular error
+
 # 2.2.5.2
 **Released for 1.21.1 on 4/28/2025**
 
