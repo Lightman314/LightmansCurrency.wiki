@@ -13,6 +13,32 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
+## 2.2.5.4
+**Added**
+- "command.lightmanscurrency.lcadmin.emptyWallet.success": "Emptied %s wallets"
+- "data.lightmanscurrency.category.misc_settings": "Misc Settings"
+- "data.lightmanscurrency.name.trader.paygate.conflict_handling": "Output Conflict Handling"
+- "gui.lightmanscurrency.trader.paygate.conflict_label": "Output Conflict Handling:"
+- "gui.trader.paygate.conflict.add_time": "Allow: Add to Timer"
+- "gui.trader.paygate.conflict.deny_any": "Deny: Any Outputs"
+- "gui.trader.paygate.conflict.deny_side_conflict": "Deny: Conflicting Outputs"
+- "gui.trader.paygate.conflict.override_time": "Allow: Override Timer"
+- "tooltip.lightmanscurrency.trader.paygate.time_remaining.sided": "%1$s has %2$s remaining"
+- "lightmanscurrency.block_variant.armor_display.skin.herobrine"
+- "lightmanscurrency.block_variant.modifier.label": "⏵ Modifier: %s"
+- "tooltip.lightmanscurrency.model_variant.locked": "Variant is Locked"
+
+
+**Changed**
+- "lightmanscurrency.block_variant.glassless" **ORIGINAL**
+  - "lightmanscurrency.block_variant.modifier.glassless": "#Glassless" **NEW**
+- "lightmanscurrency.block_variant.vending_machine.footless": "#Footless" **ORIGINAL**
+  - "lightmanscurrency.block_variant.modifier.footless": "#Footless" **NEW**
+
+
+**Removed**
+- "lightmanscurrency.block_variant.armor_display.glassless_skin": "Skin (%s) #Glassless"
+
 ## 2.2.5.2
 **Added**
 - "button.lightmanscurrency.block_variants.select": "Select Variant"
@@ -70,7 +96,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 - "tooltip.lightmanscurrency.money_bag.size": "Bag Size: %s"
 
 **Changed**
-- "tooltip.lightmanscurrency.coinjar.holdshift": "Hold SHIFT to view contents" **ORIGINAL** (*Removed*)
+- "tooltip.lightmanscurrency.coinjar.holdshift": "Hold SHIFT to view contents" **ORIGINAL**
   - "tooltip.lightmanscurrency.coinjar.holdctrl": "Hold CTRL to view contents" **NEW**
 
 
