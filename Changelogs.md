@@ -6,7 +6,7 @@
   - Removed `quality.gachaMachineFullRender` config option as it is now obsolete
 - Added new `model_variants.variantBlacklist` server config option that prevents certain model variants from being selected in the Variant Menu
 - Added new "hidden" flag to Model Variant json data that prevents them from showing up in the Variant Menu
-- Added new "VariantLock" (1.20.1)/`lightmanscurrency:variant_lock`(1.21) fClag for items that can be defined to prevent the blocks variant from being changed in the variant menu
+- Added new "VariantLock" (1.20.1)/`lightmanscurrency:variant_lock`(1.21) flag for items that can be defined to prevent the blocks variant from being changed in the variant menu
 - Added new "show_in_creative" property to the Model Variant json data that allows that variant to appear in the creative menu and the relevant recipe viewers
 - Added new `/lcadmin emptyWallet <entities>` command that removes all coins from the selected players wallets
 - Added Search Box to the Bank Account selection widget, so that you can more easily find the bank account you are looking for
