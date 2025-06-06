@@ -1,3 +1,43 @@
+# 2.2.5.4
+**Released for 1.20.1 & 1.21.1 on 6/6/2025**
+
+**Additions**
+- Added new `quality.gachaMachineFancyGraphics` config option that results in the Gacha Machine not rendering the gacha balls and instead drawing a more simple representation of them.
+  - Removed `quality.gachaMachineFullRender` config option as it is now obsolete
+- Added new `model_variants.variantBlacklist` server config option that prevents certain model variants from being selected in the Variant Menu
+- Added new "hidden" flag to Model Variant json data that prevents them from showing up in the Variant Menu
+- Added new "VariantLock" (1.20.1)/`lightmanscurrency:variant_lock`(1.21) fClag for items that can be defined to prevent the blocks variant from being changed in the variant menu
+- Added new "show_in_creative" property to the Model Variant json data that allows that variant to appear in the creative menu and the relevant recipe viewers
+- Added new `/lcadmin emptyWallet <entities>` command that removes all coins from the selected players wallets
+- Added Search Box to the Bank Account selection widget, so that you can more easily find the bank account you are looking for
+- Added new `bank_accounts.interestBlacklist` config option that allows you to blacklist certain money types from gaining interest
+- Added new Herobrine Armor Display variant (creative-mode only)
+
+**Changes**
+- Paygate now has a new setting (found in the misc settings tab) that allows you to select how Paygate Trade handles conflicting redstone outputs
+- Paygate trades are now considered *invalid* and cannot be activated or viewed by customers if no output side is defined
+- The Command Traders "Permission Level" setting has been moved to the Misc Settings tab
+- Create Compat mixins no longer load if it detects that creates major version number is <6, allowing you to use the latest LC version with older versions of create
+- You can now search a paygate or command trades description or tooltip from the search bar
+- Skinned Armor Displays now appear in the creative menu by default (glassless skinned armor displays do not)
+- Reworked many variant names/tooltips
+
+**Bug Fixes**
+- Fixed various visual issues with how the scroll bar and trade button background is drawn on the Trading Terminal screen
+- Fixed an issue where coin price entries did not space the coins correctly
+- Fixed an issue where the first Slot Machine entry was randomized with 1 more weight than intended
+
+**API Changes**
+- Removed deprecated ITraderSearchFilter & ITradeSearchFilter methods
+  - Made new methods no longer have an empty default
+- Added `IDescriptionTrade` interface that trades can inherit to allow for easy searching from player-input trade descriptions/tooltips
+- `AlertData#of(MutableComponent,AlertType)` private method is now public for use in situations where the AlertType may vary
+- Added `MiscTabAddon` class and `TraderData#getMiscTabAddons` method allowing traders to add options to the misc settings tab
+- Deprecated all `DisplayEntry#of` constructors
+  - All built-in display entry classes are now public within the `*.lightmanscurrency.client.gui.widget.button.trade.display` package
+  - All built-in display entry classes now have their own public static constructors that should be called directly
+  - ItemEntry and ItemWithBackgroundEntry constructors no longer accept a count input as this is irrelevant and never really used (use `ItemStack#copyWithCount` instead if you must override the items count)
+
 # 2.2.5.3
 **Released for 1.20.1 & 1.21.1 on 5/20/2025**
 
