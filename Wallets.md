@@ -54,6 +54,7 @@ There are 8 types of wallets, 7 of which can be crafted.
 * Fireproof: YES
 * Can upgraded 2 additional times
 * +3 to the Coin Magnet Enchantment level
+* 10% chance to spawn in End City chests
 
 **Special Note**:
 Due to the changes in system, the bonus Coin Magnet levels will not appear in MC 1.21 or newer, however they will still be reflected in the wallets tooltip where it details its current collection radius.
