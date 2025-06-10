@@ -58,7 +58,7 @@ May be inherited from a parent variant, however the presence of any models in a 
 **Important Note:** If the model count does not match the expected model count of any targeted block, the variant will fail to load properly and will not function.
 
 #### textures
-Type: Texture Map (e.g. `"textures":{"top":"examplemod/block/example_texture","bottom":examplemod/block/example_texture"}`)
+Type: Texture Map (e.g. `"textures":{"top":"examplemod:block/example_texture","bottom":"examplemod:block/example_texture"}`)
 
 This parameter defined the models textures using very similar methods to how vanilla block models have their textures defined (with the primary difference being that Model Variants do not allow referencing other textures from the same model with "#top", etc.). This parameter is **CONDITIONALLY OPTIONAL**, and only needs to be present if he `models` and `item` parameters are not present.
 
