@@ -13,6 +13,11 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
+## 2.2.5.5 (In development)
+**Added**
+- "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Varian Locked Status"
+- "lightmanscurrency.block_variant.modifier.inverted": "#Inverted"
+
 ## 2.2.5.4
 **Added**
 - "command.lightmanscurrency.lcadmin.emptyWallet.success": "Emptied %s wallets"
