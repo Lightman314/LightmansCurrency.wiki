@@ -47,7 +47,7 @@
 - Model Variant properties no longer require a namespace be provided if it is using the "lightmanscurrency" namespace
 - Added new "targetSelector" field to the Model Variant data allowing you to define a search phrase
   - Accepts both single string or a list of strings.
-  - Should be formatted as either "namespace:partial_id_*", "*back_end_of_id", or "*center_of_id*"
+  - Should be formatted as either "namespace:partial_id_*", "*back_end_of_id", or "\*center_of_id\*"
   - Use with caution as it may increase load times in modpacks with large block counts as it has to manually search all block ids to find matches
 - Added new "input_display_offset" property that allows you to offset that variants rendering in the DirectionalSettingsWidget
 - Added new "tooltip_info" property that allows you to define a tooltip that will be displayed in various places
