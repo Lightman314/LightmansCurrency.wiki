@@ -17,6 +17,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 **Added**
 - "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Varian Locked Status"
 - "lightmanscurrency.block_variant.modifier.inverted": "#Inverted"
+- "message.lightmanscurrency.tax_collector.placement.disable": "Click to disable further notifications of this type"
 
 ## 2.2.5.4
 **Added**
