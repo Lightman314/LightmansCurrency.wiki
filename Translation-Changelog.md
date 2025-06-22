@@ -13,11 +13,37 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
-## 2.2.5.5 (In development)
+## 2.2.6.0 (In development)
 **Added**
 - "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Varian Locked Status"
 - "lightmanscurrency.block_variant.modifier.inverted": "#Inverted"
 - "message.lightmanscurrency.tax_collector.placement.disable": "Click to disable further notifications of this type"
+- "data.lightmanscurrency.category.creative": "Creative Settings"
+- "data.lightmanscurrency.category.ownership": "Ownership Settings"
+- "data.lightmanscurrency.category.trader.allies": "Allies"
+- "data.lightmanscurrency.category.trader.ally_perms": "Ally Permissions"
+- "data.lightmanscurrency.category.trader.rules": "Trader Rules"
+- "data.lightmanscurrency.category.trader.trades": "Trades"
+- "data.lightmanscurrency.label": "%1$s: %2$s"
+- "data.lightmanscurrency.name.allies": "Allies"
+- "data.lightmanscurrency.name.allies.count": "%s Players"
+- "data.lightmanscurrency.name.input_output_sides.count": "%1$s Input and & %2$s Output Side(s)"
+- "data.lightmanscurrency.name.owner": "Owner"
+- "data.lightmanscurrency.name.permissions": "Permissions"
+- "data.lightmanscurrency.name.permissions.count": "%s Perms"
+- "data.lightmanscurrency.name_backup": "Copied Settings"
+- "data.lightmanscurrency.name_format": "%s Settings"
+- "tooltip.lightmanscurrency.trader.info": "Trader Info"
+- "tooltip.lightmanscurrency.trader.log.settings": "Settings Logs"
+- "tooltip.lightmanscurrency.trader.settings_clipboard": "Settings Clipboard"
+- "tooltip.lightmanscurrency.trader.settings_clipboard.copy": "Copy"
+- "tooltip.lightmanscurrency.trader.settings_clipboard.paste": "Paste"
+
+**Changed**
+- "data.lightmanscurrency.category.trader_bank": "Trader Bank Settings" **ORIGINAL**
+  - "data.lightmanscurrency.category.trader.bank": "Bank Settings" **NEW**
+- "data.lightmanscurrency.category.trader_display": "Trader Display Settings"
+  - "data.lightmanscurrency.category.trader.display": "Display Settings"
 
 ## 2.2.5.4
 **Added**
