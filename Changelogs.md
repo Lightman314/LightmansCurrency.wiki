@@ -1,3 +1,45 @@
+# 2.2.6.0
+**Released for 1.20.1 & 1.21.1 on 6/27/2025**
+
+**Additions**
+- Added new "freezer_door" property that allows you to customize the hinge position and rotation angle
+  - Rotation can be inverted by defining the rotation angle as a negative value
+- Added two new config options to the client config, allowing you to disable the tax collector warnings from server-wide tax collectors and from player owned tax collectors
+  - Clicking on the tax collector warnings will suggest a `/lcconfig edit` command to disable said warning
+- Added WIP trader peripherals with generic methods for all traders and specialized methods for item, paygate, and gacha traders
+  - Also includes peripherals for the Cash Register, Terminal, and Auction Stand (which just gives direct access to the auction house peripheral)
+  - Slot Machine peripheral is pending a minor slot machine rework and will be included whenever that happens
+  - Ticket Kiosk peripheral is subject to change as there's also a pending ticket kiosk rework as well
+- Added new "Settings Clipboard" tab where you can insert various writable items and copy/paste the traders settings to/from said item
+  - Only certain basic settings are available at the moment, but more complex settings will become available in future updates
+  - Current writable objects are paper, books (normal, book and quill, and written), and create's clipboard
+  - Certain items such as books & clipboards will have a summary of the data written to the book itself in a readable format
+
+**Changes**
+- Combined several tabs into a a singular Trader Info tab
+  - Trader Logs has been divided into two separate tabs (one for regular logs, and one for settings logs) and are now sub-tabs of the Trader Info tab
+  - Trader Stats tab is now a sub-tab of the Trader Info tab
+  - Tax Info tab is now a sub-tab of the Trader Info tab
+- Changed Variant Locked tooltip style
+  - Variant Locked message no longer appears by default in jade (configurable in jades config system)
+- Variant is Locked message displayed when attempting to interact with a variant wand now appears above the action bar instead of in chat
+- Players in creative now ignore the variant blacklist and hidden flags while selecting variants
+- The gold coin can now be used for piglin bartering
+  - Added new `villagers.piglinsBarterCoins` config option to the common config that lets you disable this new behaviour
+- `model_variants.variantBlacklist` now accepts wildcards (i.e. "lightmanscurrency:freezer/inverted/*" will blacklist all of the new inverted freezer door variants)
+
+**Bug Fixes**
+- Fixed an issue where non-trader blocks lost their "Variant Lock" state when mined
+- Fixed an issue where Wallet coin pickup code is still run if a previous event listener flagged the ItemPickupEvent as not being allowed to pick up the item
+  - This is mostly a non-issue on 1.20.1 as the event is cancellable, but this can apparently cause issues in 1.21 as that version of the event is not
+
+**API Changes**
+- Added `TraderData#addInfoTabs` allowing you to add/remove info sub-tabs
+- Added `TraderData#registerNodes` allowing you to register custom settings nodes for your traders
+- Added `SettingsNode` class, and `TraderData#registerNodes` method so that custom traders can register their own settings nodes to be written or loaded from items
+- Added `PrettyTextWriter` class allowing you to customize how the setting summaries are written on a given item type
+- `lightmanscurrency:settings/writable` and `lightmanscurrency:settings/readable` item tags are now actually utilized and items can be added to these tags to flag them as items that can have settings written/loaded from them
+
 # 2.2.5.4
 **Released for 1.20.1 & 1.21.1 on 6/6/2025**
 
