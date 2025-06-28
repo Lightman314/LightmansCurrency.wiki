@@ -40,6 +40,11 @@
 - Added `PrettyTextWriter` class allowing you to customize how the setting summaries are written on a given item type
 - `lightmanscurrency:settings/writable` and `lightmanscurrency:settings/readable` item tags are now actually utilized and items can be added to these tags to flag them as items that can have settings written/loaded from them
 
+**Patch A**
+- Fixed an issue with how the variant blacklist config option was parsed and written to file
+- **1.20.1** Fixed an issue where the default variant would be sorted last instead of first
+- Added Model Variant attributes to Create's attribute filter system
+
 # 2.2.5.4
 **Released for 1.20.1 & 1.21.1 on 6/6/2025**
 
