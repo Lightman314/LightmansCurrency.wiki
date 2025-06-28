@@ -45,6 +45,9 @@
 - **1.20.1** Fixed an issue where the default variant would be sorted last instead of first
 - Added Model Variant attributes to Create's attribute filter system
 
+**Patch B**
+- Fixed a crash that would happen if CC Tweaked wasn't installed
+
 # 2.2.5.4
 **Released for 1.20.1 & 1.21.1 on 6/6/2025**
 
