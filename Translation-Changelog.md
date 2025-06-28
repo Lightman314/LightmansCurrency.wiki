@@ -13,7 +13,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
-## 2.2.6.0 (In development)
+## 2.2.6.0
 **Added**
 - "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Varian Locked Status"
 - "lightmanscurrency.block_variant.modifier.inverted": "#Inverted"
@@ -44,6 +44,12 @@ Removing lines is unfortunately a slightly more difficult process as the english
   - "data.lightmanscurrency.category.trader.bank": "Bank Settings" **NEW**
 - "data.lightmanscurrency.category.trader_display": "Trader Display Settings"
   - "data.lightmanscurrency.category.trader.display": "Display Settings"
+
+**Added in Patch A**
+- "create.item_attributes.lightmanscurrency.model_variant": "Has the Model Variant '%s'"
+- "create.item_attributes.lightmanscurrency.model_variant.inverted":"Does not have the Model Variant '%s'"
+- "create.item_attributes.lightmanscurrency.model_variant.null": "Does not have any Model Variant"
+- "create.item_attributes.lightmanscurrency.model_variant.null.inverted": "Has any Model Variant"
 
 ## 2.2.5.4
 **Added**
