@@ -3,8 +3,8 @@
 * Spanish (provided by Nebula240 & Pechz)
 * German (provided by GeradesoLukas)
 * Czech (provided by HonzaVinCZ)
-* Russian (provided by LeoCrypt)
-* Chinese (provided by Anson)
+* Russian (provided by Marques_0)
+* Chinese (provided by zlike)
 * French (provided by Dowar)
 * Japanese (provided by Meatwo310)
 
