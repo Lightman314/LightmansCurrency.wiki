@@ -1,3 +1,29 @@
+# 2.2.6.1
+**Released for 1.20.1 & 1.21.1 on 7/13/2025**
+
+2.2.6.1
+**Additions**
+- Added new Clipboard Settings Nodes for Tax Settings and Trader Rules to all traders
+- Added new `command_trader.placementPermissionLevel` server config option allowing you to prevent players from even placing the trader block if they don't have valid operator permissions
+
+**Changes**
+- Added new "Coupon" item and crafting recipe
+  - Crafted from paper ticket materials in the Ticket Station using the same recipe as the Master Ticket
+  - Crafting requires a player input for the Coupon's secret "code" that will be matched with the discount code rule
+    - Code input field will appear when the Coupon recipe is selected
+- Internal Rework of the Ticket Kiosk trader
+  - Ticket Kiosk now allows you to select the trade of choice from the Advanced Trade Edit tab in a similar manner to how it's selected in the Ticket Station
+  - TicketStationRecipe's now have specialized match/assemble methods for use by the Ticket Kiosk
+  
+
+**Bug Fixes**
+- Fixed an issue where you could quick move books into the clipboard slot even if that tab wasn't open
+- **1.21** Fixed an issue where the Money Mending enchantment didn't have the tradeable tag, preventing it from being spawned as a valid cashier/librarian trade
+- **1.20** Fixed an issue where a traders display settings weren't saved to file...
+
+**API Changes**
+- Added `ICopySupportingRule` interface that trade rules can implement to allow their data to be copied like other trader settings
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
