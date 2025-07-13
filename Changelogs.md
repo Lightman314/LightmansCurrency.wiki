@@ -24,6 +24,9 @@
 **API Changes**
 - Added `ICopySupportingRule` interface that trade rules can implement to allow their data to be copied like other trader settings
 
+**Patch A**
+- Updated Russian and Simplified Chinese languages
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
