@@ -14,7 +14,7 @@
 - Internal Rework of the Ticket Kiosk trader
   - Ticket Kiosk now allows you to select the trade of choice from the Advanced Trade Edit tab in a similar manner to how it's selected in the Ticket Station
   - TicketStationRecipe's now have specialized match/assemble methods for use by the Ticket Kiosk
-- Auctions now have a tooltip naming the player who submitted the items for auction when you hover over the arrow.
+- Auctions now have a tooltip naming the player who submitted the items for auction when you hover over the arrow
   
 
 **Bug Fixes**
