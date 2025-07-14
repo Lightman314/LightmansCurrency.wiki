@@ -32,6 +32,10 @@
 - Fixed missing translation for the new Tax Settings node
 - Fixed issue with Discount Codes limit info translation resulting in it displaying the total limit incorrectly
 
+**Patch C**
+- **1.20.1** Fixed an issue where the coupon recipe was generated as the wrong recipe type
+- Removed the REI click area for the Ticket Station while the code input is visible
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
