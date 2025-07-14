@@ -28,6 +28,10 @@
 **Patch A**
 - Updated Russian and Simplified Chinese languages
 
+**Patch B**
+- Fixed missing translation for the new Tax Settings nodes
+- Fixed issue with Discount Codes limit info translation resulting in it displaying the total limit incorrectly
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
