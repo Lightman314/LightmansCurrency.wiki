@@ -1,7 +1,6 @@
 # 2.2.6.1
 **Released for 1.20.1 & 1.21.1 on 7/13/2025**
 
-2.2.6.1
 **Additions**
 - Added new Clipboard Settings Nodes for Tax Settings and Trader Rules to all traders
 - Added new `command_trader.placementPermissionLevel` server config option allowing you to prevent players from even placing the trader block if they don't have valid operator permissions
