@@ -35,6 +35,9 @@
 - **1.20.1** Fixed an issue where the coupon recipe was generated as the wrong recipe type
 - Removed the REI click area for the Ticket Station while the code input is visible
 
+**1.20.1 Patch D**
+- Fixed the hinge position for the Freezers #Inverted variants
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
