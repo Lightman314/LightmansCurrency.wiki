@@ -38,6 +38,9 @@
 **1.20.1 Patch D**
 - Fixed the hinge position for the Freezers #Inverted variants
 
+** 1.20.1 Patch E**
+- Fixed a missing null check with the CapabilityBlockEntity's getCapability method
+
 # 2.2.6.0
 **Released for 1.20.1 & 1.21.1 on 6/27/2025**
 
