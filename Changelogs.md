@@ -15,6 +15,7 @@
 **Changes**
 - Item Trader Interfaces should now properly save and load the new ticket kiosk trade data, making it properly compatible with Ticket Kiosk traders
 - The Basic Trade Edit tab now remembers the previous scroll and search text inputs after closing and re-opening the tab
+- The Item Trades "Trade Type" selection has been change from its old toggle button to a drop-down widget to make it easier to understand and select your desired trade type.
 
 **Big Fixes**
 - Fixed an issue where the Out Of Stock notification was pushed before the normal trade notification was pushed, potentially preventing said notification from stacking
