@@ -1,3 +1,38 @@
+# 2.2.6.2
+**Released for 1.20.1 & 1.21.1 on 8/9/2025**
+
+**Additions**
+- Added new "tradeStock" int range filter. Unlike most filters this one has dual functionality
+  - Only passes this filter if a trade is present with a stock count that matches the given range (not factoring in trade rules that only apply to certain customers)
+  - Blocks other filters from passing because of trades that do not also pass this filters stock count
+  - Example: `tradeStock>0 nether_star` will limit the search results to traders selling or buying nether star(s) AND that the trade buying or selling nether star(s) has 1 or more trade in stock
+  - Only applies to the Terminal Search by default (will not work from the search bar within the trader UI)
+- Added new Clipboard Settings node for Item Trades
+- Added two new config options to the "auction_house" section of the server config
+  - "ownerBidding" config option allows you to prevent an auctions owner from submitting a bid on their own auction
+  - "doubleBidding" config option allows you to prevent the same player from submitting a bid twice in a row
+
+**Changes**
+- Item Trader Interfaces should now properly save and load the new ticket kiosk trade data, making it properly compatible with Ticket Kiosk traders
+- The Basic Trade Edit tab now remembers the previous scroll and search text inputs after closing and re-opening the tab
+
+**Big Fixes**
+- Fixed an issue where the Out Of Stock notification was pushed before the normal trade notification was pushed, potentially preventing said notification from stacking
+- Fixed an issue where the Item Trade notification didn't properly stack
+- Fixed an issue with how Ancient Coins performed additions/subtractions that could result in crashes when calculating the price
+- Fixed an issue where item stack match could be done horribly wrong if the amount of items in storage was larger than the amount allowed when attempting to insert items from a hopper-like machine
+
+**API Changes**
+- Added PendingSearch#setupFilter/setupStrictFilter/setupUnfiltered methods that all have `Function<String,Supplier<Boolean>>` arguments instead of the normal `Predicate<String>` argument
+  - Allows you to only parse the string once, but inform the search result of its pass/fail status at a later time. Useful for filters that may be applied to multiple values
+- FilterUtils now has several variations of the `intRange`/`longRange`/`floatRange` methods for utility purposes
+  - The new variant that returns a `Predicate<Integer>` utilizes the new `setupUnfiltered` method for the PendingSearch allowing you to easily test if a number matches the range and automatically pass the pending search entry if it passes
+- Added `FilterUtils#getTradeFilter(TradeData,PendingSearch)` method that allows you to manually implement the new "tradeStock" filter
+- Added `ItemTradeData#registerCustomItemTrade` and `ItemTradeData#loadOfUnknownType` methods so that custom Item Trades can still be parsed properly by the Item Trader Interface
+- Removed `ItemTrade#getSellItemInternal` in favor of the new `ItemTrade#getActualItem` method
+- Added empty `ItemTrade#save/loadAdditionalSettings` methods so that custom item trades can also save/load additional data to the settings
+
+
 # 2.2.6.1
 **Released for 1.20.1 & 1.21.1 on 7/13/2025**
 
