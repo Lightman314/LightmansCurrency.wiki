@@ -33,6 +33,14 @@
 - Removed `ItemTrade#getSellItemInternal` in favor of the new `ItemTrade#getActualItem` method
 - Added empty `ItemTrade#save/loadAdditionalSettings` methods so that custom item trades can also save/load additional data to the settings
 
+**Patch A**
+- Fixed various issues with the search box if no search filter was given
+- Fixed an issue where the new "tradeStock" filter didn't function as intended
+- Added a safety check so that a trades stock cannot go above the max integer value no mattter how much money you have available
+
+**Patch B**
+- Fixed an issue where collecting coins from a Stock Ticker would delete the coins if you didn't have a wallet equipped
+- Fixed an issue where certain trade offer logs were posted to the error/warning channels instead of the debug channel
 
 # 2.2.6.1
 **Released for 1.20.1 & 1.21.1 on 7/13/2025**
