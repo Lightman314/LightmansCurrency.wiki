@@ -13,9 +13,47 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
+## 2.2.6.2
+**Added**
+- "create.item_attributes.lightmanscurrency.coin.any": "Is any coin"
+- "create.item_attributes.lightmanscurrency.coin.chain": "Is a '%s' coin"
+- "data.lightmanscurrency.name.trader.trades.barter_items": "Bartering for %s Items"
+- "data.lightmanscurrency.name.trader.trades.count": "Trades"
+- "data.lightmanscurrency.name.trader.trades.item.purchase_items": "Purchasing %s Items"
+- "data.lightmanscurrency.name.trader.trades.item.sell_items": "Selling %s Items"
+- "data.lightmanscurrency.name.trader.trades.price": "Price"
+- "data.lightmanscurrency.name.trader.trades.type": "Trade Type"
+
+## 2.2.6.1
+**Added**
+- "button.lightmanscurrency.trade_rule.discount_code.change": "Change"
+- "button.lightmanscurrency.trade_rule.discount_code.create": "Create"
+- "button.lightmanscurrency.trade_rule.discount_code.entry": "%1$s: %2$s%% Discount"
+- "data.lightmanscurrency.category.trade.rules": "Trade Rules for Trade #%s"
+- "data.lightmanscurrency.name.rules.count": "%s Active Rules"
+- "data.lightmanscurrency.name.trader.taxes.ignore_all": "Tax Immunity"
+- "data.lightmanscurrency.name.trader.taxes.ignored_count": "Ignored Tax Collectors"
+- "data.lightmanscurrency.name.trader.taxes.rate": "Acceptable Tax Rate"
+- "data.lightmanscurrency.name.trader.trades": "Trade #%s"
+- "gui.lightmanscurrency.ticket_station.label.code": "Code:"
+- "gui.lightmanscurrency.trade_rule.discount_code.discount": "Discount"
+- "gui.lightmanscurrency.trade_rule.discount_code.limit": "Limit"
+- "item.lightmanscurrency.coupon": "Coupon"
+- "tooltip.lightmanscurrency.ticket_kiosk.craft_ticket.null": "Sell %s Directly"
+- "tooltip.lightmanscurrency.trade_rule.discount_code.back": "Back to Code Selection/Creation"
+- "tooltip.lightmanscurrency.trade_rule.discount_code.delete": "Delete Discount Code"
+- "tooltip.lightmanscurrency.trade_rule.discount_code.entry": "Click to Edit"
+- "tooltip.lightmanscurrency.trader.auction.info.owner": "Submitted By: %s"
+- "traderule.lightmanscurrency.discount_code": "Discount Codes"
+- "traderule.lightmanscurrency.discount_code.info.limit": "You have used %1$s of your %2$s coupon uses"
+- "traderule.lightmanscurrency.discount_code.info.purchase": "You will be paid %s%% more because of a coupon"
+- "traderule.lightmanscurrency.discount_code.info.sale": "You have been given a %s%% discount from a coupon"
+- "traderule.lightmanscurrency.discount_code.info.timed": "Coupon resets after %s"
+- "data.lightmanscurrency.category.trader.taxes": "Tax Settings"
+
 ## 2.2.6.0
 **Added**
-- "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Varian Locked Status"
+- "config.jade.plugin_lightmanscurrency.model_variant.locked": "Model Variant Locked Status"
 - "lightmanscurrency.block_variant.modifier.inverted": "#Inverted"
 - "message.lightmanscurrency.tax_collector.placement.disable": "Click to disable further notifications of this type"
 - "data.lightmanscurrency.category.creative": "Creative Settings"
