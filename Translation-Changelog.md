@@ -16,7 +16,9 @@ Removing lines is unfortunately a slightly more difficult process as the english
 ## 2.2.6.2
 **Added**
 - "create.item_attributes.lightmanscurrency.coin.any": "Is any coin"
+- "create.item_attributes.lightmanscurrency.coin.any.inverted": "Is not a coin"
 - "create.item_attributes.lightmanscurrency.coin.chain": "Is a '%s' coin"
+- "create.item_attributes.lightmanscurrency.coin.chain.inverted": "Is not a '%s' coin"
 - "data.lightmanscurrency.name.trader.trades.barter_items": "Bartering for %s Items"
 - "data.lightmanscurrency.name.trader.trades.count": "Trades"
 - "data.lightmanscurrency.name.trader.trades.item.purchase_items": "Purchasing %s Items"
