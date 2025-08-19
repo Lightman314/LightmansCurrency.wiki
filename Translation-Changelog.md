@@ -13,6 +13,16 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
+## 2.2.6.3 (Pending Build)
+- "gui.lightmanscurrency.ticket_station.label.durability": "Uses: %s"
+- "gui.lightmanscurrency.ticket_station.label.durability.inf": "∞"
+- "notification.lightmanscurrency.auction_house_seller.fee": "%1$s was actually granted, and %2$s was kept as an Auction Fee"
+- "tooltip.lightmanscurrency.trader.auction.fee_warning": "%s%% of the final bid will be collected as a fee for using the auction house"
+- "tooltip.lightmanscurrency.trader.auction.limit_exceeded.1": "You cannot submit more than %1$s auctions at once"
+- "tooltip.lightmanscurrency.trader.auction.limit_exceeded.2": "You currently have %2$s active auctions"
+- "tooltip.lightmanscurrency.trader.auction.price": "Costs %s to submit an auction"
+- "tooltip.lightmanscurrency.trader.discount_codes": "Apply Discount Codes"
+
 ## 2.2.6.2
 **Added**
 - "create.item_attributes.lightmanscurrency.coin.any": "Is any coin"
