@@ -16,12 +16,19 @@ Removing lines is unfortunately a slightly more difficult process as the english
 ## 2.2.6.3 (Pending Build)
 - "gui.lightmanscurrency.ticket_station.label.durability": "Uses: %s"
 - "gui.lightmanscurrency.ticket_station.label.durability.inf": "∞"
+- "jei.lightmanscurrency.info.ticket.durability": "Result can have a custom durability between %1$s and %2$s"
+- "jei.lightmanscurrency.info.ticket.durability.allows_infinite": "Result can also have infinite durability"
 - "notification.lightmanscurrency.auction_house_seller.fee": "%1$s was actually granted, and %2$s was kept as an Auction Fee"
+= "tooltip.lightmanscurrency.ticket.uses": "Uses Remaining: %s"
 - "tooltip.lightmanscurrency.trader.auction.fee_warning": "%s%% of the final bid will be collected as a fee for using the auction house"
 - "tooltip.lightmanscurrency.trader.auction.limit_exceeded.1": "You cannot submit more than %1$s auctions at once"
 - "tooltip.lightmanscurrency.trader.auction.limit_exceeded.2": "You currently have %2$s active auctions"
 - "tooltip.lightmanscurrency.trader.auction.price": "Costs %s to submit an auction"
 - "tooltip.lightmanscurrency.trader.discount_codes": "Apply Discount Codes"
+
+**Changed**
+- "tooltip.lightmanscurrency.pass": "Will not be consumed by Paygates" **ORIGINAL**
+  - "tooltip.lightmanscurrency.pass": "Will not be instantly consumed by Paygates" **NEW**
 
 ## 2.2.6.2
 **Added**
@@ -118,7 +125,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 
 **Changed**
-- "lightmanscurrency.block_variant.glassless" **ORIGINAL**
+- "lightmanscurrency.block_variant.glassless": "Glassless" **ORIGINAL**
   - "lightmanscurrency.block_variant.modifier.glassless": "#Glassless" **NEW**
 - "lightmanscurrency.block_variant.vending_machine.footless": "#Footless" **ORIGINAL**
   - "lightmanscurrency.block_variant.modifier.footless": "#Footless" **NEW**
