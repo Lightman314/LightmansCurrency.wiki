@@ -1,3 +1,39 @@
+#2.2.6.3
+**Released for 1.20.1 & 1.21.1 on 8/24/2025**
+
+**Additions**
+- Added four new config options to the Auction House portion of the Server Config
+  - `auctionFeeRate` option allows you to define a percentage-based auction fee to be collected from the highest bid as a tax when an auction is completed
+  - `auctionSubmitPrice` option allows you to define a flat price that must be paid by the player before they can submit an auction (will be collected when they hit the "Create Auction" button)
+  - `storeFeeInServerTax` option allows you to determine whether the auction fee should be safely stored in the server tax for stat tracking, etc.
+  - `playerLimit` option allows you to limit all players to only be able to submit a finite number of auctions at any given time (players in admin mode can ignore this limit)
+
+**Changes**
+- TraderPeripheral#getLogs now appends "[#] " text in front of any stacked logs so that the count is noticable to the computer
+- Moved the "Create Auction" button to the bottom right, and changed it into a smaller "+" icon button
+  - Has "Create Auction" tooltip when hovered over and active, and displays warnings about any relevant auction fees or limits
+- Text Money Value inputs now factor in the relevant decimal points when setting the starting string
+- Coupons and Passes can now have a finite number of "Uses" defined when crafted.
+  - Coupons lose a use when a discount is granted because of its presence
+  - Passes lose a use when used on a Paygate's ticket trade
+  - Uses Remaining are noted in the items tooltip. If no tooltip is present, the Pass/Coupon has infinite uses (old behaviour)
+  - Durability Data can now be provided in a ticket/coupons crafting recipe allowing you to define the min/max use counts as well as whether infinite uses can be defined
+  - Resized the Ticket Station background image to more easily fit the code and durability input fields for the coupons
+  - Reworked the Ticket Station JEI/REI plugins to include more details if a code/durability input is accepted
+- Added a new button/tab to the default Trader Screen that allows you to directly type Discount Codes into the trader without the need for a coupon
+  - Codes are not remembered after closing and re-opening the menu, and must be typed in each time you interact with a trader
+  - Due to their special screens, this cannot be done on a Slot Machine or Gacha Machine unless you interact with them through a Cash Register
+
+**Bug Fixes**
+- **1.20.1** Fixed an issue with my JEI plugin that caused issues when REI's built-in JEI integration was attempting to use it
+  - Requires a somewhat up-to-date version of JEI to function correctly, and may cause crashes if using a particularly old version of JEI
+- Fixed an issue with the SusBlockColor code that caused a crash when attempting to render in certain circumstances
+
+**API Changes**
+- Added `TicketItem#damageTicket` utility method for easily damaging ticket/coupon items with the ticket use data attached.
+- **1.21** Deprecated `lightmanscurrency:ticket_data` data component. Tickets now use the vanilla dyed color data for color, and a new `lightmanscurrency:ticket_id` data component for their id.
+- **1.21** Deprecated `lightmanscurrency:coupon_data` data component. Coupons now use the vanilla dyed color data for color, and a new `lightmanscurrency:coupon_code` data component for their id.
+
 # 2.2.6.2
 **Released for 1.20.1 & 1.21.1 on 8/9/2025**
 
