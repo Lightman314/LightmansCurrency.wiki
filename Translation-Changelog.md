@@ -13,7 +13,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
-## 2.2.6.3 (Pending Build)
+## 2.2.6.3
 - "gui.lightmanscurrency.ticket_station.label.durability": "Uses: %s"
 - "gui.lightmanscurrency.ticket_station.label.durability.inf": "∞"
 - "jei.lightmanscurrency.info.ticket.durability": "Result can have a custom durability between %1$s and %2$s"
