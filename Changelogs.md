@@ -34,6 +34,9 @@
 - **1.21** Deprecated `lightmanscurrency:ticket_data` data component. Tickets now use the vanilla dyed color data for color, and a new `lightmanscurrency:ticket_id` data component for their id.
 - **1.21** Deprecated `lightmanscurrency:coupon_data` data component. Coupons now use the vanilla dyed color data for color, and a new `lightmanscurrency:coupon_code` data component for their id.
 
+**1.20.1 Patch A**
+- Fixed an issue where the Coupon and Ticket recipes didn't pass their Durability Data to the relevant places
+
 # 2.2.6.2
 **Released for 1.20.1 & 1.21.1 on 8/9/2025**
 
