@@ -40,6 +40,13 @@
 **1.20.1 Patch A**
 - Fixed an issue where the Coupon and Ticket recipes didn't pass their Durability Data to the relevant places
 
+**Patch B**
+- Fixed an issue that resulted in Coupons not losing their durability/uses when giving a discount
+- Tweaked the `ConfiguredItemListing` offer code to no longer freak out if the parent listing returns a null offer
+
+**Patch B**
+- Fixed an issue that resulted in Coupons not losing their durability/uses when giving a discount
+
 # 2.2.6.2
 **Released for 1.20.1 & 1.21.1 on 8/9/2025**
 
