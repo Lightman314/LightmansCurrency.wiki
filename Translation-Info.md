@@ -4,7 +4,8 @@
 * German (provided by GeradesoLukas)
 * Czech (provided by HonzaVinCZ)
 * Russian (provided by Marques_0)
-* Chinese (provided by zlike)
+* Simplified Chinese (provided by zlike)
+* Traditional Chinese (provided by CF0741)
 * French (provided by Dowar)
 * Japanese (provided by Meatwo310)
 
