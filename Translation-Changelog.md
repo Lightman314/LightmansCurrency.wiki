@@ -27,7 +27,7 @@ Removing lines is unfortunately a slightly more difficult process as the english
 - "gui.lightmanscurrency.terminal.sort_type.recent.inverted": "Older Activity"
 - "guide.lightmanscurrency.trader_guide.landing_text": "A guide to Buying and Selling your way to unfathomable riches"
 - "guide.lightmanscurrency.trader_guide.name": "Trading Guide (WIP)"
-  - SPECIAL NOTE: "(WIP)" will 100% be removed in a future update, this guide is simply not yet complete and thus has been flagged as incomplete in its name
+  - **SPECIAL NOTE**: "(WIP)" will 100% be removed in a future update, this guide is simply not yet complete and thus has been flagged as incomplete in its name
 - "item.lightmanscurrency.item_trade_filter": "Custom Item Trade Filter"
 - "message.lightmanscurrency.seasonal_event.halloween": "Tick or Treat!"
 - "stat.lightmanscurrency.auction_bids": "Auction Bids Placed"
