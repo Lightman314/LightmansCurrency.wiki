@@ -13,6 +13,36 @@ Removing lines is unfortunately a slightly more difficult process as the english
 
 # Changelog
 
+## 2.2.6.4
+- "button.lightmanscurrency.trader.set_all_trade_directions": "Set %s Types"
+- "gui.lightmanscurrency.terminal.sort_type.id": "Oldest"
+- "gui.lightmanscurrency.terminal.sort_type.id.inverted": "Newest"
+- "gui.lightmanscurrency.terminal.sort_type.name": "Name (A->Z)"
+- "gui.lightmanscurrency.terminal.sort_type.name.inverted": "Name (Z->A)"
+- "gui.lightmanscurrency.terminal.sort_type.offers": "Most Offers"
+- "gui.lightmanscurrency.terminal.sort_type.offers.inverted": "Least Offers"
+- "gui.lightmanscurrency.terminal.sort_type.popularity": "Popular"
+- "gui.lightmanscurrency.terminal.sort_type.popularity.inverted": "Unpopular"
+- "gui.lightmanscurrency.terminal.sort_type.recent": "Recent Activity"
+- "gui.lightmanscurrency.terminal.sort_type.recent.inverted": "Older Activity"
+- "guide.lightmanscurrency.trader_guide.landing_text": "A guide to Buying and Selling your way to unfathomable riches"
+- "guide.lightmanscurrency.trader_guide.name": "Trading Guide (WIP)"
+  - SPECIAL NOTE: "(WIP)" will 100% be removed in a future update, this guide is simply not yet complete and thus has been flagged as incomplete in its name
+- "item.lightmanscurrency.item_trade_filter": "Custom Item Trade Filter"
+- "message.lightmanscurrency.seasonal_event.halloween": "Tick or Treat!"
+- "stat.lightmanscurrency.auction_bids": "Auction Bids Placed"
+- "stat.lightmanscurrency.auction_wins": "Auctions Won"
+- "stat.lightmanscurrency.trade_interactions": "Traded with Trading Machines"
+- "tooltip.lightmanscurrency.item_trade_filter.label.items": "Items:"
+- "tooltip.lightmanscurrency.item_trade_filter.label.tags": "Item Tags:"
+- "traderule.lightmanscurrency.player_trade_limit.denial.time_remaining": "You can interact again in %s"
+
+**Changed**
+- "tooltip.lightmanscurrency.money_bag.1": "Money Bag: When placed, up to 576 coins can be inserted by interacting with the bag while holding a coin" **ORIGINAL**
+  - "tooltip.lightmanscurrency.money_bag.1": "When placed, up to 576 coins can be inserted by interacting with the bag while holding a coin" **NEW**
+- "tooltip.lightmanscurrency.trader.open_multi_edit.selected": "Edit Price for All %s Selected Trade(s)" **ORIGINAL**
+  - "tooltip.lightmanscurrency.trader.open_multi_edit.selected": "Edit Basic Settings for All %s Selected Trade(s)" **NEW**
+
 ## 2.2.6.3
 - "gui.lightmanscurrency.ticket_station.label.durability": "Uses: %s"
 - "gui.lightmanscurrency.ticket_station.label.durability.inf": "∞"
