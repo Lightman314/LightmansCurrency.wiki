@@ -1,3 +1,46 @@
+# 2.2.6.4
+**Released for 1.20.1 & 1.21.1 on 9/13/2025**
+
+**Additions**
+- Terminal Screen now includes a dropdown widget on the top-right (in-between the "Open All" button and the search box) that allows you to change how traders are sorted
+  - Last selection is remembered throughout your entire game session, but will be forgotten if/when you close your game
+  - Added `network_terminal.defaultSortMode` config option to the client config that defines the default sort mode when first opening the screen
+	- Added small "save" button next to the dropdown that will update this config option with your currently selected sort type
+- Added "lc_trade" and "lc_trade_pre" events to all Trader Peripherals
+- MultiPrice edit tab now also allows you to edit the selected trades type/direction (sale,purchase,barter, etc.)
+  - Button tooltip for accessing this tab has been changed to state "Change Basic Settings..." instead of "Change Price..." as this is no longer a price-exclusive event
+- Added new "Custom Item Trade Filter" item that can be inserted into most item traders to sell/purchase/barter with any item from the item list and/or item tag list
+  - Since this list only contains item ids and item tags, no form of NBT enforcement will happen when a filter is being utilized
+  - **MAJOR CHANGE** All Trades that are not fully strict on what item they're selling (including normal NBT not enforced trades) no longer require that they sell multiple of the exact same item, and will now randomize every item individually instead of grabbing a random stack and taking the required amount from them.
+  - Disclaimer: Because of these changes, it's now possible to randomly sell a customer up to 128 different/unique items in the same trade. Please be responsible with this new power.
+
+**Changes**
+- Dropdown Widget buttons now block tooltips from being rendered by widgets behind them
+- Added `getPlayerPermissionLevel(playerName,permission)` method to the base "lc_trader" peripheral
+- Slot Machine now returns the input trader peripheral instead of the base trader peripheral
+- Updated Traditional Chinese translation thanks to CF0741
+
+**Bug Fixes**
+- Fixed an issue where Item Trader Interfaces only accepted the exact sale/purchase/barter items of the trader instead of any item that the trader is allowed to store/sell/purchase/barter.
+
+**Other**
+- Placeholder "Trading Guide" patchouli book has now been registered, however it will not include any contents yet as it is still in development.
+
+**API Changes**
+- Added new `TerminalSortType` class so that new selectable sort types can be registered
+  - Added `TraderAPI#RegisterSortType`, `TraderAPI#GetSortType`, `TraderAPI#GetAllSortTypes` and `TraderAPI#GetAllSortTypeKeys` methods for registering and accessing trader sort types
+- Added `TerminalSorter#getDefaultSorter` and `TerminalSorter#getSorter` overrides that now include a `TerminalSortType` argument
+  - Original methods still exist, but will now default to sorting by trader id as a tie-breaker
+- ITooltipSource#renderTooltip now returns a boolean value to indicate whether it successfully rendered a tooltip and should block further tooltips from being rendered this frame
+- ConfigBuilder#comment now accepts Object values instead of strings, and will successfully parse text components, suppliers, and lists as comments
+- Added TraderData#validDirectionOptions and TradeData#setTradeDirection methods so that you can supply and consume the valid trade directions that your trader/trades support
+- Added `FilterUtil` api class so that filters from other mods can be used instead of my mods item trade filter item.
+
+**Texture Changes**
+- Added "save" icon to the Network Terminal texture
+- New "item_trade_filter" and "trader_guide" item sprites
+- New container/item_filter gui texture
+
 # 2.2.6.3
 **Released for 1.20.1 & 1.21.1 on 8/24/2025**
 
