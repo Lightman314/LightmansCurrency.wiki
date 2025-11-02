@@ -10,8 +10,7 @@
 	- The Teams Bank Account Settings tab now has an additional option to determine who on the team is allowed to edit the teams salaries
 - Added wallet abilities to Create's item attribute system
 - Create List Filters and Attribute Filters now function as filter items for item traders (in the same way as the "Custom Item Trade Filter")
-- You can now configure the client, common, and server config files from my mod through the Mods -> Config buttons provided by neoforge
-  - 1.20.1 may require alternate method to access this
+- You can now configure the client, common, and server config files from my mod through the Mods -> Config buttons provided by forge/neoforge
 - Added 2 new "Corner" Model Variants for the Card Displays
   - Should make rounding corners look much nicer when utilized correctly
 
