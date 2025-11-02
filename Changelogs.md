@@ -1,3 +1,86 @@
+# 2.3.0.0
+**Relased for 1.20.1 & 1.21.1 on 11/2/2025**
+
+2.3.0.0
+**Additions**
+- Added Salary tab to the ATM
+  - Functions similar to the Team Salary system from previous verions, except it targets specific bank accounts
+  - Bank Accounts can have up to 100 different salaries, each with its own independent targets, timers, and payments
+  - Old Team Salaries will be copied over to their bank accounts salary system
+    - Team Bank Accounts will have custom target options allowing them to target the teams members or admins
+	- The Teams Bank Account Settings tab now has an additional option to determine who on the team is allowed to edit the teams salaries
+- Added wallet abilities to Create's item attribute system
+- Create List Filters and Attribute Filters now function as filter items for item traders (in the same way as the "Custom Item Trade Filter")
+- You can now configure the client, common, and server config files from my mod through the Mods -> Config buttons provided by neoforge
+  - 1.20.1 may require alternate method to access this
+- Added 2 new "Corner" Model Variants for the Card Displays
+  - Should make rounding corners look much nicer when utilized correctly
+
+**Changes**
+- You can now drag-and-drop ghost items from JEI and REI into various locations
+  - Item Trade sell/barter item slots (basic trade edit tab and item trade edit tabs)
+  - Slot Machine entry item slots
+  - Trader Display Settings custom icon slot
+- Trader Category tab in the notification screen now matches your traders custom icon if it has one
+- Coin Magnet enchantment now properly updates the wallet items that it can be applied to match wallets with the "Pickup" ability as defined in the server config
+  - Known Issue: JEI will not be updated with the new list of wallets that can have the Coin Magnet enchant if the config is changed while you are already connected to the server, however all functional applications will still work as intended
+- Item Trade Filters now collect the purchase display items (and random sell items if out of stock but trader is creative) from the creative tabs
+- All colors of the Sus Jar should now show in JEI
+- Updated config reload command code. Files and other reloadables now load in a particular order so that config options reloaded to the chocolcate coins reload before the master coin list does
+  - The `/lcconfig reload` command now allows for an additional configID argument that allows you to reload only the given config file
+- Wallet ability config options are now a *list* of wallets with the ability instead of a "minimum level"
+- Updated and finished most of the custom ComputerCraft peripherals
+- Opening the ATM or Terminal with the item version of the ATM/Terminal now closes the menu if the item is removed from your inventory
+- Minor rework to the Item Position Data's "RotationType" fields
+  - Now registers "RotationHandlerTypes" which parse the RotationHandler from a JsonObject
+  - Allows rotation handlers to have custom input fields
+    - "lightmanscurrency:spinning" now has an optional "speed" field that allows you to increase or decrease the speed of the rotation (default of 2)
+	- "lightmanscurrency:facing_up" now has an optional "offset" field that allows you to rotate the item around the y-axis the given amount (in degrees)
+  - Backwards compatible with old built-in rotation type string inputs
+
+**Bug Fixes**
+- Fixed an issue where creative traders didn't properly display the items being sold from a filter if no items matching that filter were actually in the traders storage
+- Fixed an issue where the Slot Machine's single-attempt button displayed the roll count instead of the actual price when hovering over it
+- Fixed an issue where Ticket Kiosk crafting trades no longer printed tickets as intended
+- Fixed an issue where you couldn't deselect nodes in the Settings Clipboard tab
+  - Also fixed an issue where the trade rule sub-nodes for the main "Trades" node did not give themselves unique ids for each trade index
+  - You can now also select/target sub-nodes to only write/read certain trades from the settings data
+- Fixed various vulnerabilities with some various custom packets that could result in hacked clients making changes server-side without proper authority/checks on the logical server.
+- Fixed an issue where the list config parser still acknowledged commas as a list seperator even if the comma was within quotes
+
+**API Changes**
+- Added new GhostSlot class and IGhostSlotProvider to allow for widgets to provide their own cross-mod ghost slots for JEI and REI
+- Added TradeRenderManager#collectGhostSlots method so that trades may have their own customized ghost slots
+- Removed wallet ability tags and replaced them with new custom holder sets targeting ItemListOption config values
+  - `"#lightmanscurrency:wallet/exchange"` -> `{"type":"lightmanscurrency:item_list_config","fileID":"lightmanscurrency:server","option":"wallet.exchangeAbility"}`
+  - `"#lightmanscurrency:wallet/pickup"` -> `{"type":"lightmanscurrency:item_list_config","fileID":"lightmanscurrency:server","option":"wallet.pickupAbility"}`
+  - `"#lightmanscurrency:wallet/bank"` -> `{"type":"lightmanscurrency:item_list_config","fileID":"lightmanscurrency:server","option":"wallet.bankAbility"}`
+- Added various Salary related methods to the IBankAccount interface
+- Removed various Salary related methods from the `ITeam` interface
+- Moved IconUtil and IconData classes to `api.misc.icons`
+  - Removed IconData.of methods. Each IconData type now has a seperate class with its own constructors
+  - Created new IconIcon IconData type for direct 16x16 image icons
+  - Updated constants in IconUtil class to utilize the new texture locations and icon types
+- Removed Sprite class (primarily used by the PlainButton), and removed old IconAndButtonUtil
+  - Added various new Sprite classes to the api.misc.client.sprites package
+  - Added new "SpriteUtil" class to replace the old IconAndButtonUtil sprite constants (including new constants for commonly used assets)
+  - Created "ButtonUtil" class to keep various common button builders available (namely the coin collection button builder methods)
+- All `Notification` methods now return `Component` instead of `MutableComponent`, as text should not need to be edited at this point
+- Made various data from config options public for config screen usage
+- Added ConfigAPI class that lets you register custom ConfigReloadable instances
+  - Config Files are automatically registered, and can now define a priority to determine which order they should be reloaded in by overriding `ConfigReloadable#getDelayPriority`
+  - Allows custom config files (such as json files) to be reloaded in a particular order when /lcconfig reload is called
+    - Used internally to make sure certain configs reload before the MasterCoinList is reloaded, while others (such as the server config and persistent traders) is reloaded after
+- Reworked RotationHandler registration, parsing, and writing code
+  - Each built-in rotation handler type has been seperated into their own class, and some now have custom input fields (but still have a default constructor as well)
+
+**Texture Changes**
+- Split "gui/icons.png" into seperate icon textures in the "gui/icons/" folder.
+  - Should make it less breaking for future resource pack updates, as new icons will no longer be undefined in out of date resource packs
+- Split many gui files (item_edit.png, buttons.png, etc.) into seperate sprites within the "gui/common/widgets" or "gui/common/container" folders
+  - Similar to the icon split, intended to make the addition of new sprites less breaking for resource packs targeting older LC versions as the new widgets will still have their default sprite available
+- Removed many re-used assets from various screen/gui/menu textures and moved them into a common folder
+
 # 2.2.6.4
 **Released for 1.20.1 & 1.21.1 on 9/13/2025**
 
