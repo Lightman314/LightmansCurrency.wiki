@@ -1,7 +1,6 @@
 # 2.3.0.0
 **Relased for 1.20.1 & 1.21.1 on 11/2/2025**
 
-2.3.0.0
 **Additions**
 - Added Salary tab to the ATM
   - Functions similar to the Team Salary system from previous verions, except it targets specific bank accounts
