@@ -79,6 +79,9 @@
   - Similar to the icon split, intended to make the addition of new sprites less breaking for resource packs targeting older LC versions as the new widgets will still have their default sprite available
 - Removed many re-used assets from various screen/gui/menu textures and moved them into a common folder
 
+**Patch A**
+- Fixed a typo in the wallet visibility toggle button resulting it in not having a proper sprite
+
 # 2.2.6.4
 **Released for 1.20.1 & 1.21.1 on 9/13/2025**
 
