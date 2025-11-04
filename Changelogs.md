@@ -17,6 +17,7 @@
 **Changes**
 - Slot Machine Rework
   - Removed Entry "Weights". You must now define each entries "odds" directly
+    - Has both a text box input for precise inputs, as well as a slider that can select exact numbers
   - Total odds of all entries cannot exceed 100%
   - If total odds is less than 100%, that missing portion is considered the odds of failure (upon which the customer will not win anything)
     - Failure chance is displayed at the top of the edit screen, as well as at the top of the customers details tab
