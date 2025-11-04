@@ -15,6 +15,15 @@
   - Should make rounding corners look much nicer when utilized correctly
 
 **Changes**
+- Slot Machine Rework
+  - Removed Entry "Weights". You must now define each entries "odds" directly
+  - Total odds of all entries cannot exceed 100%
+  - If total odds is less than 100%, that missing portion is considered the odds of failure (upon which the customer will not win anything)
+    - Failure chance is displayed at the top of the edit screen, as well as at the top of the customers details tab
+  - Each entry can now define a custom set of icons to display when winning that prize
+    - If no custom icons are defined, the randomly generated icons are still used
+    - Randomly generated icons no longer display item counts
+    - Icons for the "failure" result will always be a full set of X icons
 - You can now drag-and-drop ghost items from JEI and REI into various locations
   - Item Trade sell/barter item slots (basic trade edit tab and item trade edit tabs)
   - Slot Machine entry item slots
