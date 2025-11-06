@@ -92,6 +92,10 @@
 **Patch A**
 - Fixed a typo in the wallet visibility toggle button resulting it in not having a proper sprite
 
+**Patch B**
+- Fixed an issue where the GhostSlot builder for fluids used the wrong FluidStack class
+- Fixed various issues with the CC Tweaked peripherals
+
 # 2.2.6.4
 **Released for 1.20.1 & 1.21.1 on 9/13/2025**
 
