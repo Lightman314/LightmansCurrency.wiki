@@ -1,5 +1,50 @@
+# 2.3.0.1
+**Released for 1.20.1 & 1.21.1 on 11/18/2025**
+
+**Addtions**
+- You can now search item tooltips from within the search text. Preface these with `tooltip:INPUT` to **only** search for tooltips, or `item:INPUT` to **only** search for item names/ids
+- Added `quality.itemRenderBlacklist` client config option that lets you blacklist certain items from being rendered in-world by item traders/auction stands
+  - Blacklisted items will instead render a Trading Core as a placeholder model
+- Variant Wand now opens "Item Variant" menu when used in the air or on a non-variant block
+- Certain items now support item variants
+  - Item variants can be created in the same way as block variants, but do require an "itemVariant:true" field in the variant json file to ensure it targets items
+  - Most item variants do not require a "models" argument (using the "item" field for the item model, or textures from the "textures" field), but some special ones may
+    - By default wallets require an entry in the "models" list to be used for their hip model, but a texture replacement will work as well
+
+**Changes**
+- Salary Targets tab now displays already selected accounts at the top of the list
+- Salary Delay can now include a Minute input, allowing you to set up salaries that pay more often
+- Bank Accounts now receive a custom notification when salaries are paid including how much was paid in total, how much was paid to each account, and which accounts actually received payment
+- You can now Delete existing salaries from the Salary Settings tab
+- Model Variants now inherit parent variants targets and targetSelectors and merge them with their own lists
+
+**Bug Fixes**
+- Fixed an issue where Salaries could potentially target a bank account that no longer exists, resulting in money no-longer existing.
+- Fixed an issue where the server tax collector would not send sync packets until after the server reboots after it's first creation.
+
+**Compat Changes**
+- Added ATM Peripheral for CC compat
+- Terminal Peripheral now has it's own independent type, and can listen to various trade events for all network traders in existence
+- Added `TraderPeripheral#getTrades()` method to traders who implement the `getTrade(int)` method
+- LC Peripherals now detect and transform UUID IntArrayTag's into UUID Strings when turning them into LuaTable's
+  - Will attempt to transform UUID strings back into IntArrayTag data if it successfully parses as a UUID when turning LuaTable's into CompoundTag's
+- Fixed various issues with my system that turned LuaTable's into CompoundTag data and vice-versa
+
+**API Changes**
+- Added `api.variants` package with various publicly accessible classes for use by the Model Variant system
+  - Moved `IVariantBlock` to `api.variants.block` package. Left deprecated interface in old location to avoid breaking addon mods.
+  - Added `IVariantItem` interface to support "item" variants. Item variants will mostly ignore model array input, but some complex items (like wallets) may still require "block" model data
+  - Added `VariantProvider` class to allow registering custom `IVariantBlock` and `IVariantItem` sources (`Function<Block,IVariantBlock>` or `Function<Item,IVariantItem>`) so that other mods may support model variants as an "optional" dependency (i.e. no longer hard-coded to require the Block class itself to implement IVariantBlock)
+    - Variant Providers should be registered in your mods init sequence, as the client setup event happens after assets are loaded
+    - Added `VariantBlockWrapper` and `VariantItemWrapper` helper classes to make it easier to wrap a block/item with their relevant `IVariantBlock`/`IVariantItem` interface.
+	  - `VariantBlockWrapper` is abstract as Block Variants require special data depending on the block state, etc.
+	  - `VariantItemWrapper` is *not* abstract and can be used as-is to wrap normal 1-model items, but *can* be extended to implement additional model requirements
+- Various numerical parsers used in TextInputUtil text box builders now support "null" parsing where a string is accepted but not pushed to the value handler
+  - Added TextInputUtil.resourceBuilder()
+  - TextBoxWrapper now has an additional builder argument to allow blocking handler messages when the value is changed with #setValue or new #setString methods
+
 # 2.3.0.0
-**Relased for 1.20.1 & 1.21.1 on 11/2/2025**
+**Released for 1.20.1 & 1.21.1 on 11/2/2025**
 
 **Additions**
 - Added Salary tab to the ATM
