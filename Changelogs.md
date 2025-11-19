@@ -43,6 +43,10 @@
   - Added TextInputUtil.resourceBuilder()
   - TextBoxWrapper now has an additional builder argument to allow blocking handler messages when the value is changed with #setValue or new #setString methods
 
+**Patch A**
+- Fixed an issue where **all** model variants were added to creative tabs and displayed in JEI
+- Fixed an issue where variant item models didn't render the correct model
+
 # 2.3.0.0
 **Released for 1.20.1 & 1.21.1 on 11/2/2025**
 
