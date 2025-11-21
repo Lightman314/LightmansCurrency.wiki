@@ -51,6 +51,9 @@
 - Fixed an issue where variant target selectors still looked for matches even if none were present
 - Optimized the target selector lookup so that results are cached if duplicate lookups are loaded in the same reload
 
+**Patch C**
+- Fixed an issue with some text input reworks that caused crashes in several places
+
 # 2.3.0.0
 **Released for 1.20.1 & 1.21.1 on 11/2/2025**
 
