@@ -54,6 +54,9 @@
 **Patch C**
 - Fixed an issue with some text input reworks that caused crashes in several places
 
+**Patch D**
+- Removed Create Wrench from the "variant wand" tag since some people apparently find it annoying that is can open the variant menus.
+
 # 2.3.0.0
 **Released for 1.20.1 & 1.21.1 on 11/2/2025**
 
