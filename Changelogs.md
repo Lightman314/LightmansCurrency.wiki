@@ -1,7 +1,41 @@
+#2.3.0.2
+**Released for 1.20.1 & 1.21.1 on 12/05/2025**
+
+**Additions**
+- Added Server Tax Collector toggle option "Only Target Network Objects"
+  - When enabled, the server-wide tax collector will only apply to network traders or traders with a network upgrade
+
+**Changes**
+- Optimized various salary price calculations to try and reduce FPS drops when on the Salary Info tab
+- Improved how variant data is stored for blocks that don't need a block entity.
+  - May result in data loss from some simple blocks as their placeholder block entity will be removed
+
+**Bug Fixes**
+- Fixed an issue where Salaries were not alerted when a player joins the server
+- **1.21** Fixed an issue with some text input reworks that caused crashes in several places (missed some spots in 1.21 apparently)
+
+**Compat Changes**
+- Filters from FTB Filter System now function as filters in item traders
+
+**API Changes**
+- WalletDropEvent now has a "destroyWallet" field that determines if the wallet is flagged to be completely destroyed.
+  - Is false in most cases, but can be true if the wallet curios slot is configured to be destroyed on death.
+  - If true, the built-in event handler will not spawn any drops and it will reset the wallet to an empty item stack
+- Added additional boolean argument to `SalaryData#getTotalCost,#canAffordNextSalary, and #checkForOnlinePlayers methods
+  - Old methods still exist for a while, but will be removed in the next breaking update
+  - New argument determines whether the total price calculation should actually be performed for 100% accuracy, or if it should depend on the cached results of this calculation
+- Added additional `ITaxable#isNetworkAccessible` method so that the server tax collector can determine whether it should be targeted when "Only Target Network Objects" is enabled
+- Replaced `common.blockentity.variant.IVariantSupportingBlockEntity` with new `api.variants.block.block_entity.IVariantDataStorage` interface
+  - Added CapabilityVariantData which can now be used to obtain the `IVariantDataStorage` interface for optional addons
+  - Deprecated `IVariantSupportingBlockEntity` and flagged it for removal, but made it extend `IVariantDataStorage` to avoid breaking addons that already used it
+  - Added `api.variants.block.loot.VariantDataModifier` loot modifier that addons can use to attach variant data to the results of existing loot tables
+- Removed `api.variants.block.IEasyVariantBlock` and the `GenericVariantBlockEntity` in favor of the new CapabilityVariantData registration methods used to store variant data outside of a block entity
+
+
 # 2.3.0.1
 **Released for 1.20.1 & 1.21.1 on 11/18/2025**
 
-**Addtions**
+**Additions**
 - You can now search item tooltips from within the search text. Preface these with `tooltip:INPUT` to **only** search for tooltips, or `item:INPUT` to **only** search for item names/ids
 - Added `quality.itemRenderBlacklist` client config option that lets you blacklist certain items from being rendered in-world by item traders/auction stands
   - Blacklisted items will instead render a Trading Core as a placeholder model
