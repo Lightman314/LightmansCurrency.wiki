@@ -12,7 +12,7 @@
 
 **Bug Fixes**
 - Fixed an issue where Salaries were not alerted when a player joins the server
-- **1.21** Fixed an issue with some text input reworks that caused crashes in several places (missed some spots in 1.21 apparently)
+- **1.21** Fixed an issue with some text input reworks that caused crashes in several places (missed some spots in 1.21-2.3.0.1c apparently)
 
 **Compat Changes**
 - Filters from FTB Filter System now function as filters in item traders
