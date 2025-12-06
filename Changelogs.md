@@ -31,6 +31,8 @@
   - Added `api.variants.block.loot.VariantDataModifier` loot modifier that addons can use to attach variant data to the results of existing loot tables
 - Removed `api.variants.block.IEasyVariantBlock` and the `GenericVariantBlockEntity` in favor of the new CapabilityVariantData registration methods used to store variant data outside of a block entity
 
+**Patch A**
+- Fixed FTB Filter System compat not actually initializing
 
 # 2.3.0.1
 **Released for 1.20.1 & 1.21.1 on 11/18/2025**
