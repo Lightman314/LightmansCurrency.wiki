@@ -1,3 +1,28 @@
+# 2.3.0.3
+**Released for 1.20.1 & 1.21.1 on 12/10/2025**
+
+**Additions**
+- You can now copy a traders settings data directly to your computers clipboard from the "Settings Clipboard" tab if no item is in the slot
+  - Likewise you can now load a traders settings data directly *from* your computers clipboard if no item is in the slot
+  - You can paste the results of these interactions into a text document of your choosing for proper storage and/or sharing
+
+**Changes**
+- When the Server Tax Collector is set up to only target "Network Objects", it will no longer tax trades for traders that were accessed directly instead of through the terminal (even if they are *also* accessible through the terminal)
+- Can now flag Model Variants as "optional" to prevent errors from being logged when the variant is baked
+  - Now applied to Card Display variants for modded wood types to prevent log spam
+
+**Bug Fixes**
+- Fixed an issue where Salary Targets weren't properly flagged as client-sided when loaded from file or created from a sync packet
+- Fixed a critical issue where any Team with salaries made before v2.3.0.0 would throw an exception when loading from file and cause all team data to be wiped in the process
+
+**API Changes**
+- BankReference#flagAsClient(IClientTracker) now stores the parent client tracker so that if is flagged as client-sided later, the bank reference will change to match it
+  - Primarily done so that salary data can properly load their targets from file even though the parent bank account has not yet be flagged as client-side
+- Added `ITaxableContext` interface and default implementation (with static constructors in `ITaxableContext`)
+- Added `ITaxable#getPossibleContexts` method that will return a Set of possible `ITaxableContext` entries for this taxable based on the results of `ITaxable#isNetworkAccessible`
+- Deprecated `TaxAPI#GetTaxCollectorsFor(ITaxable)` and replaced it with `TaxAPI#GetTaxCollectorsFor(ITaxableContext)`
+  - Added `ITaxCollector#ShouldTax(ITaxableContext)`
+
 # 2.3.0.2
 **Released for 1.20.1 & 1.21.1 on 12/05/2025**
 
