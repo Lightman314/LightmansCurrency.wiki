@@ -23,6 +23,10 @@
 - Deprecated `TaxAPI#GetTaxCollectorsFor(ITaxable)` and replaced it with `TaxAPI#GetTaxCollectorsFor(ITaxableContext)`
   - Added `ITaxCollector#ShouldTax(ITaxableContext)`
 
+**Patch A**
+- Optimized the Salary Target tab slightly so that fewer calculations need to be performed each frame
+  - Bank Accounts targeted by a Custom Target will no longer appear in the direct selection list.
+
 # 2.3.0.2
 **Released for 1.20.1 & 1.21.1 on 12/05/2025**
 
