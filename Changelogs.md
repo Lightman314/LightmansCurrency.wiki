@@ -1,3 +1,33 @@
+# 2.3.0.4
+**Released for 1.20.1 & 1.21.1 on 1/1/2026**
+
+**Additions**
+- Added new "Transaction Register" item that allows you to easily track transactions and peform monetary math
+- Added new "Trader Guide" book that will appear if Patchouli is installed
+  - Still WIP and currently only has entries for Wallets and Trade Rules
+
+**Changes**
+- Increased the upper limit count for Trade Limit and Player Trade Limit rules from 100 -> 1,000,000
+- Money Chest now has a custom christmas texture from Dec 24 -> Dec 26
+- Tweaked money handler priorities for the trader so that money is taken **and** given to ATM cards in the money slots first before attempting to insert money into your wallet
+  - If no wallet is equipped, coins should now be placed in the money slots first instead of being placed directly into your inventory
+
+**Compatibility**
+- Added new "lc_money" global to CC computers, allowing for Money Value math to be performed in a more proper manner.
+- Money Value table results now include a "type" entry that includes their unique name (i.e. "lightmanscurrency:coin!main")
+- Fixed various issues with existing peripherals
+
+**Bug Fixes**
+- Fixed an issue where the Command Trader didn't save the description/tooltip to json when turned into a persistent trader.
+- Fixed an issue where the Money Chest Bank Upgrade didn't properly display info on a dedicated server.
+
+**API Changes**
+- Deprecated `TradeRule#createTab` and replaced it with a new `RegisterTradeRuleTabs` event to try and move client-only code out of common classes
+  - Deprecated method still used as a fallback, but it's no longer abstract and will throw an exception (will be safly caught by the tab and logged) if not overridden explaining that no tab builder was registered
+- Added MoneyAPI#GetPlayersMoneyHandlerUnsafe and CurrencyType#createUnsafeMoneyHandlerForPlayer
+  - Used by traders to get less strict versions of money handlers for the player so that alternative handlers can be used instead.
+  - If not overridden returns the normal/safe money handler.
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
