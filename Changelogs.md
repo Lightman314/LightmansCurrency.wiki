@@ -28,6 +28,9 @@
   - Used by traders to get less strict versions of money handlers for the player so that alternative handlers can be used instead.
   - If not overridden returns the normal/safe money handler.
 
+**1.20.1 Patch A**
+- Fixed an issue where the ATM Data didn't properly parse simple item icons
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
