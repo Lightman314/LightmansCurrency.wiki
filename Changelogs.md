@@ -31,6 +31,11 @@
 **1.20.1 Patch A**
 - Fixed an issue where the ATM Data didn't properly parse simple item icons
 
+**Patch B**
+- **1.20.1** Fixed an issue where a dedicated server would crash in a development environment
+- Fixed desync issues that would happen when the client succeeds at inserting items into a traders storage, but the server denies it due to a difference in NBT data that the client doesn't know about.
+- You can now quick-insert upgrades in the slot machine storage
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
