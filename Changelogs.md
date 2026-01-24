@@ -40,6 +40,10 @@
 - **1.20.1** Fixed an issue where the Coin Chest Bank Upgrade did not get the selected bank account from the item stack correctly.
 - Fixed an issue where the vanilla `/give` command would give you coins twice when the `mixins.giveCommandIntercept` config option was enabled.
 
+**Patch D**
+- Added an extra null-check when attempting to get variant data to prevent crashes if a null item or block is somehow registered.
+- Updated Simplified Chinese translation thanks to Carrywanna
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
