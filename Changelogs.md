@@ -44,6 +44,11 @@
 - Added an extra null-check when attempting to get variant data to prevent crashes if a null item or block is somehow registered.
 - Updated Simplified Chinese translation thanks to Carrywanna
 
+**Patch E**
+- Slightly optimized trader log packets to only send the most recent notification when a traders logs are updated
+- **1.20.1** No longer sends `SPacketSyncVariantChunkCap` or `SPacketSyncVariantBECap` packets if the capability doesn't have any data that needs to be synced when a player first starts tracking said chunk
+- Fixed a critical issue with the Item Trader Interface's hopper export
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
