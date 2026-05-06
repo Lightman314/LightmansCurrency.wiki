@@ -4,7 +4,7 @@ Coin Mint Recipes are fairly simple compared to most other recipes as they only 
 
 #### Fields
 
-`duration`: An **optional** integer field that determines how many ticks it takes to perform the recipe. If not defined or defined as 0, it will use the configured value from 
+`duration`: An **optional** integer field that determines how many ticks it takes to perform the recipe. If not defined or defined as 0, it will use the configured value from the `coin_mint.defaultMintDuration` server config.
 
 `ingredient`: A **required** ingredient field that defines the input item.
 
