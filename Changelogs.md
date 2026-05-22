@@ -49,6 +49,9 @@
 - **1.20.1** No longer sends `SPacketSyncVariantChunkCap` or `SPacketSyncVariantBECap` packets if the capability doesn't have any data that needs to be synced when a player first starts tracking said chunk
 - Fixed a critical issue with the Item Trader Interface's hopper export
 
+**Patch F**
+- Tweaked cross-mod wood compat initialization to avoid an apparent race-condition it has with my config initialization causing some wood-types to not have their blocks registered consistently
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
