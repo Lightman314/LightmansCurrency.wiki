@@ -52,6 +52,10 @@
 **Patch F**
 - Tweaked cross-mod wood compat initialization to avoid an apparent race-condition it has with my config initialization causing some wood-types to not have their blocks registered consistently
 
+**Patch G**
+- Fixed a crash that could occur if a player joining coincides with the server tick event
+- Fixed a minor issue that resulted in an unwarranted warning in the logs when the MasterCoinList data is loaded during the server boot process.
+
 # 2.3.0.3
 **Released for 1.20.1 & 1.21.1 on 12/10/2025**
 
