@@ -1,3 +1,16 @@
+# 2.3.0.5
+**Released for 1.20.1 & 1.21.1 on 7/3/2026**
+
+**Additions**
+- Added "Fancy Sounds" toggle button in the Wallet Menu for the dragon wallet that allows you to disable non-default coin jingle sounds when picking up coins (i.e. the dragon noises)
+- Added `/lcbank check...` command that inquires if the bank account have the given amount of money. Returns 1 on success, and 0 on failure
+
+**Bug Fixes**
+- Fixed an issue where some cached data wasn't properly cleared when the relevant player left the server, resulting in a memory leak
+- Fixed an issue the `/lcbank view` command never worked due to an inverted null check
+- Tweaked the upgrade change listener to only apply changed states on the logical server.
+  - Should avoid any desyncs where the client doesn't realize it has an upgrade and thus deletes some trade offers that are still present on the server, but I'm unable to confirm this.
+
 # 2.3.0.4
 **Released for 1.20.1 & 1.21.1 on 1/1/2026**
 
