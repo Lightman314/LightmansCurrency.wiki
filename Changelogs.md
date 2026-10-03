@@ -1,3 +1,16 @@
+# 2.3.0.6
+**Released for 1.20.1 & 1.21.1 on 10/3/2026**
+
+**Additions**
+- Persistent Traders can now save and read "CustomIcon" entries to define the persistent traders custom terminal icon.
+
+**Changes**
+- Made some tweaks to the various PlayerReference methods to have it prioritize the players GameProfile id over their entity UUID.
+
+**Bug Fixes**
+- Fixed an issue where the coin mint would consume the same number of inputs as it output regardless of the recipes defined ingredient count.
+- Fixed an issue where the odds slider on the Slot Machine Entry tab didn't actually change the odds of the entry.
+
 # 2.3.0.5
 **Released for 1.20.1 & 1.21.1 on 7/3/2026**
 
