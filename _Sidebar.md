@@ -4,4 +4,6 @@
 
 [FAQ](https://github.com/Lightman314/LightmansCurrency/wiki/Frequently-Asked-Questions)
 
-[Changelogs](https://github.com/Lightman314/LightmansCurrency/wiki/Changelogs)
+[26.1+ Changelogs](https://github.com/Lightman314/LightmansCurrency/wiki/Newer-Changelogs)
+
+[1.21- Changelogs](https://github.com/Lightman314/LightmansCurrency/wiki/Changelogs)
