@@ -2,7 +2,6 @@
 **Released for 26.1.2 on 10/11/2026**
 
 **Additions**
-- Re-added the coins in chest GLM, so chests should now spawn coins as configured.
 - Gave ownable blocks the `#dragon_immune` and `#wither_immune` block tags so that they can no longer be griefed by those bosses.
 - Re-implemented the search API, giving the search bar in the Terminal actual functionality.
 - Players in Admin Mode can now add/remove trades to traders via +/- buttons that appear in the simple trade edit tab.
