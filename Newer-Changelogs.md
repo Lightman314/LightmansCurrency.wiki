@@ -1,3 +1,39 @@
+# 1.0.0.1
+**Released for 26.1.2 on 10/11/2026**
+
+**Additions**
+- Re-added the coins in chest GLM, so chests should now spawn coins as configured.
+- Gave ownable blocks the `#dragon_immune` and `#wither_immune` block tags so that they can no longer be griefed by those bosses.
+- Re-implemented the search API, giving the search bar in the Terminal actual functionality.
+- Players in Admin Mode can now add/remove trades to traders via +/- buttons that appear in the simple trade edit tab.
+  - These buttons will also function for other traders with a flexible number of trade offers like the Paygate or Energy Trader, etc.
+- Players in Admin Mode can now access the "Admin Settings" tab, which has a toggle for the "Unlimited Stock" and "Store Price" settings.
+  - Add/Remove Trade buttons no longer exist in this tab unlike older versions.
+- Added the Cash Register
+- Money given to the player after a trade interaction that does not fit in your wallet will now go into the coin slots first and your inventory second.
+- Entities and Chests should now drop/spawn coin loot as configured in the common config
+- Various wallets will now spawn in chests (old end city and bastion spawns plus some new spawns just because)
+- Added Banker & Cashier Professions
+  - Only Banker has trade offers at this time
+  - Tweaked some of the Banker's Trade Offers
+    - Money Mending Trade Offer now offers a random enchantment with the `#lightmanscurrency:money_mending` tag.
+
+**Removed**
+- Removed the `addCustomWanderingTrades`, `addBanker`, and `addCashier` config options as villager trades are handled by data packs now and thus these options are no longer necessary.
+  - If you wish to disable these trades, vanilla provides methods to remove entries via data-packs (and the banker/cashier trades can be removed by simply overriding the relevant villager trade tag with an empty set)
+
+**Bug Fixes**
+- Fixed an issue where the Clipboard Settings didn't properly have access to the correct data when writing the data to text (i.e. books)
+- Fixed an issue where Item Network Traders crashed when placed
+- Fixed several issues with the ATM's Bank Account Related tabs
+- Tweaked a couple of things with how my Block Entities sync data to nearby players.
+- Fixed an issue that broke the positioning of various text displays
+
+**API Changes**
+- Replaced all `BiConsumer<ItemStack,TransactionContext>` overflow handlers with a proper `OverflowHandler` interface in the `MoneyAPI` methods.
+- Replaced the `boolean allowOverflow` argument for `MoneyAPI#getPlayersMoneyHandler` with a new `OverflowHandler.Modifier` argument that allows you to instead modify the item overflow handler to inject your custom item intercepts more safely.
+  - Results of this getter will not be cached, however it does accept a nullable modifier which will return the "normal" cached money handler.
+
 # 1.0.0.0
 **Released for 26.1.X on 10/2/2026**
 
