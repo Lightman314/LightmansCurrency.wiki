@@ -1,3 +1,25 @@
+# 1.0.0.2
+**Released for 26.1.2 on 10/18/2026**
+
+**Additions**
+- Added Allies and Ally Permissions settings tabs
+- Re-implemented the Villager Merchant Menu compatbility that auto-moves coins to/from your wallet when they're involved in a villager's trade offer.
+- Portable ATM/Terminal can now be equipped to the curio charm slot and accessed via key-bind
+- Added all remaining Trade Rule's except for the Discount Code rule (as coupons have not yet been implemented)
+- Added the Armor Display trader
+- Setting for pushing notifications to members is now accessible at all times, not only for team-related owners.
+- Added the button to the inventory menu that opens your personal notifications
+  - Now also has an additional tab that displays your personal stats.
+
+**API Changes**
+- `PermissionType` now has two new methods that must be implemented.
+  - `getValueClass` to obtain the class of the value so that we can detect if an object is a valid value for this permission type
+  - `getValueText` to obtain a text component representing the given value
+- Made helper classes for UUID -> thing tracking, which is now used for Player Stats and Player Notification tracking.
+  - Changed the PlayerStatsAPI tracking methods to reflect these changes. They now also utilize tracking keys similar to how trader tracking works (just without the complexities of multiple tracking tiers)
+  - Added start/stop tracking methods to the NotificationAPI to track player notifications.
+    - By default players always track their own notifications so that the "View Notifications" button can display the unread messages sprite correctly.
+
 # 1.0.0.1
 **Released for 26.1.2 on 10/11/2026**
 
