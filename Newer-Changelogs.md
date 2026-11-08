@@ -1,3 +1,42 @@
+#1.0.0.3
+**Released for 26.1.2 on 11/08/2026**
+
+**Additions**
+- Re-implemented persistent trader's
+  - Persistent Trader Settings tab will appear within the traders settings if the player is in admin mode allowing you to make a persistent trader copy
+    - When a persistent trader is copied, it will no longer reload all persistent traders, it will instead only load the new trader.
+  - Persistent Traders are now loaded as 1 trader per .json file. All files within the `config/lightmanscurrency_persistent_traders/` folder will attempt to be loaded.
+  - Disclaimer: The formatting of the persistent trader file has changed.
+- Added the coin data and persistent traders to the `/lcconfig reload <file>` command as file options.
+- Added the Ticket Station
+  - Reworked the UI to allow recipe selection by clicking a button (similar to the vanilla stonecutter) instead of requiring that you scroll over a display slot
+  - If only one valid recipe is present, that recipe will be selected automatically.
+  - Ticket Station output slot now spawns the resulting item for collection in the same manner that vanilla crafting tables do, removing the need to manually click a button to craft tickets (aside from selecting the recipe if multiple options are present).
+- Added the Master Ticket, Ticket, and the Ticket Stub
+  - Normal Tickets can now have their durability/uses defined in the Ticket Station when crafted
+  - Because of this the Pass is no longer needed, and will not be re-added.
+  - Internal Rework of how tickets are handled
+    - Master Tickets obtain the ticket to be displayed for ticket trades from a data map.
+	- Tickets obtain the ticket stub they should spawn when consumed from a data map
+	- Ticket related tags are now for informational purposes only and have no in-game function
+	- Ticket Stub Collection & Ticket Consumption now have their own `Resource`-style interface for custom collection implementations
+- Added a "Ticket Collection" trade price option (behaves similar to ticket prices from the Paygate trader)
+  - You can now define how many ticket uses are required by scrolling in the advanced edit tab, or by right-clicking on the price input with the same master ticket
+  - Ticket Collectors will automatically wrap any item resources provided by the trader and customer, so this will be compatible with any trader that supports item trades.
+- Added the Coupon
+  - Similar to the Ticket rework, Coupons now have their own `Resource`-style interface for custom collection implementations
+  - Discount Code rule and manual code inputs are still WIP and not yet available, making coupons not particularly functional at this time.
+
+**Bug Fixes**
+- Fixed a crash that occurred when launching on a dedicated server
+- Fixed an issue where money trades didn't properly take the customers money if the admin trader wasn't also storing the money to its storage (but still completed the rest of the trade)
+
+**API Changes**
+- TraderAPI now includes `getTrader` methods for getting them from the traders persistent ID.
+- `TradePrice` instances must now implement `supportsModification` to indicate to rules as to whether it can be modified by a price-modifying rule.
+- TradeRuleHolder now has `canPotentialPriceBeModified` and `canCurrentPriceBeModified` methods for price modifying rules to query and determine if they can be properly activated.
+  - `canCurrentPriceBeModified` is now properly implemented by the abstract `TradeDataWithRules` class.
+
 # 1.0.0.2
 **Released for 26.1.2 on 10/18/2026**
 
