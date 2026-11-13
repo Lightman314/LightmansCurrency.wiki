@@ -1,3 +1,22 @@
+# 1.0.0.4
+**Released for 26.1.2 on 11/13/2026**
+
+**Additions**
+- Added the Paygate
+  - Did not implement any special ticket handling as ticket prices are now a universal feature.
+- Added the Ticket Stub Storage to all "normal" traders for convenience
+  - Collect Ticket Stub button will only appear if a ticket stub is currently stored, or if a ticket trade is present that requests that the ticket stubs be collected by the trader.
+
+**Bug Fixes**
+- Fixed an issue where the server didn't properly forget your tracking status when you left, resulting in it assuming you already have the traders data when you later re-join.
+- Fixed a crash that would occur when successfully completing a free trade.
+
+**API Changes**
+- TradeContext builders now require a `Level` instead of an `ISidedContext` instance
+  - The level may be null if a non-null trader is provided
+  - The sided context is now obtained from the level directly when available (and from the trader if not)
+  - Added TradeContext#getLevel to obtain the level from the trade's context. Required for Paygate Trade's to obtain their Block Entity and check its activation state, activate the paygate, etc.
+
 # 1.0.0.3
 **Released for 26.1.2 on 11/08/2026**
 
