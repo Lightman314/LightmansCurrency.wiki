@@ -1,3 +1,65 @@
+# 1.0.0.5
+**Released for 26.1.2 on 12/11/2026**
+
+**Additions**
+- Added the paygate conflict mode setting
+- Added Jade integration for the following:
+  - Paygate (same as previously available in older LC versions, displaying the time remaining on the redstone outputs)
+  - All Traders (displays a preview of the available trades and, by default, hides the traders item/fluid/energy storage from the customer)
+  - Cash Register (displays title of linked traders or how many traders it's linked to if it's linked to more than can be feasibly be displayed)
+- Added the Discount Codes trade rule
+- Added the Apply Discount Codes trader menu tab
+- Added the Wallet Bank Access menu
+- Added Golden Tickets
+  - Now requires a gold nugget instead of a gold ingot to craft golden tickets
+- Re-added Teams and the Team Management menu
+  - Team Selection now shows the teams icon
+  - Team admins can now customize the teams icon as well as determine if the icon should include the teams member count as part of the icon
+    - Since the Team Management menu doesn't show the players inventory, you will only be able to define this with JEI ghost slots at the present moment (or items cheated in from JEI)
+  - The customized icon is now displayed for both Bank Account selection & Ownership selection (if not customized, the default alex head will still be used)
+  - Name & Icons are now their own independent settings tab, with Ownership/Disbanding being alone in their own owner-only tab.
+  - Clicking the "Disband Team" button now shows a pair of Yes/No confirmation buttons to make it easier to avoid accidental mis-clicks.
+- Added the `/lcadmin trader prepareForStructure <traderPos>` command.
+- Added a new `/lcadmin trader forceState <trader> <state>` command that you can use to force traders into a specific world state (normal, held as item, etc.) if the trader data gets desynced from the actual in-game status via external world editing.
+- Added the `/lcbank` command and most of it's sub-commands
+  - Have not yet added the "delete" commands
+  - All account targeting commands now using resource-location safe names (i.e. "all_players" instead of "allPlayers", etc.
+  - All "player" account arguments now require an additional online/offline sub-argument (instead of only the delete command).
+    - For multi-account commands, the offline section will still only accept a single account
+  - Added new "query" sub-command which only contains an "amount" argument. Returns 1 if the account has the money available, returns 0 otherwise (and also presents this info in text form for players running the command)
+
+**Changes**
+- Unused tickets (current uses = max uses) will no longer show a durability bar
+- Damaged ticket-like items (current uses < max uses) can no longer be stacked (to prevent the durability bar from covering the count)
+- Ticket Station can now have items inserted/removed with hoppers and other item moving machines
+- Bank Accounts now only sync critical data (the account balance) unless the "advanced" data is requested
+  - Should help optimize initial log-in packets as the client no longer is spammed with every single bank accounts notification list, etc.
+  - Added API methods to request the bank accounts advanced data (uses the existing tracking systems)
+  - Added methods to the `BankAccount` and `BankReference` to initiate and abort advanced data tracking
+
+**Bug Fixes**
+- Fixed an issue that resulted in the Paygate resetting back to a full 16 trades when reloaded
+- Fixed an issue that prevented you from toggling the wallets sound option
+- Fixed an issue that resulted in the wallet slot also appearing in your inventory while curios is present
+- Fixed an issue that resulting in the Ticket Price display item showing a durability bar
+- Fixed an issue where unlimited ticket storage doesn't properly revert back to its snapshots properly, resulting in the client constantly incrementing the ticket stub storage count when displaying the trades info
+= Fixed an issue where I forgot to register the item handler for the Armor Display trader
+- Fixed an issue with how coupond codes were encrypted, making all previously crafted coupons invalid (fortunately the recipe allows recycling, so no resources will actually be lost)
+
+**API Changes**
+- Added `#lightmanscurrency:uses_coupon_codes` tag for both Trader Nodes and Trade Rules that determines if the coupon code input tab should be present
+- Added new TradeCustomer.PREVIEW constant (and matching TradeCustomer.CustomerType.PREVIEW type)
+  - Used for customer-displays that don't have the full context (like Jade information)
+  - By default this customer flag blocks the collection of the trade messages so that no `!!!` is drawn over the arrow because of the non-existent customers lack of payment.
+- BankAccountSource now has an additional method for registering bank account arguments so that modded bank accounts can be seamlessly added to bank-related commands
+  - "Single Account" arguments are for commands that only target a singular bank account (like /lcbank view)
+  - "Multi Account" arguments are for commands that can target multiple bank accounts (like /lcbank give)
+  - "Wildcard" arguments are simple multi-account arguments that don't require any additional arguments (i.e. "all_players","all_teams", etc.)
+- Removed BankAccount stream codec and FancyPacketType.
+  - Added `BankAccount#getInitialSimplePacket` and `BankAccount#getInitialAdvancedPacket` to be used for syncing a bank accounts data
+  - Added `BankAPI#setAccountsAdvancedDataChanged` to inform the system that a sync packet should be sent
+  - BankAccount#setListener now requires a `BankAccountListener` instead of a `Runnable`, which includes extra data such as whether the changed data was tracking-only data or not.
+
 # 1.0.0.4
 **Released for 26.1.2 on 11/13/2026**
 
