@@ -31,6 +31,7 @@
 **Changes**
 - Unused tickets (current uses = max uses) will no longer show a durability bar
 - Damaged ticket-like items (current uses < max uses) can no longer be stacked (to prevent the durability bar from covering the count)
+  - Undamaged ticket-like items can still be stacked to the default max stack size
 - Ticket Station can now have items inserted/removed with hoppers and other item moving machines
 - Bank Accounts now only sync critical data (the account balance) unless the "advanced" data is requested
   - Should help optimize initial log-in packets as the client no longer is spammed with every single bank accounts notification list, etc.
