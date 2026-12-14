@@ -1,3 +1,20 @@
+# 1.0.0.6
+**Released for 26.1.2 on 12/14/2026**
+
+**Additions**
+- Added the Ticket Kiosk trader
+  - Changed the recipe to require the Ticket Station and a chest to craft
+  - Now has 8 trade offers by default instead of its original 4
+  - Updated code/durability input methods to match the reworked Ticket Station menu
+  
+**Changes**
+- Removed the various "bonus tooltips" from the trader items tooltips (the "Hold SHIFT to view details tooltips)
+  - Said information is now visible through JEI's info tab instead
+
+**Bug Fixes**
+- Fixed an issue where item trades don't properly save/load their trade's direction (sale/purchase)
+- Fixed an issue where stock calculations ignored items in storage that were placed immediately after other matching storage items due to improper transaction usage
+
 # 1.0.0.5
 **Released for 26.1.2 on 12/11/2026**
 
