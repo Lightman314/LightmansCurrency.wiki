@@ -15,6 +15,9 @@
 - Fixed an issue where item trades don't properly save/load their trade's direction (sale/purchase)
 - Fixed an issue where stock calculations ignored items in storage that were placed immediately after other matching storage items due to improper transaction usage
 
+**API Changes**
+- Made various changes and abstractions to allow Item Trades to support different `TradeItem` implementations
+
 # 1.0.0.5
 **Released for 26.1.2 on 12/11/2026**
 
