@@ -1,3 +1,47 @@
+# 1.0.0.7
+**Released for 26.1.2 on 12/21/2026**
+
+**Additions**
+- Added the Freezer
+  - Now crafted from concrete instead of concrete powder
+  - Model now uses concrete texture instead of concrete powder texture
+- Re-added the "Link to Bank Account" setting so that traders once again have their money storage linked directly to their owners bank account
+- Added Jade option to also show the traders ID
+- Added Ejection Management Menu
+  - Completely redone from previous iteration, it's now a somewhat normal chest menu with a scroll bar that you can use to access extra items if more than 27 items have been ejected
+  - Remains open even if all items are taken
+- Traders now properly eject when broken by an external source, including updating their world state to a recoverable state
+- Re-implemented the ComputerCraft compat
+  - Due to internal changes, the types are fairly different from how they used to be, with trader nodes now adding methods instead of having a whole new trader peripheral for each trader type
+  - Trader Node ids (with an "lc_node_" prefix) are now included in the trader peripherals additional types
+  - Due to changes in how prices are stored, the getPrice/setPrice methods have changed
+  - Since Item Trades no longer have a "barter" option, the "set/getBarterItem" methods have been removed from item trade peripherals
+    - Pending an API for Trade Price types to add/remove methods for modifying the price. May end up making the Trade Price its own sub-peripheral similar to how trades are their own sub-peripheral.
+
+**Changes**
+- Updated mod info to include updated icon/banner files for the reworked mod list
+- Owner data no longer writes the backup owner to file if it matches the normal owner
+  - Should save a little file space and shrink packet sizes
+
+**Bug Fixes**
+- Fixed an issue where the `/lcadmin trader list <searchText>` command would claim the server has no traders when there simply aren't any traders that match the given search filter
+- Fixed a crash that occurred when opening the display settings with no custom icon defined
+- Fixed an issue where the "Cannot Afford" warning did not display properly for purchase trades
+- Fixed an issue where item tooltips did not properly render when they were lenient with enforcing item data
+
+**API Changes**
+- Added `IMenuTrackingNode` interface for trader nodes, allowing certain trader types to keep track of what players are currently interacting with the trader in some way
+  - Added hook to trigger these calls in all built-in customer and storage menus
+  - Added `CustomerTrackingNode` which implements this, tracking all players interacting with the trader on the server and syncing the simpler player count to the client
+- Added MachineAccessNode that can be added to normal traders if an addon features machines that can directly modify a traders settings/data
+- Added a Bank Account money resource handler wrapper that will generate interaction notifications for the bank account after each successful interaction
+  - Requires a new `BankNotificationGenerator` interface to actually generate the notifications
+- EjectionDataCache is now server-only and will not sync any data to the client
+- Added EjectionDataValidator that can be included in your EjectionEntry to remove items that shouldn't be ejected
+  - Always runs on the logical server, and validates every 5 seconds
+  - Has an EjectionDataValidatorType with a map codec for encoding/decoding
+  - Default implementation can be seen within the `TraderValidator` implementation
+
 # 1.0.0.6
 **Released for 26.1.2 on 12/14/2026**
 
